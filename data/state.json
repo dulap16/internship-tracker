@@ -781,6 +781,17 @@
   "title": "Growth Intern",
   "url": "https://jobs.ashbyhq.com/ariesglobal/6c244b09-e2ef-40ef-bf55-f241cbcff089"
  },
+ "ashby:6df3d486-cf82-43bd-bb34-de2b37e7296a": {
+  "board": "ashby:Clera",
+  "company": "Clera",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Sales Intern",
+  "url": "https://jobs.ashbyhq.com/Clera/6df3d486-cf82-43bd-bb34-de2b37e7296a"
+ },
  "ashby:6e7917c4-8194-48a9-8bfd-a8d5354938be": {
   "board": "ashby:mollie",
   "company": "mollie",
@@ -1449,7 +1460,8 @@
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API"
+   "job board API",
+   "Simplify"
   ],
   "title": "Intern, FORGE",
   "url": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1"
@@ -1890,6 +1902,7 @@
  },
  "gh:4299863009": {
   "board": null,
+  "closed_at": "2026-12-02",
   "company": "Quantbot Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -3281,6 +3294,7 @@
  },
  "gh:7925721003": {
   "board": "greenhouse:us:celonis",
+  "closed_at": "2026-12-02",
   "company": "Celonis",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -4685,15 +4699,14 @@
   "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8620541002"
  },
  "gh:8623972002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, Data Engineering",
+  "title": "Data Engineering Intern",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002"
  },
  "gh:8631180002": {
@@ -4798,15 +4811,14 @@
   "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002"
  },
  "gh:8773084002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, Software Engineering and Quantitative Development",
+  "title": "Software Engineering Intern - Quantitative Development",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002"
  },
  "gh:8773447002": {
@@ -4887,15 +4899,14 @@
   "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8785636002"
  },
  "gh:8785833002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, Quantitative Research and Trading",
+  "title": "Quantitative Research and Trading Intern",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002"
  },
  "gh:8795538002": {
@@ -5147,27 +5158,25 @@
   "url": "https://job-boards.greenhouse.io/tensordyne/jobs/8926410002"
  },
  "gh:8926633002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, Business Data Analytics",
+  "title": "Business Data Analytics Intern",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002"
  },
  "gh:8926642002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, HR Technology",
+  "title": "HR Technology Intern",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926642002"
  },
  "gh:8926644002": {
@@ -5231,6 +5240,7 @@
  },
  "gh:8936932002": {
   "board": "greenhouse:us:fspco-op012325",
+  "closed_at": "2026-12-02",
   "company": "Flagship Pioneering",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -5734,6 +5744,7 @@
  },
  "lever:89c25130-6786-45de-a28d-59ce2cae7ed9": {
   "board": "lever:us:alice-bob",
+  "closed_at": "2026-12-02",
   "company": "Alice & Bob",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -6030,6 +6041,17 @@
   ],
   "title": "Nanofabrication AOI software Intern M/F",
   "url": "https://jobs.lever.co/alice-bob/e291b0c7-adb2-4ac7-8f51-59d650be431c"
+ },
+ "lever:e4470491-b963-4004-b01e-0da7dea6aee4": {
+  "board": "lever:eu:tomtom",
+  "company": "TomTom",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Software & Data Engineer Internship",
+  "url": "https://jobs.eu.lever.co/tomtom/e4470491-b963-4004-b01e-0da7dea6aee4"
  },
  "lever:ea935282-60f4-4fbf-a955-32002ccc74e1": {
   "board": "lever:us:matchgroup",
@@ -6426,6 +6448,17 @@
   ],
   "title": "Stage Assurance Qualité Matières & Fournisseurs - Digitalisation & Amélioration Continue (Bac+5) - 6 mois",
   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017177727-stage-assurance-qualite-matieres-fournisseurs-digitalisation-amelioration-continue-bac-5-6-mois"
+ },
+ "sr:3743990017189046": {
+  "board": "smartrecruiters:AbbVie",
+  "company": "AbbVie",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stagiaire Assurance Qualité Environnementale – H/F",
+  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017189046-stagiaire-assurance-qualite-environnementale-h-f"
  },
  "sr:743999659136316": {
   "board": "smartrecruiters:LuxeMediaLLC",
@@ -8148,7 +8181,7 @@
   "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000147483224-werkstudent-m-w-d-im-bereich-human-resources-people-organization"
  },
  "sr:744000147729888": {
-  "board": "smartrecruiters:Solidigm",
+  "board": "smartrecruiters:solidigm",
   "company": "Solidigm",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -9194,7 +9227,7 @@
   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000150637480-stage-modelisation-et-simulation-des-systemes-aeronautique-aeroline-toulouse"
  },
  "sr:744000150685489": {
-  "board": "smartrecruiters:syngentagroup",
+  "board": "smartrecruiters:SyngentaGroup",
   "company": "Syngenta Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -10692,7 +10725,7 @@
   "url": "https://jobs.smartrecruiters.com/ASSYSTEM/744000154413675-ingenieur-gestion-de-projet-pmo-it-stage-h-f"
  },
  "sr:744000154595052": {
-  "board": "smartrecruiters:Solidigm",
+  "board": "smartrecruiters:solidigm",
   "company": "Solidigm",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -11154,7 +11187,7 @@
   "url": "https://jobs.smartrecruiters.com/somfygroup/744000155545539-stage-ingenieur-fiabiliste-h-f-"
  },
  "sr:744000155551520": {
-  "board": "smartrecruiters:renesaselectronics",
+  "board": "smartrecruiters:RenesasElectronics",
   "company": "Renesas Electronics",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -11253,7 +11286,7 @@
   "url": "https://jobs.smartrecruiters.com/Talan/744000155766021-stage-de-fin-d-etudes-consultant-mdm-h-f-"
  },
  "sr:744000155773339": {
-  "board": "smartrecruiters:renesaselectronics",
+  "board": "smartrecruiters:RenesasElectronics",
   "company": "Renesas Electronics",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -11781,7 +11814,7 @@
   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000156805770-werkstudent-video-living-w-m-d-"
  },
  "sr:744000156808359": {
-  "board": "smartrecruiters:renesaselectronics",
+  "board": "smartrecruiters:RenesasElectronics",
   "company": "Renesas Electronics",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -12301,7 +12334,7 @@
   "url": "https://jobs.smartrecruiters.com/Eurofins/744000157785589-praktikant-til-salg-support-kundeudvikling"
  },
  "sr:744000157785795": {
-  "board": "smartrecruiters:renesaselectronics",
+  "board": "smartrecruiters:RenesasElectronics",
   "company": "Renesas Electronics",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -12324,7 +12357,7 @@
   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000157801488-intern-it-technician-6-months-contract-"
  },
  "sr:744000157804996": {
-  "board": "smartrecruiters:renesaselectronics",
+  "board": "smartrecruiters:RenesasElectronics",
   "company": "Renesas Electronics",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -12667,6 +12700,7 @@
  },
  "sr:744000158445039": {
   "board": "smartrecruiters:BoschGroup",
+  "closed_at": "2026-12-02",
   "company": "Bosch Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -14803,7 +14837,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160189430-pflichtpraktikum-sales-business-development"
  },
  "sr:744000160199042": {
-  "board": "smartrecruiters:keenfinity",
+  "board": "smartrecruiters:Keenfinity",
   "company": "Keenfinity",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -16379,7 +16413,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161440410-pflichtpraktikum-in-der-fertigungsplanung-im-bereich-lambdasensor-"
  },
  "sr:744000161442639": {
-  "board": "smartrecruiters:renesaselectronics",
+  "board": "smartrecruiters:RenesasElectronics",
   "company": "Renesas Electronics",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -16589,6 +16623,7 @@
  },
  "sr:744000161512449": {
   "board": "smartrecruiters:Sia",
+  "closed_at": "2026-12-02",
   "company": "Sia",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -16600,6 +16635,7 @@
  },
  "sr:744000161512699": {
   "board": "smartrecruiters:Sia",
+  "closed_at": "2026-12-02",
   "company": "Sia",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -17085,6 +17121,7 @@
  },
  "sr:744000161851589": {
   "board": "smartrecruiters:SopraSteria1",
+  "closed_at": "2026-12-02",
   "company": "Sopra Steria",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -18165,7 +18202,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162480485-internship-international-event-marketing"
  },
  "sr:744000162480896": {
-  "board": "smartrecruiters:renesaselectronics",
+  "board": "smartrecruiters:RenesasElectronics",
   "company": "Renesas Electronics",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -18980,6 +19017,7 @@
  },
  "sr:744000162746419": {
   "board": "smartrecruiters:Ubisoft2",
+  "closed_at": "2026-12-02",
   "company": "Ubisoft",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -19530,7 +19568,7 @@
   "url": "https://jobs.smartrecruiters.com/ALTEN/744000163442750-werkstudent-application-management-it-services-all-gender-"
  },
  "sr:744000163443250": {
-  "board": "smartrecruiters:renesaselectronics",
+  "board": "smartrecruiters:RenesasElectronics",
   "company": "Renesas Electronics",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -19773,7 +19811,7 @@
   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163625049-stage-appui-directeur-de-site-f-h"
  },
  "sr:744000163626266": {
-  "board": "smartrecruiters:keenfinity",
+  "board": "smartrecruiters:Keenfinity",
   "company": "Keenfinity",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -19851,6 +19889,7 @@
  },
  "sr:744000163644910": {
   "board": "smartrecruiters:Ubisoft2",
+  "closed_at": "2026-12-02",
   "company": "Ubisoft",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -21645,6 +21684,7 @@
  },
  "sr:744000164298280": {
   "board": "smartrecruiters:Talan",
+  "closed_at": "2026-12-02",
   "company": "Talan",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -22118,6 +22158,17 @@
   "title": "Werkstudent Forschung & Entwicklung - Bereich Aviation Security (m/w/d)",
   "url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000164507109-werkstudent-forschung-entwicklung-bereich-aviation-security-m-w-d-"
  },
+ "sr:744000164509514": {
+  "board": "smartrecruiters:Sia",
+  "company": "Sia",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Final Year Internship Consultant - Transport, Manufacturing & Retail",
+  "url": "https://jobs.smartrecruiters.com/Sia/744000164509514-final-year-internship-consultant-transport-manufacturing-retail"
+ },
  "sr:744000164511619": {
   "board": "smartrecruiters:BoschGroup",
   "company": "Bosch Group",
@@ -22143,6 +22194,7 @@
  },
  "sr:744000164518061": {
   "board": "smartrecruiters:AccorCorpo",
+  "closed_at": "2026-12-02",
   "company": "AccorCorpo",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -22495,6 +22547,7 @@
  },
  "sr:744000164573440": {
   "board": "smartrecruiters:Eurofins",
+  "closed_at": "2026-12-02",
   "company": "Eurofins",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -22881,7 +22934,7 @@
   "url": "https://jobs.smartrecruiters.com/Aumovio/744000164758969-praktikum-innovationsmanagement-und-marketing"
  },
  "sr:744000164761769": {
-  "board": "smartrecruiters:keenfinity",
+  "board": "smartrecruiters:Keenfinity",
   "company": "Keenfinity",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -23264,6 +23317,105 @@
   ],
   "title": "Praktikant (m/w/d) im Projekt Frühkindliche Bildung",
   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164818094-praktikant-m-w-d-im-projekt-fruhkindliche-bildung"
+ },
+ "sr:744000164822636": {
+  "board": "smartrecruiters:BoschGroup",
+  "company": "Bosch Group",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikum im Bereich UI/UX - Design",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164822636-praktikum-im-bereich-ui-ux-design"
+ },
+ "sr:744000164824819": {
+  "board": "smartrecruiters:ASSYSTEM",
+  "company": "Assystem",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Ingénieur Source froide - Stage - H/F",
+  "url": "https://jobs.smartrecruiters.com/ASSYSTEM/744000164824819-ingenieur-source-froide-stage-h-f"
+ },
+ "sr:744000164828779": {
+  "board": "smartrecruiters:BoschGroup",
+  "company": "Bosch Group",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent im Betrieblichen Mobilitätsmanagement (w/m/div.)",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164828779-werkstudent-im-betrieblichen-mobilitatsmanagement-w-m-div-"
+ },
+ "sr:744000164832079": {
+  "board": "smartrecruiters:AccorCorpo",
+  "company": "AccorCorpo",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Global Recruitment Excellence Intern (6 months) - F/M/X",
+  "url": "https://jobs.smartrecruiters.com/AccorCorpo/744000164832079-global-recruitment-excellence-intern-6-months-f-m-x"
+ },
+ "sr:744000164833949": {
+  "board": "smartrecruiters:Sia",
+  "company": "Sia",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Final Year Internship Consultant - Energy, Transport & Manufacturing",
+  "url": "https://jobs.smartrecruiters.com/Sia/744000164833949-final-year-internship-consultant-energy-transport-manufacturing"
+ },
+ "sr:744000164837269": {
+  "board": "smartrecruiters:Ramboll3",
+  "company": "Ramboll",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern, Environmental Engineering/Science",
+  "url": "https://jobs.smartrecruiters.com/Ramboll3/744000164837269-intern-environmental-engineering-science"
+ },
+ "sr:744000164839900": {
+  "board": "smartrecruiters:Talan",
+  "company": "Talan",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Nantes / Stage de fin d'études - Consultant Data Engineer - H/F",
+  "url": "https://jobs.smartrecruiters.com/Talan/744000164839900-nantes-stage-de-fin-d-etudes-consultant-data-engineer-h-f"
+ },
+ "sr:744000164841159": {
+  "board": "smartrecruiters:Sia",
+  "company": "Sia",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Final Year Internship Consultant  - Risk & Sustainability",
+  "url": "https://jobs.smartrecruiters.com/Sia/744000164841159-final-year-internship-consultant-risk-sustainability"
+ },
+ "sr:744000164846190": {
+  "board": "smartrecruiters:BoschGroup",
+  "company": "Bosch Group",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Pflichtpraktikum in der Unternehmenskommunikation mit Schwerpunkt Redaktion",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164846190-pflichtpraktikum-in-der-unternehmenskommunikation-mit-schwerpunkt-redaktion"
  },
  "sr:83337338": {
   "board": "smartrecruiters:LuxeMediaLLC",
@@ -24168,6 +24320,17 @@
   "title": "Machine Learning Research Intern - Science of Training",
   "url": "https://jobs.apple.com/en-us/details/200697050"
  },
+ "url:https://jobs.apple.com/en-us/details/200697450": {
+  "board": null,
+  "company": "Apple",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "Simplify"
+  ],
+  "title": "Adaptive Modeling Speech Intern",
+  "url": "https://jobs.apple.com/en-us/details/200697450"
+ },
  "url:https://jobs.dayforcehcm.com/en-US/eclipse/candidateportal/jobs/4184": {
   "board": null,
   "company": "Eclipse Automation",
@@ -24719,6 +24882,28 @@
   "title": "Research Intern - Self-Improving Agentic Systems and AI Research Agents",
   "url": "https://www.metacareers.com/jobs/994737396214791"
  },
+ "wd:abb:JR00031344": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (m/w/d) Kommunikation",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Heidelberg-Baden-Wurttemberg-Germany/Werkstudent--m-w-d--Kommunikation_JR00031344"
+ },
+ "wd:abb:JR00033313": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working student (m/f/d) - Digital Marketing",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Luedenscheid-North-Rhine-Westphalia-Germany/Werkstudent--m-w-d----Digital-Marketing_JR00033313"
+ },
  "wd:abb:JR00034867": {
   "board": null,
   "company": "ABB",
@@ -24729,6 +24914,116 @@
   ],
   "title": "Student Internship - Front-End Software Development",
   "url": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Krakow-Lesser-Poland-Poland/Internship---FrontEnd-Software-Engineer_JR00034867"
+ },
+ "wd:abb:JR00041989": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working student (m/f/d) - Mechanical Engineering",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Berlin-Berlin-Germany/Working-student--m-f-d----Mechanical-Engineering_JR00041989"
+ },
+ "wd:abb:JR00041990": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (m/w/d) im Bereich technische Infrastruktur",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Werkstudent--m-w-d--im-Bereich-technische-Infrastruktur_JR00041990"
+ },
+ "wd:abb:JR00043170": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (m/w/d) in der Produktionstechnologie",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Werkstudent--m-w-d--in-der-Produktionstechnologie_JR00043170"
+ },
+ "wd:abb:JR00046368": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working student (m/f/d) in the Development of Pole Parts",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-student--m-f-d--in-the-Development-of-Pole-Pieces_JR00046368"
+ },
+ "wd:abb:JR00046970": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working Student (m/f/d) in Quality Engineering within the Testing Laboratory",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-Student--m-f-d--in-Quality-Engineering-within-the-Testing-Laboratory_JR00046970"
+ },
+ "wd:abb:JR00049120": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working student (m/f/d) in Industrialization",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-student--m-f-d--in-Industrialization_JR00049120-1"
+ },
+ "wd:abb:JR00049240": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent  – Technical Sales & Execution Support (f/m/d)",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Wiener-Neudorf-Lower-Austria-Austria/Werkstudent----Technical-Sales---Execution-Support--f-m-d-_JR00049240"
+ },
+ "wd:abb:JR00050947": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working student (m/f/d) Tendering & Engineering Motion High Power",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Mannheim-Baden-Wurttemberg-Germany/Working-student--m-f-d--Tendering---Engineering-Motion-High-Power_JR00050947-1"
+ },
+ "wd:abb:JR00051727": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working Student (f/m/d) in Production of Circuit Breakers and Pole Parts",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-Student--f-m-d--in-Production-of-Circuit-Breakers-and-Pole-Parts_JR00051727"
+ },
+ "wd:abb:JR00053866": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working Student (f/m/d) for Data Analytics and Process Automation in Product Controlling and Configuration",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-Student--f-m-d--for-Data-Analytics-and-Process-Automation-in-Product-Controlling-and-Configuration_JR00053866"
  },
  "wd:abb:JR00054304": {
   "board": null,
@@ -24741,6 +25036,61 @@
   "title": "Internship mobile robotics software development",
   "url": "https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Gilching-Bavaria-Germany/Internship-mobile-robotics-software-development_JR00054304"
  },
+ "wd:abb:JR00054503": {
+  "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
+  "company": "ABB",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working Student (f/m/d) Talent Acquisition & Employer Branding",
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Mannheim-Baden-Wurttemberg-Germany/Working-Student--f-m-d--Talent-Acquisition---Employer-Branding_JR00054503"
+ },
+ "wd:abbott:31144253": {
+  "board": "workday:abbott.wd5.myworkdayjobs.com:abbott:abbottcareers",
+  "company": "Abbott",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikum Market Access/ Gesundheitsökonomie, 4-6 Monate",
+  "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Germany---Wiesbaden-Delkenheim/Praktikum-Market-Access--Gesundheitskonomie--4-6-Monate_31144253"
+ },
+ "wd:abbott:31155788": {
+  "board": "workday:abbott.wd5.myworkdayjobs.com:abbott:abbottcareers",
+  "company": "Abbott",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship Statistician",
+  "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Ireland---Donegal-Town/Internship-Statistician_31155788"
+ },
+ "wd:abbott:31155903": {
+  "board": "workday:abbott.wd5.myworkdayjobs.com:abbott:abbottcareers",
+  "company": "Abbott",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship - IT",
+  "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Ireland---Dublin/Internship---IT_31155903"
+ },
+ "wd:abbott:31168524": {
+  "board": "workday:abbott.wd5.myworkdayjobs.com:abbott:abbottcareers",
+  "company": "Abbott",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship Operator Customs & Trade Compliance",
+  "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Netherlands---Zwolle/Internship-Operator-Customs---Trade-Compliance_31168524-1"
+ },
  "wd:abbott:31168568": {
   "board": "workday:abbott.wd5.myworkdayjobs.com:abbott:abbottcareers",
   "company": "Abbott",
@@ -24751,6 +25101,17 @@
   ],
   "title": "Werkstudent (m/w/d) Marketing LAAO",
   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Germany---Hesse---Eschborn/Werkstudent--m-w-d--Marketing-LAAO_31168568"
+ },
+ "wd:abbott:31168853": {
+  "board": "workday:abbott.wd5.myworkdayjobs.com:abbott:abbottcareers",
+  "company": "Abbott",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Marketing Internship (ADC Commercial)",
+  "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Marketing-Internship--ADC-Commercial-_31168853"
  },
  "wd:accenture:R00355331": {
   "board": null,
@@ -24829,6 +25190,17 @@
   "title": "Software Engineer - C++ Internship Program - She/He/They",
   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Software-Engineer--C----Internship-Program--She-He-They-_R00375758-1"
  },
+ "wd:adobe:R172250": {
+  "board": "workday:adobe.wd5.myworkdayjobs.com:adobe:external_experienced",
+  "company": "Adobe",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent / Working student Sales",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Munich/Werkstudent---Working-student-Sales_R172250-1"
+ },
  "wd:adobe:R173015": {
   "board": null,
   "company": "Adobe",
@@ -24862,6 +25234,28 @@
   "title": "Research Scientist Intern",
   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345"
  },
+ "wd:ag:JR10411843": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikum im Operativen Einkauf für Elektronik (d/m/w)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum-im-Operativen-Einkauf-fr-Elektronik--d-m-w-_JR10411843"
+ },
+ "wd:ag:JR10416290": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "JR10416290 \"Praktikum/Abschlussarbeit im Bereich Development-Security-Operations\" (d/m/w)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/JR10416290--Praktikum-Abschlussarbeit-im-Bereich-Development-Security-Operations---d-m-w-_JR10416290"
+ },
  "wd:ag:JR10434978": {
   "board": null,
   "company": "Airbus",
@@ -24872,6 +25266,50 @@
   ],
   "title": "Internship - d/f/m within the mission software department",
   "url": "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Donauwrth/Internship--d-f-m--within-the-mission-software-department_JR10434978"
+ },
+ "wd:ag:JR10436513": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Ingénieur Transformation Digitale & Outils d'Aide à la Décision (ALL GENDER)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Ingnieur-Transformation-Digitale---Outils-d-Aide--la-Dcision-ALL-GENDER-_JR10436513"
+ },
+ "wd:ag:JR10439848": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Stage en Optimisation MDAO pour Systèmes Complexes (h/f)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Stage-en-Optimisation-MDAO-pour-Systmes-Complexes--h-f-_JR10439848"
+ },
+ "wd:ag:JR10441176": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Ingénieur projets en support production (ALL GENDER)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nantes-Area/STAGE-2027---Ingnieur-projets-en-support-production--ALL-GENDER-_JR10441176"
+ },
+ "wd:ag:JR10441232": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Stage en  Développement d'application mobile (H/F)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Marseille-Area/STAGE-2027---Stage-en--Dveloppement-d-application-mobile--H-F-_JR10441232"
  },
  "wd:ag:JR10442671": {
   "board": null,
@@ -24884,6 +25322,204 @@
   "title": "Internship - d/f/m Embedded Software Engineering for Weapon Systems",
   "url": "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Donauwrth/Internship--d-f-m--Embedded-Software-Engineering-for-Weapon-Systems_JR10442671-2"
  },
+ "wd:ag:JR10443979": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage 2027 - Contrôle de gestion des filiales (h/f)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/Stage-2027---Contrle-de-gestion-des-filiales--h-f-_JR10443979"
+ },
+ "wd:ag:JR10444288": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage 2027 - Ingénieur Gestion de Projets Industriels (ALL GENDER)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nantes-Area/Stage-2027---Ingnieur-Gestion-de-Projets-Industriels--ALL-GENDER-_JR10444288"
+ },
+ "wd:ag:JR10444387": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Spécialiste marketing digital (H/F)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Spcialiste-marketing-digital--H-F-_JR10444387"
+ },
+ "wd:ag:JR10445130": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Optimisation des plans d'approvisionnement (h/f)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Optimisation-des-plans-d-approvisionnement--h-f-_JR10445130"
+ },
+ "wd:ag:JR10445156": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (d/m/w) im Bereich Space Systems Quality",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen-Area/Werkstudent--d-m-w--im-Bereich-Space-Systems-Quality_JR10445156"
+ },
+ "wd:ag:JR10445261": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working Student (d/f/m) – Development of GNSS Solutions for Navigation Applications",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mnchen-Area/Working-Student--m-f-d----Development-of-GNSS-Solutions-for-Navigation-Applications_JR10445261"
+ },
+ "wd:ag:JR10445301": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (d/m/w), (Generative) Softwareentwicklung & MBSE – Fokus Java",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Ulm-Area/Werkstudent--d-m-w--Softwareentwicklung---MBSE--m-w-d----Fokus-Java--UML-SysML---Tool-Migration_JR10445301"
+ },
+ "wd:ag:JR10445545": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (d/m/w) im Bereich 5G- und LEO- Satellitenkommunikationssignale",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mnchen-Area/Working-student-on-5G-and-LEO-satellite-communication-signals--d-f-m-_JR10445545"
+ },
+ "wd:ag:JR10445634": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage 2027 - Amélioration Continue et Transformation Business / Support Militaire (h/f)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Marseille-Area/Stage-2027---Amlioration-Continue-et-Transformation-Business---Support-Militaire--h-f-_JR10445634"
+ },
+ "wd:ag:JR10446658": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Ingénieur Optimisation du contrôle qualité (ALL GENDER)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nantes-Area/STAGE-2027---Ingnieur-Optimisation-du-contrle-qualit--ALL-GENDER-_JR10446658"
+ },
+ "wd:ag:JR10446733": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Planification de production (ALL GENDER)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nantes-Area/STAGE-2027---Planification-de-production--all-gender-_JR10446733"
+ },
+ "wd:ag:JR10446777": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Ingénieur data et qualité fournisseurs (ALL GENDER)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nantes-Area/STAGE-2027---Ingnieur-data-et-qualit-fournisseurs--ALL-GENDER-_JR10446777"
+ },
+ "wd:ag:JR10447066": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Gestion de projet IA et optimisation des processus qualité  (ALL GENDER)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nantes-Area/STAGE-2027---Intgration-de-l-IA-Gnrative--la-Qualit---ALL-GENDER-_JR10447066"
+ },
+ "wd:ag:JR10447106": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE 2027 - Ingénieur Méthodes Qualité (ALL GENDER)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nantes-Area/STAGE-2027---Ingnier-Mthodes-Qualit--ALL-GENDER-_JR10447106"
+ },
+ "wd:ag:JR10447653": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage 2027 - Chargé de communauté Résilience (All Gender)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Paris-Area/Stage-2027---Charg-de-communaut-Rsilience--All-Gender-_JR10447653"
+ },
+ "wd:ag:JR10453113": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikum/Abschlussarbeit \"KI‑gestützte Auswertung  Prüfbefund‑Datenbank\" (d/m/w)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum-Abschlussarbeit--KI-gesttzte-Auswertung--Prfbefund-Datenbank---d-m-w-_JR10453113"
+ },
+ "wd:ag:JR10453423": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent im Bereich \"Projektmanagement / PMO\" (d/m/w)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Werkstudent-im-Bereich--Projektmanagement---PMO---d-m-w-_JR10453423"
+ },
+ "wd:ag:JR10453599": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working student (d/f/m) for the legal team in Bremen",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen-Area/Working-student--d-f-m--for-the-legal-team-in-Bremen_JR10453599-1"
+ },
  "wd:ag:JR10456730": {
   "board": null,
   "company": "Airbus",
@@ -24894,6 +25530,182 @@
   ],
   "title": "Site Reliability Intern",
   "url": "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Gdansk/Site-Reliability-Intern_JR10456730"
+ },
+ "wd:ag:JR10456812": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working student (d/f/m) - Aircraft Operability Performance analysis and modeling",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen/Working-student--d-f-m----Aircraft-Operability-Performance-analysis-and-modeling_JR10456812-1"
+ },
+ "wd:ag:JR10456854": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent Einkauf / Procurement (m/w/d)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Ulm/Werkstudent-Einkauf---Procurement--m-w-d-_JR10456854"
+ },
+ "wd:ag:JR10457058": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Testia GmbH - Praktikant IT-Support / IT-Service Desk (m/w/d) – Pflichtpraktikum",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen-Area/Testia-GmbH---Praktikant-IT-Support---IT-Service-Desk--m-w-d----Pflichtpraktikum_JR10457058"
+ },
+ "wd:ag:JR10457738": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (d/m/w) für A400M Structural Assembly / Equipment Installation",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen-Area/Werkstudent--d-m-w--fr-A400M-Structural-Assembly---Equipment-Installation_JR10457738"
+ },
+ "wd:ag:JR10457748": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (d/m/w) im Bereich After Sales",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg-Area/Werkstudent--d-m-w--im-Bereich-After-Sales_JR10457748"
+ },
+ "wd:ag:JR10457925": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (d/m/w) HR Support",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mnchen-Area/Werkstudent--d-m-w--HR-Support_JR10457925-1"
+ },
+ "wd:ag:JR10458052": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (d/m/w) für den Bereich SA Ramp-up Value Stream Management",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Finkenwerder/Werkstudent--d-m-w--fr-den-Bereich-SA-Ramp-up-Value-Stream-Management_JR10458052"
+ },
+ "wd:ag:JR10458258": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working student (d/f/m) for Website design and internal communication",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg-Area/Working-student--d-f-m--for-Website-design-and-internal-communication-_JR10458258"
+ },
+ "wd:ag:JR10458518": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (d/m/w) für unser Reinraum Management im Bereich Space",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mnchen-Area/Werkstudent--d-m-w--fr-unser-Reinraum-Management-im-Bereich-Space_JR10458518"
+ },
+ "wd:ag:JR10458846": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working Student (d/f/m) – Data Analytics in Master Data Governance",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Fuhlsbttel/Working-Student--d-f-m----Data-Analytics-in-Master-Data-Governance-_JR10458846"
+ },
+ "wd:ag:JR10459191": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikum/Praxissemester im Bereich Test & Analytics",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen-Area/Praktikum-Praxissemester-im-Bereich-Test---Analytics_JR10459191"
+ },
+ "wd:ag:JR10459504": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working Student (d/f/m) in the High-Lift Component Loads Team",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen/Working-Student--d-f-m--in-the-High-Lift-Component-Loads-Team_JR10459504"
+ },
+ "wd:ag:JR10459879": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent (d/m/w) Projektmanagement (d/m/w)",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen/Werkstudent--d-m-w--Projektmanagement--d-m-w-_JR10459879-1"
+ },
+ "wd:ag:JR10460756": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working Student (d/f/m) within Architecture and Integration",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg---Finkenwerder/Working-Student--d-f-m--within-Architecture-and-Integration_JR10460756"
+ },
+ "wd:ag:JR10462767": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent Data Center Technologies (m/w/d) bis zu 18 Std./Woche",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Ulm/Werkstudent-Data-Center-Technologies--m-w-d--bis-zu-18-Std-Woche_JR10462767"
+ },
+ "wd:ag:JR10462777": {
+  "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "company": "ag",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent IT Security (m/w/d) bis zu 18 Std./Woche",
+  "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Ulm/Werkstudent-IT-Security--m-w-d--bis-zu-18-Std-Woche_JR10462777-1"
  },
  "wd:agilent:4040012": {
   "board": "workday:agilent.wd5.myworkdayjobs.com:agilent:Agilent_Student_Careers",
@@ -24927,6 +25739,402 @@
   ],
   "title": "Werkstudent HR -Projekte (m/w/d)",
   "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Germany-Norderstedt/Werkstudent-HR--Projekte--m-w-d-_R10086658-1"
+ },
+ "wd:airliquidehr:R10090341": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Data & AI Product Owner (F/H)",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/AL-Paris-HO---Digital--IT/STAGE---Data---AI-Product-Owner--F-H-_R10090341"
+ },
+ "wd:airliquidehr:R10090530": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Chargé de Mission Marketing H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Stage---Charg-de-Mission-Marketing-H-F_R10090530"
+ },
+ "wd:airliquidehr:R10094056": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage – Siège social - Juriste H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage---Sige-social---Juriste-H-F_R10094056"
+ },
+ "wd:airliquidehr:R10101538": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Sales & Marketing Data Coordinator H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage---Sales---Marketing-Data-Coordinator-H-F_R10101538"
+ },
+ "wd:airliquidehr:R10102678": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Contrôle de Gestion Corporate H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/STAGE---SIGE-SOCIAL---Contrle-de-Gestion-Corporate-H-F_R10102678"
+ },
+ "wd:airliquidehr:R10102860": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "E&C FR - STAGE - Risque procédés H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Charenton-le-Pont---Engineering---EC-France/E-C-FR---STAGE---Risque-procds-H-F_R10102860"
+ },
+ "wd:airliquidehr:R10103108": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "CHARGE(E) RESSOURCES HUMAINES / STAGE",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Tours/CHARGE-E--RESSOURCES-HUMAINES---STAGE_R10103108"
+ },
+ "wd:airliquidehr:R10103187": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE DEVELOPPEMENT COMMERCIAL - Bagneux",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/STAGE-DEVELOPPEMENT-COMMERCIAL---Bagneux_R10103187"
+ },
+ "wd:airliquidehr:R10103189": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE ACHETEUR DIRECT FRANCE H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/STAGE-ACHETEUR-DIRECT-FRANCE-H-F_R10103189"
+ },
+ "wd:airliquidehr:R10103192": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE Master 2 QHSE Feyzin - H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Feyzin/STAGE-Master-2-QHSE-Feyzin---H-F_R10103192"
+ },
+ "wd:airliquidehr:R10103409": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Seppic - Stage - Chargé.e de développements Catalyse enzymatique",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Castres/Seppic---Stage---Charge-de-dveloppements-Catalyse-enzymatique_R10103409"
+ },
+ "wd:airliquidehr:R10103493": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Seppic - Stage - Ingénieur.e Formulation Topique",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Castres/Seppic---Stage---Ingnieure-Formulation-Topique_R10103493"
+ },
+ "wd:airliquidehr:R10103507": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Seppic - Stage - Chargé.e de Modélisation Moléculaire",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-La-Garenne-Colombes/Seppic---Stage---Charge-de-Modlisation-Molculaire_R10103507"
+ },
+ "wd:airliquidehr:R10103748": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Seppic - Chargé.e de mission Extraction / Phytochimie",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Pontrieux/Stage---Seppic---Charge-de-mission-Extraction---Phytochimie_R10103748"
+ },
+ "wd:airliquidehr:R10103753": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Seppic - Stage - Technicien projet",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Castres/Seppic---Stage---Technicien-projet_R10103753"
+ },
+ "wd:airliquidehr:R10103849": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - AI Specialist (H/F)",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Stage---AI-Specialist--H-F-_R10103849"
+ },
+ "wd:airliquidehr:R10103851": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Ingénieur Biomédical - Stage (H/F)",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Ingnieur-Biomdical---Stage_R10103851"
+ },
+ "wd:airliquidehr:R10103874": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Ingénieur Amélioration continue H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage-Ingnieur-Amlioration-continue-H-F_R10103874"
+ },
+ "wd:airliquidehr:R10104231": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Gestion de projet Industriel - H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Nantes/Stage---Gestion-de-projet-Industriel---H-F_R10104231"
+ },
+ "wd:airliquidehr:R10104313": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - FIABILITE ET MAINTENANCE INDUSTRIELLE (H/F)",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Richemont/STAGE---FIABILITE-ET-MAINTENANCE-INDUSTRIELLE--H-F-_R10104313"
+ },
+ "wd:airliquidehr:R10104316": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage  Marketing & Communication",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage--Marketing---Communication_R10104316"
+ },
+ "wd:airliquidehr:R10104318": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Gestion des incidents IT (F/H)",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/AL-Paris-HO---Digital--IT---Support-Function---ALIT/Stage---Gestion-des-incidents-IT--F-H-_R10104318"
+ },
+ "wd:airliquidehr:R10104336": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - AMÉLIORATION CONTINUE GMAO",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Crolles/STAGE---AMLIORATION-CONTINUE-GMAO_R10104336"
+ },
+ "wd:airliquidehr:R10104524": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Data Analyst - Stage (H/F)",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Bagneux/Data-Analyst---Stage--H-F-_R10104524"
+ },
+ "wd:airliquidehr:R10104800": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Ingénieur Méthodes & Industrialisation H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage---Ingnieur-Mthodes---Industrialisation---Scurisation-des-moyens-de-propret_R10104800"
+ },
+ "wd:airliquidehr:R10104879": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Ingénieur Performance Usine et Procédés",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Chalon-Sur-Sane/STAGE---Ingnieur-Performance-Usine-et-Procds_R10104879"
+ },
+ "wd:airliquidehr:R10104896": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage R&D - Thermodynamique LH2 (H/F)",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage-R-D---Thermodynamique-LH2--H-F-_R10104896"
+ },
+ "wd:airliquidehr:R10104897": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage- Administrateur Systèmes OT H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage--Administrateur-Systmes-OT-H-F_R10104897"
+ },
+ "wd:airliquidehr:R10104902": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage- Marketing Produit - Digital H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage--Marketing-Produit---Digital-H-F_R10104902"
+ },
+ "wd:airliquidehr:R10104906": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage R&D - Distillation cryogénique H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Les-Loges-en-Josas/Stage-R-D---Distillation-cryognique-H-F_R10104906"
+ },
+ "wd:airliquidehr:R10105188": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Chargé(e) de communication H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Paris/Stage---Charg-e--de-communication-H-F_R10105188"
+ },
+ "wd:airliquidehr:R10105286": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Analyste processus estimation & IA",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage---Analyste-processus-estimation---IA_R10105286"
+ },
+ "wd:airliquidehr:R10105301": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Faisabilité et Intégration d'un Compresseur",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Feyzin/Stage-Faisabilit-et-Intgration-d-un-Compresseur_R10105301"
+ },
+ "wd:airliquidehr:R10105356": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Acheteur Indirect H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Sassenage/Stage---Acheteur-Indirect-H-F_R10105356"
+ },
+ "wd:airliquidehr:R10105869": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Ventes Sédentaires ALSF H/F",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-Nantes/Stage-Ventes-Sdentaires-ALSF-H-F_R10105869"
+ },
+ "wd:airliquidehr:R10106113": {
+  "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "company": "airliquidehr",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Ingénieur Contrôle Commande",
+  "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/France-ECHIROLLES/Stage-Ingnieur-Contrle-Commande_R10106113"
  },
  "wd:alcon:R-2026-48122": {
   "board": "workday:alcon.wd5.myworkdayjobs.com:alcon:careers_alcon",
@@ -25165,7 +26373,6 @@
  },
  "wd:ambarella:JR100084": {
   "board": "workday:ambarella.wd108.myworkdayjobs.com:ambarella:ambarella",
-  "closed_at": "2026-12-02",
   "company": "Ambarella",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -25323,6 +26530,94 @@
   "title": "Analog Design Engineer Intern",
   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern_R267421"
  },
+ "wd:ardian:JR1001984": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Secondaries & Primaries IT Project Management Intern - September 2026 | London",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984"
+ },
+ "wd:ardian:JR1002090": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Data Scientist Stage - Mars 2027 | Paris (H/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Data-Sciencist-Stage---Mars-2027---Paris--H-F-_JR1002090"
+ },
+ "wd:ardian:JR1002108": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Fund Finance Infrastructure Stage - Mars 2027 I Paris (H/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Fund-Finance-Infrastructure-Stage---Mars-2027-I-Paris--H-F-_JR1002108"
+ },
+ "wd:ardian:JR1002111": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Capital Markets Stage - Mars 2027 | Paris (H/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Capital-Markets-Stage---Mars-2027---Paris--H-F-_JR1002111"
+ },
+ "wd:ardian:JR1002116": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Infrastructure Nature-Based Solutions Stage - Janvier 2027 I Paris (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Infrastructure-Nature-Based-Solutions-Stage---Janvier-2027-I-Paris--M-F-_JR1002116"
+ },
+ "wd:ardian:JR1002117": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Infrastructure Nature-Based Solutions Stage - Mars 2027 I Paris (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Infrastructure-Nature-Based-Solutions-Stage---Mars-2027-I-Paris--M-F-_JR1002117"
+ },
+ "wd:ardian:JR1002130": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Investor Relations Syndication Stage - Mars 2027 | Paris (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Investor-Relations-Syndication-Stage---Mars-2027---Paris--M-F-_JR1002130"
+ },
+ "wd:ardian:JR1002131": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "IT Documents & Privacy Stage - Janvier 2027 I Paris (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris-La-Dfense/IT-Documents---Privacy-Stage---Janvier-2027-I-Paris--M-F-_JR1002131"
+ },
  "wd:ardian:JR1002137": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
   "company": "Ardian",
@@ -25333,6 +26628,94 @@
   ],
   "title": "Affaires Publiques et Gouvernementales Stage - Mars 2027 | Paris (H/F)",
   "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Affaires-Publiques-et-Gouvernementales-Stage---Mars-2027---Paris--H-F-_JR1002137"
+ },
+ "wd:ardian:JR1002139": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Sustainability Stage - Mars 2027 I Paris (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Sustainability-Direct-Private-Equity-Stage---Mars-2027-I-Paris--M-F-_JR1002139"
+ },
+ "wd:ardian:JR1002170": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Legal-Structuration Stage - Juillet 2027 I Paris (H/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Legal-Structuration-Stage---Juillet-2027-I-Paris--H-F-_JR1002170"
+ },
+ "wd:ardian:JR1002186": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "HR Learning Stage - Janvier 2027 I Paris (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Learning-Intern_JR1002186"
+ },
+ "wd:ardian:JR1002217": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Real Estate Private Equity Intern - December 2026 - Q1 2027  / Frankfurt (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Real-Estate-Private-Equity-Intern---November-2026---Q1-2027----Frankfurt--M-F-_JR1002217"
+ },
+ "wd:ardian:JR1002221": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Secondaries & Primaries Intern - April 2027 / Frankfurt (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Secondaries---Primaries-Intern---April-2027---Frankfurt--M-F-_JR1002221"
+ },
+ "wd:ardian:JR1002222": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Secondaries & Primaries Intern - July 2027 / Frankfurt (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Secondaries---Primaries-Intern---July-2027---Frankfurt--M-F-_JR1002222"
+ },
+ "wd:ardian:JR1002229": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Mars-2027-I-Paris--H-F-_JR1002229"
+ },
+ "wd:ardian:JR1002232": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Fund Finance Secondaries & Primaries Intern -  starting now - Frankfurt (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Fund-Finance-Secondaries---Primaries-Intern----starting-now---Frankfurt--M-F-_JR1002232"
  },
  "wd:ardian:JR1002260": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
@@ -25367,6 +26750,39 @@
   "title": "Private Credit Intern - December 2026 | London",
   "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1"
  },
+ "wd:ardian:JR1002285": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Customized Solutions Intern - March & July 2027 | Zurich (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Zurich/Customized-Solutions-Intern---March---July-2027---Zurich--M-F-_JR1002285"
+ },
+ "wd:ardian:JR1002297": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Compliance Analyst Intern - July 2027 | Luxembourg (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Luxembourg/Compliance-Analyst-Intern---July-2027---Luxembourg--M-F-_JR1002297"
+ },
+ "wd:ardian:JR1002313": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Investor Solutions Intern - Internship June 2027- Frankfurt (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Investor-Solutions-Intern---Internship-June-2027--Frankfurt--M-F-_JR1002313"
+ },
  "wd:ardian:JR1002317": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
   "company": "Ardian",
@@ -25377,6 +26793,28 @@
   ],
   "title": "Buyout Intern - December 2026I Milan (M/F)",
   "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Buyout-Intern---December-2026I-Milan--M-F-_JR1002317"
+ },
+ "wd:ardian:JR1002323": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Private Equity Infrastructure Stage - Juillet ou Septembre 2027 | Paris (H/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Private-Equity-Infrastructure-Stage---Juillet-ou-Septembre-2027---Paris--H-F-_JR1002323"
+ },
+ "wd:ardian:JR1002339": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Private Equity-Co-investment Stage - Juillet 2027 | Paris (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Private-Equity-Co-investment-Stage---Juillet-2027---Paris--M-F-_JR1002339"
  },
  "wd:ardian:JR1002346": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
@@ -25401,15 +26839,27 @@
   "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Buyout-Intern---March-2027I-Milan--M-F-_JR1002349"
  },
  "wd:ardian:JR1002355": {
-  "board": null,
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
   "company": "Ardian",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Secondaries & Primaries Data Scientist Intern",
+  "title": "Secondaries & Primaries Data Science Intern - March 2027 | London",
   "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355"
+ },
+ "wd:ardian:JR1002358": {
+  "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "company": "Ardian",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Infrastructure Intern-January 2027|Milan (M/F)",
+  "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Infrastructure-Intern-January-2027-Milan--M-F-_JR1002358"
  },
  "wd:asml:J-00352656": {
   "board": null,
@@ -25512,7 +26962,7 @@
   "url": "https://wd1.myworkdaysite.com/recruiting/avnet/External/job/Bernburg-Germany/Werkstudent-Facility--m-w-d-_JR-023545"
  },
  "wd:avnet:JR-024792": {
-  "board": "workday:wd1.myworkdaysite.com:avnet:External",
+  "board": "workday:avnet.wd1.myworkdayjobs.com:avnet:external",
   "company": "avnet",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -25532,6 +26982,17 @@
   ],
   "title": "Year in Industry- Engineering",
   "url": "https://awepeople.wd3.myworkdayjobs.com/Grad_Careers/job/Reading-area/Year-in-Industry--Engineering_R30537"
+ },
+ "wd:bacardi:01682": {
+  "board": "workday:bacardi.wd3.myworkdayjobs.com:bacardi:Jobs_Bacardi",
+  "company": "bacardi",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Assistant Brand Manager M/F / Assistant.e Chef.fe de Produit Marketing H/F - Stage 6 mois",
+  "url": "https://bacardi.wd3.myworkdayjobs.com/Jobs_Bacardi/job/Paris-Ile-de-France/Assistant-Brand-Manager-M-F---Assistante-Cheffe-de-Produit-Marketing-H-F---Stage-6-mois_R26_01682"
  },
  "wd:bakerhughes:R158192": {
   "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
@@ -25722,6 +27183,7 @@
  },
  "wd:barclays:JR-0000129188": {
   "board": "workday:barclays.wd3.myworkdayjobs.com:barclays:External_Career_Site_Barclays",
+  "closed_at": "2026-12-02",
   "company": "Barclays",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -25919,16 +27381,15 @@
   "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358"
  },
  "wd:boeing:JR2026526963": {
-  "board": "workday:boeing.wd1.myworkdayjobs.com:boeing:external_careers",
+  "board": null,
   "company": "Boeing",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
   "title": "Intern Software Engineer",
-  "url": "https://boeing.wd1.myworkdayjobs.com/external_careers/job/POL---Gdansk-Poland/Intern-Software-Engineer_JR2026526963-1"
+  "url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/POL---Gdansk-Poland/Intern-Software-Engineer_JR2026526963-1"
  },
  "wd:borgwarner:R2026-4069": {
   "board": "workday:borgwarner.wd5.myworkdayjobs.com:borgwarner:BorgWarner_Careers",
@@ -26063,27 +27524,25 @@
   "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Internship---Process---Process-Safety-Engineering---bpTT_RQ118672"
  },
  "wd:brevanhoward:JR101584": {
-  "board": "workday:wd3.myworkdaysite.com:brevanhoward:BH_ExternalCareers",
+  "board": null,
   "company": "Brevan Howard",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 Summer Internship Program – Trading, London",
+  "title": "Trading Intern",
   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/London/XMLNAME-2027-Summer-Internship-Program---Trading--London_JR101584"
  },
  "wd:brevanhoward:JR101605": {
-  "board": "workday:wd3.myworkdaysite.com:brevanhoward:BH_ExternalCareers",
+  "board": null,
   "company": "Brevan Howard",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 Summer Internship Program - AI & Quantitative Analyst, London",
+  "title": "Quantitative Analyst Intern",
   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/London/AI---Quantitative-Analyst--London_JR101605"
  },
  "wd:brevanhoward:JR101607": {
@@ -26098,27 +27557,25 @@
   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/Geneva/XMLNAME-2027-Summer-Internship-Program---Trading--Geneva_JR101607"
  },
  "wd:brevanhoward:JR101609": {
-  "board": "workday:wd3.myworkdaysite.com:brevanhoward:BH_ExternalCareers",
+  "board": null,
   "company": "Brevan Howard",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "3 – 6 Month Off Cycle Internship",
+  "title": "Off Cycle Internship",
   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/Geneva/XMLNAME-3---6-Month-Off-Cycle-Internship_JR101609"
  },
  "wd:brevanhoward:JR101619": {
-  "board": "workday:wd3.myworkdaysite.com:brevanhoward:BH_ExternalCareers",
+  "board": null,
   "company": "Brevan Howard",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 Summer Internship Program – Systematic Trading, London",
+  "title": "Systematic Trading Intern - Systematic Trading",
   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/London/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading--London_JR101619"
  },
  "wd:brevanhoward:JR101633": {
@@ -26145,6 +27602,7 @@
  },
  "wd:cadence:R55913": {
   "board": "workday:cadence.wd1.myworkdayjobs.com:cadence:External_Careers",
+  "closed_at": "2026-12-02",
   "company": "Cadence Design Systems",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26188,8 +27646,20 @@
   "title": "Digital Electronics Engineer Intern",
   "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Digital-Electronics-Engineering-Intern--3-6-months-_R57319"
  },
+ "wd:carrier:30218523": {
+  "board": "workday:carrier.wd5.myworkdayjobs.com:carrier:jobs",
+  "company": "Carrier Global",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "FOS Praktikant/in Maschinenbau & Elektrotechnik",
+  "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/Viessmann-Shared-Service-GmbH-Viessmannstrae-1-35107-Allendorf-Eder-Germany/FOS-Praktikant-in-Maschinenbau---Elektrotechnik_30218523"
+ },
  "wd:carrier:30219361": {
   "board": "workday:carrier.wd5.myworkdayjobs.com:carrier:jobs",
+  "closed_at": "2026-12-02",
   "company": "Carrier Global",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26198,6 +27668,28 @@
   ],
   "title": "Intern Sælger",
   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/Denmark--Hedehusene/Intern-Slger_30219361-1"
+ },
+ "wd:carrier:30222537": {
+  "board": "workday:carrier.wd5.myworkdayjobs.com:carrier:jobs",
+  "company": "Carrier Global",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Ingénieur Logistique (H/F)",
+  "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/FRA3660-810-Route-De-ParisFranqueville-Saint-Pierre76520France/Stage---Ingnieur-Logistique--H-F-_30222537"
+ },
+ "wd:carrier:30222767": {
+  "board": "workday:carrier.wd5.myworkdayjobs.com:carrier:jobs",
+  "company": "Carrier Global",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Ingénierie - Optimisation des produits séries",
+  "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/FRA3660-810-Route-De-ParisFranqueville-Saint-Pierre76520France/Stage-Ingnierie---Optimisation-des-produits-sries_30222767"
  },
  "wd:cat:R0000384650": {
   "board": "workday:cat.wd5.myworkdayjobs.com:cat:CaterpillarCareers",
@@ -26210,8 +27702,240 @@
   "title": "2027 Summer Corporate Intern - Engineering",
   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Corporate-Intern---Engineering_R0000384650"
  },
+ "wd:cc:JCP": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant(e) de Vente - Boutique Mode",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistant-e--de-Vente---Boutique-Mode_JOBREQ00048315_JCP-1"
+ },
+ "wd:cc:JOBREQ00065140": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant(e) SAV, boutique Mode PARIS, JANVIER 2023",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistant-e--SAV--boutique-Mode-PARIS--JANVIER-2023_JOBREQ00065140"
+ },
+ "wd:cc:JOBREQ00065150": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant(e) Learning, boutique Mode Paris JANVIER 2023",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistant-e--Learning--boutique-Mode-Paris-JANVIER-2023_JOBREQ00065150-3"
+ },
+ "wd:cc:JOBREQ00065665": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant(e) Manager des Opérations, boutique ROISSY",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Roissy-En-France/STAGE---Assistant-e--Manager-des-Oprations--boutique-ROISSY_JOBREQ00065665"
+ },
+ "wd:cc:JOBREQ00070685": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant(e) de Vente été 2023 (ROISSY)",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Roissy-En-France/STAGE---Assistant-e--de-Vente-t-2023--ROISSY-_JOBREQ00070685"
+ },
+ "wd:cc:JOBREQ00070863": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - ASSISTANT(E) RESPONSABLE DES OPÉRATIONS BOUTIQUES MODE FRANCE PARIS (H/F), Juillet 2023",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/Intitul-de-l-offre-d-emploi-STAGE---Assistant-e--Manager-des-Oprations--boutique-Mode-PARIS--Juillet-2023_JOBREQ00070863"
+ },
+ "wd:cc:JOBREQ00070931": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant(e) de vente été 2023",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Cannes/STAGE---Assistant-e--de-vente-t-2023_JOBREQ00070931"
+ },
+ "wd:cc:JOBREQ00071160": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant Conseiller Beauté H/F -  Nord OUEST",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistant-Conseiller-Beaut-H-F----Nord-OUEST_JOBREQ00071160-1"
+ },
+ "wd:cc:JOBREQ00071161": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant Conseiller Beauté H/F - Sud EST",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistant-Conseiller-Beaut-H-F---Sud-EST_JOBREQ00071161"
+ },
+ "wd:cc:JOBREQ00071162": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant Conseiller Beauté H/F - Sud OUEST",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistant-Conseiller-Beaut-H-F---Sud-OUEST_JOBREQ00071162-3"
+ },
+ "wd:cc:JOBREQ00071164": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant Conseiller Beauté H/F - Paris",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistant-Conseiller-Beaut-H-F---Paris_JOBREQ00071164"
+ },
+ "wd:cc:JOBREQ00071529": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant Conseiller Beauté H/F - French Riviera",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE-Assistant-Conseiller-Beaut-H-F---SUD-OUEST_JOBREQ00071529"
+ },
+ "wd:cc:JOBREQ00071620": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant(e) de Vente été 2023 (Paris)",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistant-e--de-Vente-t-2023--Paris-_JOBREQ00071620"
+ },
+ "wd:cc:JOBREQ00088481": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Renfort Eté - Conseiller de Vente Parfum Beauté",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/Stage-Renfort-Et---Conseiller-de-Vente-Parfum-Beaut_JOBREQ00088481"
+ },
+ "wd:cc:JOBREQ00108613": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Conseiller Beauté (H/F) - Juillet 2026 / Paris",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Conseiller-Beaut--H-F----Juin-2026---Paris_JOBREQ00108613-1"
+ },
+ "wd:cc:JOBREQ00117283": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant.e Learning - Boutiques Mode Paris - Janvier 2027",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistante-Learning---Boutiques-Mode-Paris---Janvier-2027_JOBREQ00117283-4"
+ },
+ "wd:cc:JOBREQ00117290": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE - Assistant.e de Vente - Bon Marché -  Janvier 2027",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE---Assistante-de-Vente---Boutiques-Mode-Paris----Janvier-2027_JOBREQ00117290-1"
+ },
+ "wd:cc:JOBREQ00118087": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage – Assistant.e Designer Broderies (H/F/X) – Mode – Mars 2027",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/Stage---Assistante-Designer-Broderies--H-F-X----Mode---Mars-2027_JOBREQ00118087"
+ },
+ "wd:cc:JOBREQ00118090": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship – Knitwear Designer Assistant (M/F/X) - Fashion - March 2027",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/Internship---Knitwear-Designer-Assistant--M-F-X----Fashion---March-2027_JOBREQ00118090"
+ },
+ "wd:cc:JOBREQ00118272": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship – Boutique Stock – Brussels – March 2027 – M/F/D",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Brussels/Internship---Boutique-Stock---Brussels---March-2027---M-F-D_JOBREQ00118272"
+ },
+ "wd:cc:JOBREQ00118589": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Shoes  Industrialization  Intern – Stage Curricolare",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Firenze-Osmannoro/Shoes--Industrialization--Intern---Stage-Curricolare_JOBREQ00118589"
+ },
  "wd:cc:JOBREQ00118885": {
   "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "closed_at": "2026-12-02",
   "company": "cc",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26223,6 +27947,7 @@
  },
  "wd:cc:JOBREQ00118911": {
   "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "closed_at": "2026-12-02",
   "company": "cc",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26232,8 +27957,20 @@
   "title": "Werkstudent:in Fragrance & Beauty (m/w/d) Boutique CHANEL Parfums & Beauté Hamburg",
   "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Hamburg/Werkstudent-in-Fragrance---Beauty--m-w-d--Boutique-CHANEL-Parfums---Beaut-Hamburg_JOBREQ00118911"
  },
+ "wd:cc:JOBREQ00119100": {
+  "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "company": "cc",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Assistant Approvisionnement Joaillerie - Horlogerie Joaillerie - Mars 2027",
+  "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/Chanel---Stage---Assistant-Approvisionnement-Joaillerie---Horlogerie-Joaillerie---Mars-2027_JOBREQ00119100"
+ },
  "wd:cc:JOBREQ00119394": {
   "board": "workday:cc.wd3.myworkdayjobs.com:cc:ChanelCareers",
+  "closed_at": "2026-12-02",
   "company": "cc",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26321,29 +28058,120 @@
   "url": "https://cerved.wd3.myworkdayjobs.com/cerved/job/Mangone-Italy/Financial-Data-Analyst-Intern_R-0000003669"
  },
  "wd:cgg:JR101336": {
-  "board": null,
+  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
   "company": "Viridien",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Software Engineer Intern",
-  "url": "https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Crawley-United-Kingdom/Software-Engineering-Intern_JR101336-1"
+  "title": "Software Engineering Intern",
+  "url": "https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Crawley-United-Kingdom/Software-Engineering-Intern_JR101336"
  },
- "wd:cgg:JR101543": {
-  "board": null,
+ "wd:cgg:JR101480": {
+  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
   "company": "Viridien",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API"
+  ],
+  "title": "Junior Internal Auditor - Internship",
+  "url": "https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Massy-France/Junior-Internal-Auditor---Internship_JR101480"
+ },
+ "wd:cgg:JR101518": {
+  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
+  "company": "Viridien",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Geophysicist Processing Intern",
+  "url": "https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Massy-France/Geophysicist-Processing-Intern_JR101518-2"
+ },
+ "wd:cgg:JR101521": {
+  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
+  "company": "Viridien",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Geoscientist Researcher - Internship (6 months)",
+  "url": "https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Massy-France/Geoscientist-Researcher---Internship--6-months-_JR101521"
+ },
+ "wd:cgg:JR101543": {
+  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
+  "company": "Viridien",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API",
    "speedyapply"
   ],
   "title": "Software Web Developer Intern",
-  "url": "https://cgg.wd103.myworkdayjobs.com/en-US/viridiengraduate/job/Massy-France/Software-Web-Developer-Intern_JR101543"
+  "url": "https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Massy-France/Software-Web-Developer-Intern_JR101543"
+ },
+ "wd:cgg:JR101544": {
+  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
+  "company": "Viridien",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "HPC Intern - Compiler Evaluation & Performance Analysis",
+  "url": "https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Massy-France/IA-Software-Engineer-Intern_JR101544"
+ },
+ "wd:cgg:JR101550": {
+  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
+  "company": "Viridien",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Imaging Geophysicist Summer Internship (Oslo, Norway)",
+  "url": "https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Oslo-Norway/Imaging-Geophysicist-Summer-Internship--Oslo--Norway-_JR101550"
+ },
+ "wd:cgg:JR101552": {
+  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
+  "company": "Viridien",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Imaging Geophysicist Summer Internship 2027",
+  "url": "https://cgg.wd103.myworkdayjobs.com/viridiengraduate/job/Crawley-United-Kingdom/Imaging-Geophysicist-Summer-Internship-2027_JR101552"
+ },
+ "wd:churchdwight:R2026-15688": {
+  "board": "workday:churchdwight.wd1.myworkdayjobs.com:churchdwight:chdcareers",
+  "company": "Church & Dwight",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Marketing Intern",
+  "url": "https://churchdwight.wd1.myworkdayjobs.com/chdcareers/job/UK-London-Office/Marketing-Intern_R2026-15688-2"
+ },
+ "wd:churchdwight:R2026-15690": {
+  "board": "workday:churchdwight.wd1.myworkdayjobs.com:churchdwight:chdcareers",
+  "company": "Church & Dwight",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "QC Laboratory Intern",
+  "url": "https://churchdwight.wd1.myworkdayjobs.com/chdcareers/job/Folkestone-Kent-United-Kingdom/QC-Laboratory-Intern_R2026-15690-1"
  },
  "wd:circlek:R530734": {
   "board": "workday:circlek.wd3.myworkdayjobs.com:circlek:circlekstorejobs",
+  "closed_at": "2026-12-02",
   "company": "circlek",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26355,6 +28183,7 @@
  },
  "wd:circlek:R601570": {
   "board": "workday:circlek.wd3.myworkdayjobs.com:circlek:circlekstorejobs",
+  "closed_at": "2026-12-02",
   "company": "circlek",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26478,16 +28307,15 @@
   "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---London/Product-Management-Intern_R12199"
  },
  "wd:cloudera:261521": {
-  "board": "workday:cloudera.wd5.myworkdayjobs.com:cloudera:external_career",
+  "board": null,
   "company": "Cloudera",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
-  "title": "Software Engineering Intern – Cloud and Platform Systems (Hungary based students only)",
-  "url": "https://cloudera.wd5.myworkdayjobs.com/external_career/job/Hungary--Budapest/Software-Engineering-Intern_261521-2"
+  "title": "Software Engineering Intern",
+  "url": "https://cloudera.wd5.myworkdayjobs.com/en-US/external_career/job/Hungary--Budapest/Software-Engineering-Intern_261521-2"
  },
  "wd:cloudera:261567": {
   "board": "workday:cloudera.wd5.myworkdayjobs.com:cloudera:external_career",
@@ -26545,8 +28373,8 @@
   "url": "https://corteva.wd5.myworkdayjobs.com/corteva/job/Guyancourt-le-de-France-France/STAGE-2027---Dploiement-de-solutions-et-projets-de-biocontrle_248466W"
  },
  "wd:criteo:r13375": {
-  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:Criteo_Career_Site",
-  "company": "criteo",
+  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:criteo_career_site",
+  "company": "Criteo",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
@@ -26557,8 +28385,8 @@
   "url": "https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Grenoble/Software-Engineer-Intern---Backend-or-Fullstack_r13375"
  },
  "wd:criteo:r16311": {
-  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:Criteo_Career_Site",
-  "company": "criteo",
+  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:criteo_career_site",
+  "company": "Criteo",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
@@ -26569,8 +28397,8 @@
   "url": "https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Paris/Software-Engineer-Intern---Front-End-or-Fullstack_r16311"
  },
  "wd:criteo:r19935": {
-  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:Criteo_Career_Site",
-  "company": "criteo",
+  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:criteo_career_site",
+  "company": "Criteo",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
@@ -26580,8 +28408,8 @@
   "url": "https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Paris/Research-Intern_r19935"
  },
  "wd:criteo:r21058": {
-  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:Criteo_Career_Site",
-  "company": "criteo",
+  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:criteo_career_site",
+  "company": "Criteo",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
@@ -26591,15 +28419,15 @@
   "url": "https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Barcelona/Account-Strategist-Intern-Northern-Europe_r21058"
  },
  "wd:criteo:r21059": {
-  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:Criteo_Career_Site",
-  "company": "criteo",
+  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:criteo_career_site",
+  "company": "Criteo",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
    "job board API"
   ],
   "title": "Account Strategist Intern Northern Europe - Dutch or Nordic speaker",
-  "url": "https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Barcelona/Account-Strategist-Intern-Northern-Europe---Dutch-or-Nordic-speaker_r21059"
+  "url": "https://criteo.wd3.myworkdayjobs.com/criteo_career_site/job/Barcelona/Account-Strategist-Intern-Northern-Europe---Dutch-or-Nordic-speaker_r21059"
  },
  "wd:criteo:r21068": {
   "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:Criteo_Career_Site",
@@ -26614,15 +28442,15 @@
   "url": "https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Barcelona/BI-Analyst-Intern_r21068"
  },
  "wd:criteo:r21166": {
-  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:Criteo_Career_Site",
-  "company": "criteo",
+  "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:criteo_career_site",
+  "company": "Criteo",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
    "job board API"
   ],
   "title": "Account Strategist Intern Italy & Iberia",
-  "url": "https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Barcelona/Account-Strategist-Intern-Italy---Iberia_r21166"
+  "url": "https://criteo.wd3.myworkdayjobs.com/criteo_career_site/job/Barcelona/Account-Strategist-Intern-Italy---Iberia_r21166"
  },
  "wd:criteo:r21190": {
   "board": "workday:criteo.wd3.myworkdayjobs.com:criteo:Criteo_Career_Site",
@@ -26708,7 +28536,7 @@
   "url": "https://danaher.wd1.myworkdayjobs.com/en-US/danaherjobs/job/Uppsala-Sweden/Intern-PLC-developer-thesis-worker_R1320652"
  },
  "wd:draftkings:JR15150": {
-  "board": "workday:draftkings.wd1.myworkdayjobs.com:draftkings:Campus_Career_Portal",
+  "board": "workday:draftkings.wd1.myworkdayjobs.com:draftkings:campus_career_portal",
   "company": "DraftKings",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26718,7 +28546,40 @@
    "speedyapply"
   ],
   "title": "Software Engineering Intern (Summer 2027)",
-  "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/London-UK/Software-Engineering-Intern--Summer-2027-_JR15150"
+  "url": "https://draftkings.wd1.myworkdayjobs.com/campus_career_portal/job/London-UK/Software-Engineering-Intern--Summer-2027-_JR15150"
+ },
+ "wd:dyson:JR37889": {
+  "board": "workday:dyson.wd3.myworkdayjobs.com:dyson:dyson_careers",
+  "company": "dyson",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "E-Commerce Key Account Intern (January Start date)",
+  "url": "https://dyson.wd3.myworkdayjobs.com/dyson_careers/job/Netherlands---Amsterdam-Office/Intern_JR37889"
+ },
+ "wd:dyson:JR39064": {
+  "board": "workday:dyson.wd3.myworkdayjobs.com:dyson:dyson_careers",
+  "company": "dyson",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Marketing Intern - Home Category (January Start date)",
+  "url": "https://dyson.wd3.myworkdayjobs.com/dyson_careers/job/Netherlands---Amsterdam-Office/Intern_JR39064"
+ },
+ "wd:ecolab:R00310653": {
+  "board": "workday:ecolab.wd1.myworkdayjobs.com:ecolab:ecolab_external",
+  "company": "ecolab",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Talent Acquisition Intern",
+  "url": "https://ecolab.wd1.myworkdayjobs.com/Ecolab_External/job/ESP---Catalonia---Barcelona/TA-Intern_R00310653"
  },
  "wd:econicpartners:JR1058": {
   "board": "workday:econicpartners.wd501.myworkdayjobs.com:econicpartners:econicpartnerscareers",
@@ -26797,6 +28658,28 @@
   "title": "Werkstudent*in für Administration und Projekt Management",
   "url": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Germany-Garching/Werkstudent-in-fr-Administration-und-Projekt-Management_Req-52298"
  },
+ "wd:elanco:R0027088": {
+  "board": "workday:elanco.wd5.myworkdayjobs.com:elanco:External_Career",
+  "company": "elanco",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "O2C Credit & Collections Intern with Dutch",
+  "url": "https://elanco.wd5.myworkdayjobs.com/External_Career/job/PL---Warszawa/O2C-Credit---Collections-Intern-with-Dutch_R0027088-1"
+ },
+ "wd:elanco:R0027089": {
+  "board": "workday:elanco.wd5.myworkdayjobs.com:elanco:External_Career",
+  "company": "elanco",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "O2C Credit & Collections Intern with German",
+  "url": "https://elanco.wd5.myworkdayjobs.com/External_Career/job/PL---Warszawa/O2C-Credit---Collections-Intern-with-German_R0027089-1"
+ },
  "wd:endurance:R4953": {
   "board": "workday:endurance.wd103.myworkdayjobs.com:endurance:SompoInternational",
   "company": "endurance",
@@ -26831,40 +28714,44 @@
   "url": "https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Milan-Italy/Internship-Permitting-Impact-Assessment--Focus-on-Data-Centers-_R00032732-1"
  },
  "wd:expedia:R-110540": {
-  "board": null,
+  "board": "workday:expedia.wd108.myworkdayjobs.com:expedia:private",
   "company": "Expedia Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Applied Science Intern",
+  "title": "Applied Science Intern - Masters - 2027 - London",
   "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---Masters---2027---London_R-110540"
  },
  "wd:expedia:R-110545": {
-  "board": null,
+  "board": "workday:expedia.wd108.myworkdayjobs.com:expedia:private",
   "company": "Expedia Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Mobile Engineer Intern",
+  "title": "Mobile Engineering Intern - 2027 - London",
   "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Mobile-Engineering-Intern---2027---London_R-110545"
  },
  "wd:expedia:R-110737": {
-  "board": null,
+  "board": "workday:expedia.wd108.myworkdayjobs.com:expedia:private",
   "company": "Expedia Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Machine Learning Science Intern",
-  "url": "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737"
+  "title": "Applied Science Intern - PhD - 2027 - London",
+  "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737-2"
  },
  "wd:finning:R-2026-3960": {
   "board": "workday:finning.wd3.myworkdayjobs.com:finning:External",
+  "closed_at": "2026-12-02",
   "company": "finning",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26873,6 +28760,248 @@
   ],
   "title": "Project Intern",
   "url": "https://finning.wd3.myworkdayjobs.com/External/job/Dublin-IE/Project-Intern_R-2026-3960"
+ },
+ "wd:flir:REQ34591": {
+  "board": "workday:flir.wd1.myworkdayjobs.com:flir:flircareers",
+  "company": "Teledyne",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Ingénieur(e) Qualité Industrielle",
+  "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/France---Grenoble/XMLNAME--INTERN-APPRENTICE--Manufacturing-Quality-Engineer_REQ34591"
+ },
+ "wd:flir:REQ36849": {
+  "board": "workday:flir.wd1.myworkdayjobs.com:flir:flircareers",
+  "company": "Teledyne",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Logiciels Embarqués",
+  "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/France---Grenoble/Internship-Embedded-System-Design_REQ36849-1"
+ },
+ "wd:flir:REQ37355": {
+  "board": "workday:flir.wd1.myworkdayjobs.com:flir:flircareers",
+  "company": "Teledyne",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Qualité & Gestion de Produit – Dispositifs Médicaux /  Internship - Product Management Dental scope",
+  "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/France---Grenoble/Stage-Qualit---Gestion-de-Produit---Dispositifs-Mdicaux----Internship---Product-Management-Dental-scope_REQ37355"
+ },
+ "wd:fourseasons:REQ10368920": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship Opportunities 2027 Four Seasons Hotel Ritz Lisbon",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Lisbon/Internship-Opportunities-2026_REQ10368920"
+ },
+ "wd:fourseasons:REQ10382217": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Guest Services Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Florence/Guest-Services-Intern_REQ10382217-1"
+ },
+ "wd:fourseasons:REQ10390798": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "2026/2027 Winter&Spring Internship opportunities- Four Seasons Hotel Madrid",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Madrid/XMLNAME-2026-2027-Winter-Spring-Internship-opportunities--Four-Seasons-Hotel-Madrid_REQ10390798"
+ },
+ "wd:fourseasons:REQ10394267": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern – Concierge (Seasons 2027)",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Athens-Astir-Palace/Intern---Concierge_REQ10394267"
+ },
+ "wd:fourseasons:REQ10394273": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern – Front Desk (Season 2027)",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Athens-Astir-Palace/Intern---Front-Desk_REQ10394273"
+ },
+ "wd:fourseasons:REQ10394274": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern – People & Culture",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Athens-Astir-Palace/Intern---People---Culture_REQ10394274"
+ },
+ "wd:fourseasons:REQ10394275": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern – Culinary (Season 2027)",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Athens-Astir-Palace/Intern---Culinary_REQ10394275"
+ },
+ "wd:fourseasons:REQ10394276": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern – F&B Service (Season 2027)",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Athens-Astir-Palace/Intern---F-B-Service_REQ10394276"
+ },
+ "wd:fourseasons:REQ10396755": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Reservations Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/Reservations-Intern_REQ10396755"
+ },
+ "wd:fourseasons:REQ10396756": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Sales Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/Sales-Intern_REQ10396756"
+ },
+ "wd:fourseasons:REQ10396758": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Digital Marketing & Social Media Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/Digital-Marketing---Social-Media-Intern_REQ10396758"
+ },
+ "wd:fourseasons:REQ10396759": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Sales & Catering Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/Sales---Catering-Intern_REQ10396759"
+ },
+ "wd:fourseasons:REQ10396760": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Front Desk Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/Front-Desk-Intern_REQ10396760"
+ },
+ "wd:fourseasons:REQ10396761": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Housekeeping Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/Housekeeping-Intern_REQ10396761"
+ },
+ "wd:fourseasons:REQ10396763": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "SPA Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/SPA-Intern_REQ10396763"
+ },
+ "wd:fourseasons:REQ10396764": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Finance Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/Finance-Intern_REQ10396764"
+ },
+ "wd:fourseasons:REQ10396765": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "IT Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/IT-Intern_REQ10396765"
+ },
+ "wd:fourseasons:REQ10397413": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Food & Beverage Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Milan/Food---Beverage-Intern_REQ10397413"
+ },
+ "wd:fourseasons:REQ10398884": {
+  "board": "workday:fourseasons.wd3.myworkdayjobs.com:fourseasons:search",
+  "company": "fourseasons",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Revenue Intern",
+  "url": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Florence/Revenue-Intern_REQ10398884"
  },
  "wd:freseniusmedicalcare:R0277001": {
   "board": "workday:freseniusmedicalcare.wd3.myworkdayjobs.com:freseniusmedicalcare:fme",
@@ -26921,7 +29050,6 @@
  },
  "wd:freudenberg:00106249": {
   "board": "workday:freudenberg.wd3.myworkdayjobs.com:freudenberg:freudenberg-group",
-  "closed_at": "2026-12-02",
   "company": "freudenberg",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26933,7 +29061,6 @@
  },
  "wd:freudenberg:00106443": {
   "board": "workday:freudenberg.wd3.myworkdayjobs.com:freudenberg:freudenberg-group",
-  "closed_at": "2026-12-02",
   "company": "freudenberg",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26942,6 +29069,138 @@
   ],
   "title": "Working Student Strategic Procurement (f, m, d)",
   "url": "https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Mnchen/Working-Student--f--m--d-_R_00106443-1"
+ },
+ "wd:freudenberg:00109147": {
+  "board": "workday:freudenberg.wd3.myworkdayjobs.com:freudenberg:freudenberg-group",
+  "company": "freudenberg",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Working Student",
+  "url": "https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Mnchen/Working-Student_R_00109147"
+ },
+ "wd:freudenberg:00110063": {
+  "board": "workday:freudenberg.wd3.myworkdayjobs.com:freudenberg:freudenberg-group",
+  "company": "freudenberg",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship HR Admin with German",
+  "url": "https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Brasov/Internship-HR-Admin-with-German_R_00110063"
+ },
+ "wd:fticonsulting:JR260691": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "2027 Stage Ressources Humaines",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/Intern--Human-Resources_JR260691"
+ },
+ "wd:fticonsulting:JR260759": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "2027 Intern, Forensic Accounting, Investigation & Compliance",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/Intern--Forensic---Litigation-Consulting--FAAS_JR260759"
+ },
+ "wd:fticonsulting:JR260885": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern, Construction Solutions, Forensic Litigation Consulting",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Madrid-Spain/Intern--Construction-Solutions--Forensic-Litigation-Consulting_JR260885"
+ },
+ "wd:fticonsulting:JR261129": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "2027 Intern, Corporate Finance",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Corporate-Finance_JR261129"
+ },
+ "wd:fticonsulting:JR261157": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant (m/w/d), Public & Governmental Affairs, Strategic Communications",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Berlin-Germany/Praktikant--m-w-d---Public---Governmental-Affairs--Strategic-Communications_JR261157"
+ },
+ "wd:fticonsulting:JR261161": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant/Werkstudent (m/w/d), Digital, Insights & AI, Strategic Communications",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Digital---Insights--Strategic-Communications_JR261161"
+ },
+ "wd:fticonsulting:JR261446": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern, Consultant Cyber Threat Intelligence (CTI) & Investigation numérique (DFIR)",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/Intern--Consultant-Cyber-Threat-Intelligence--CTI----Investigation-numrique--DFIR-_JR261446"
+ },
+ "wd:fticonsulting:JR261694": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant (m/w/d) M&A und Transaction Advisory",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Munchen-Germany/Praktikant--m-w-d--M-A-und-Transaction-Advisory_JR261694"
+ },
+ "wd:fticonsulting:JR261735": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant/Werkstudent (m/w/d) Marketing & Communications",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant-Werkstudent--m-w-d--Marketing---Communications_JR261735"
+ },
+ "wd:fticonsulting:JR261872": {
+  "board": "workday:fticonsulting.wd108.myworkdayjobs.com:fticonsulting:FTIConsultingCareers",
+  "company": "fticonsulting",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "2027 Intern, Economic & Financial Consulting",
+  "url": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872"
  },
  "wd:gehc:R4047832": {
   "board": "workday:gehc.wd5.myworkdayjobs.com:gehc:gehc_externalsite",
@@ -26966,7 +29225,7 @@
   "url": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/ITA01-01-Milan-Via-Privata-Galeno-36/Tender-and-Quote-Intern_R4048759-2"
  },
  "wd:gevernova:R5037514": {
-  "board": "workday:gevernova.wd5.myworkdayjobs.com:gevernova:only_confidential_executive_recruiting",
+  "board": "workday:gevernova.wd5.myworkdayjobs.com:gevernova:vernova_externalsite",
   "company": "GE Vernova",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -26974,7 +29233,18 @@
    "job board API"
   ],
   "title": "Werkstudent im Bereich Marketing & Communications (m/w/d)",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Berlin/Werkstudent-im-Bereich-Marketing---Communications--m-w-d-_R5037514-1"
+  "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Berlin/Werkstudent-im-Bereich-Marketing---Communications--m-w-d-_R5037514-2"
+ },
+ "wd:gevernova:R5056035": {
+  "board": "workday:gevernova.wd5.myworkdayjobs.com:gevernova:vernova_externalsite",
+  "company": "GE Vernova",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stagiaire",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Massy/Stagiaire_R5056035-2"
  },
  "wd:gevernova:R5057006": {
   "board": null,
@@ -26988,18 +29258,30 @@
   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Software-Engineering-Intern_R5057006-2"
  },
  "wd:gevernova:R5058035": {
-  "board": null,
+  "board": "workday:gevernova.wd5.myworkdayjobs.com:gevernova:vernova_externalsite",
   "company": "GE Vernova",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
-  "title": "Werkstudent im Bereich Software-Engineering - m/w/d",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Berlin/Werkstudent-im-Bereich-Software-Engineering--m-w-d-_R5058035-2"
+  "title": "Werkstudent im Bereich Software-Engineering (m/w/d)",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Berlin/Werkstudent-im-Bereich-Software-Engineering--m-w-d-_R5058035-2"
+ },
+ "wd:gevernova:R5058963": {
+  "board": "workday:gevernova.wd5.myworkdayjobs.com:gevernova:vernova_externalsite",
+  "company": "GE Vernova",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stagiaire Acheteur Composants électroniques / mécaniques (H/F)",
+  "url": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Massy/Stagiaire-Acheteur-Composants-lectroniques---mcaniques--H-F-_R5058963-1"
  },
  "wd:gevernova:R5060536": {
-  "board": "workday:gevernova.wd5.myworkdayjobs.com:gevernova:only_confidential_executive_recruiting",
+  "board": "workday:gevernova.wd5.myworkdayjobs.com:gevernova:vernova_externalsite",
   "company": "GE Vernova",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27007,10 +29289,11 @@
    "job board API"
   ],
   "title": "Werkstudent Project Management m/w/d",
-  "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Berlin/Werkstudent-Project-Management-m-w-d_R5060536-2"
+  "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Berlin/Werkstudent-Project-Management-m-w-d_R5060536-3"
  },
  "wd:globalfoundries:JR-2604238": {
   "board": "workday:globalfoundries.wd1.myworkdayjobs.com:globalfoundries:external",
+  "closed_at": "2026-12-02",
   "company": "globalfoundries",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27044,6 +29327,7 @@
  },
  "wd:globalfoundries:JR-2604434": {
   "board": "workday:globalfoundries.wd1.myworkdayjobs.com:globalfoundries:external",
+  "closed_at": "2026-12-02",
   "company": "globalfoundries",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27088,6 +29372,7 @@
  },
  "wd:globalfoundries:JR-2604469": {
   "board": "workday:globalfoundries.wd1.myworkdayjobs.com:globalfoundries:external",
+  "closed_at": "2026-12-02",
   "company": "globalfoundries",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27099,6 +29384,7 @@
  },
  "wd:globalfoundries:JR-2604575": {
   "board": "workday:globalfoundries.wd1.myworkdayjobs.com:globalfoundries:external",
+  "closed_at": "2026-12-02",
   "company": "globalfoundries",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27109,59 +29395,64 @@
   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Industrial-Engineering-Intern--Summer-2027-_JR-2604575"
  },
  "wd:gresearch:R3679": {
-  "board": null,
+  "board": "workday:gresearch.wd103.myworkdayjobs.com:gresearch:G-Research",
   "company": "G-Research",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Data Science Intern",
+  "title": "Data Science Internship",
   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679"
  },
  "wd:gresearch:R3682": {
-  "board": null,
+  "board": "workday:gresearch.wd103.myworkdayjobs.com:gresearch:G-Research",
   "company": "G-Research",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Machine Learning Research Intern",
+  "title": "Machine Learning Research Internship",
   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Research-Internship_R3682"
  },
  "wd:gresearch:R3686": {
-  "board": null,
+  "board": "workday:gresearch.wd103.myworkdayjobs.com:gresearch:G-Research",
   "company": "G-Research",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Natural Language Processing Intern",
+  "title": "Natural Language Processing Internship",
   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Natural-Language-Processing-Internship_R3686"
  },
  "wd:gresearch:R3691": {
-  "board": null,
+  "board": "workday:gresearch.wd103.myworkdayjobs.com:gresearch:G-Research",
   "company": "G-Research",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Quantitative Research Internship",
+  "title": "Quant Research Internship",
   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Quant-Research-Internship_R3691"
  },
  "wd:gresearch:R3746": {
-  "board": null,
+  "board": "workday:gresearch.wd103.myworkdayjobs.com:gresearch:G-Research",
   "company": "G-Research",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify",
    "speedyapply"
   ],
-  "title": "Software Engineer Intern",
+  "title": "Software Engineering Internship",
   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Software-Engineering-Intern_R3746"
  },
  "wd:gresearch:R3759": {
@@ -27176,26 +29467,28 @@
   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/HR-Placement-Year_R3759"
  },
  "wd:gresearch:R3773": {
-  "board": null,
+  "board": "workday:gresearch.wd103.myworkdayjobs.com:gresearch:G-Research",
   "company": "G-Research",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Machine Learning Engineer Intern",
+  "title": "Machine Learning Engineer Internship",
   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Engineer-Intern_R3773"
  },
  "wd:gresearch:R3883": {
-  "board": null,
+  "board": "workday:gresearch.wd103.myworkdayjobs.com:gresearch:G-Research",
   "company": "G-Research",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
   "title": "Infrastructure Software Engineering Internship",
-  "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883"
+  "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883"
  },
  "wd:greystar:0206274": {
   "board": "workday:greystar.wd1.myworkdayjobs.com:greystar:International_Career_Site",
@@ -27296,6 +29589,17 @@
   "title": "Werkstudent (m/w/d) Logistik am Flughafen Köln/Bonn",
   "url": "https://hcmportal.wd5.myworkdayjobs.com/Search/job/DE---KOELN-COLOGNE-AIRPORT-FACILITY-DECGN/Werkstudent--m-w-d--Logistik-am-Flughafen-Kln-Bonn_R26036471"
  },
+ "wd:heidelbergmaterials:JR10009337": {
+  "board": "workday:heidelbergmaterials.wd3.myworkdayjobs.com:heidelbergmaterials:global_hm_career_site",
+  "company": "heidelbergmaterials",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant (w/m/d) oder Bachelor-/Masterand (w/m/d)",
+  "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Burglengenfeld/Werkstudent--m-w-d--oder-Bachelor--Masterand--m-w-d-_JR10009337"
+ },
  "wd:heidelbergmaterials:JR10018883": {
   "board": "workday:heidelbergmaterials.wd3.myworkdayjobs.com:heidelbergmaterials:global_hm_career_site",
   "company": "heidelbergmaterials",
@@ -27305,7 +29609,7 @@
    "job board API"
   ],
   "title": "Werkstudent (m/w/d) Einkauf Deutschland",
-  "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Heidelberg/Werkstudent--m-w-d--Einkauf-Deutschland_JR10018883"
+  "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Heidelberg/Werkstudent--m-w-d--Einkauf-Deutschland_JR10018883"
  },
  "wd:heidelbergmaterials:JR10019989": {
   "board": "workday:heidelbergmaterials.wd3.myworkdayjobs.com:heidelbergmaterials:global_hm_career_site",
@@ -27316,7 +29620,7 @@
    "job board API"
   ],
   "title": "Werkstudent (m/w/d) Legal Commercial",
-  "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Heidelberg/Werkstudent--m-w-d--Legal-Commercial_JR10019989"
+  "url": "https://heidelbergmaterials.wd3.myworkdayjobs.com/Global_HM_Career_Site/job/Heidelberg/Werkstudent--m-w-d--Legal-Commercial_JR10019989"
  },
  "wd:heinz:R-96047": {
   "board": "workday:heinz.wd1.myworkdayjobs.com:heinz:KraftHeinz_Careers",
@@ -27331,6 +29635,7 @@
  },
  "wd:hitachi:R0137885": {
   "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "closed_at": "2026-12-02",
   "company": "Hitachi Energy",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27342,6 +29647,7 @@
  },
  "wd:hitachi:R0141649": {
   "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "closed_at": "2026-12-02",
   "company": "Hitachi Energy",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27353,6 +29659,7 @@
  },
  "wd:hitachi:R0145284": {
   "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "closed_at": "2026-12-02",
   "company": "Hitachi Energy",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27362,8 +29669,75 @@
   "title": "Werkstudent (m/w/d) Business Continuity Management",
   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stuttgart-Baden-Wrttemberg-Germany/Werkstudent--m-w-d--Business-Continuity-Management_R0145284"
  },
+ "wd:hitachi:R0153126": {
+  "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "company": "Hitachi Energy",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage ouvrier - Gestion matériel informatique H/F",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/Stage-ouvrier---Gestion-matriel-informatique-H-F_R0153126"
+ },
+ "wd:hitachi:R0153228": {
+  "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "company": "Hitachi Energy",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE – Ingénieur Data Scientist et Simulation H/F",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-et-Simulation-H-F_R0153228"
+ },
+ "wd:hitachi:R0153229": {
+  "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "company": "Hitachi Energy",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE – Ingénieur Agentic AI Optimisation Trafic Ferroviaire H/F",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Agentic-AI-Optimisation-Trafic-Ferroviaire-H-F_R0153229"
+ },
+ "wd:hitachi:R0153230": {
+  "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "company": "Hitachi Energy",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE – Ingénieur Computer Vision  H/F",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Computer-Vision--H-F_R0153230"
+ },
+ "wd:hitachi:R0153231": {
+  "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "company": "Hitachi Energy",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE – Ingénieur IA / Computer Vision – Génération de données vidéos synthétiques H/F",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Computer-Vision-Simulation-H-F_R0153231"
+ },
+ "wd:hitachi:R0153232": {
+  "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "company": "Hitachi Energy",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "STAGE – Ingénieur Data Scientist Agentic AI H/F",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Vlizy-Villacoublay-le-de-France-France/STAGE---Ingnieur-Data-Scientist-Agentic-AI-H-F_R0153232"
+ },
  "wd:hitachi:R0153767": {
   "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "closed_at": "2026-12-02",
   "company": "Hitachi Energy",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27375,6 +29749,7 @@
  },
  "wd:hitachi:R1008408": {
   "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "closed_at": "2026-12-02",
   "company": "Hitachi Energy",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27386,6 +29761,7 @@
  },
  "wd:hitachi:R1012904": {
   "board": "workday:hitachi.wd1.myworkdayjobs.com:hitachi:hitachi",
+  "closed_at": "2026-12-02",
   "company": "Hitachi Energy",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27406,6 +29782,50 @@
   "title": "Browser Software Engineer Intern",
   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Cambridge-Cambridgeshire-United-Kingdom/Browser-Software-Engineer-Intern_3160410"
  },
+ "wd:hp:UNI3930": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Data Science Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3930-1"
+ },
+ "wd:hp:UNI3977": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Project Management Intern – Scrum Master Support",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3977"
+ },
+ "wd:hp:UNI4458": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Process Mining & Process Improvement Internship",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Process-Mining---Process-Improvement-Internship_UNI4458"
+ },
+ "wd:hp:UNI4519": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Data & AI Intern - Intelligent Operations",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519"
+ },
  "wd:hp:UNI4781": {
   "board": null,
   "company": "HP",
@@ -27417,16 +29837,193 @@
   "title": "Software & AI Product Management Intern",
   "url": "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Software---AI-Product-Management-Intern_UNI4781"
  },
- "wd:hp:UNI4893": {
-  "board": null,
-  "company": "HP Inc.",
+ "wd:hp:UNI4885": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API"
+  ],
+  "title": "Global Sales Support Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/London-London-City-of-United-Kingdom/Global-Sales-Support-Intern_UNI4885"
+ },
+ "wd:hp:UNI4886": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - Office of the Managing Director Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Office-of-the-Managing-Director-Intern_UNI4886-1"
+ },
+ "wd:hp:UNI4887": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - Channel Programs Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Channel-Programs-Intern_UNI4887"
+ },
+ "wd:hp:UNI4888": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - End User Sales Intern (Glasgow)",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Glasgow-Glasgow-City-United-Kingdom/Placement-Year---Sales-Intern_UNI4888"
+ },
+ "wd:hp:UNI4889": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - Channel Sales Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---UK-I-PC-Channel-Sales-Intern_UNI4889-2"
+ },
+ "wd:hp:UNI4890": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - Consumer PC & Print Trade Marketing Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Consumer-PC---Print-Trade-Marketing-Intern_UNI4890"
+ },
+ "wd:hp:UNI4891": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - Business Management Intern - Ireland",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Dublin-Dublin-Ireland/Placement-Year---Business-Management-Intern---Ireland_UNI4891-1"
+ },
+ "wd:hp:UNI4893": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Business Analyst Intern",
-  "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Business-Analyst-Intern_UNI4893-1"
+  "title": "Placement Year - Business Analyst Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Business-Analyst-Intern_UNI4893"
+ },
+ "wd:hp:UNI4894": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - Services & Solutions Sales Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Channel-Services-Intern_UNI4894"
+ },
+ "wd:hp:UNI4895": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - E-Commerce Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---E-Commerce-Intern_UNI4895"
+ },
+ "wd:hp:UNI4896": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "UK&I Print Marketing Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/UK-I-Print-Marketing-Intern_UNI4896"
+ },
+ "wd:hp:UNI4897": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - Communications Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---NWE---UK-Communications-Intern_UNI4897"
+ },
+ "wd:hp:UNI4898": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - UK&I Commercial Marketing Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Marketing-Intern-WSS_UNI4898"
+ },
+ "wd:hp:UNI4900": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - Performance Marketing Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---PS---Print-Marketing-Intern_UNI4900"
+ },
+ "wd:hp:UNI4901": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - CPS Marketing Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---PS---Print-Marketing-Intern_UNI4901"
+ },
+ "wd:hp:UNI4902": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - Print Category Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Print-Category-Intern_UNI4902"
+ },
+ "wd:hp:UNI4905": {
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
+  "company": "Hewlett Packard",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Placement Year - HP Solutions Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Workforce-Solutions-Intern_UNI4905-2"
  },
  "wd:hpe:1195936": {
   "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
@@ -27462,16 +30059,15 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Finance-Strategy---Planning-Intern_1206153"
  },
  "wd:hpe:1211002": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
+  "board": null,
   "company": "Hewlett Packard Enterprise",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
   "title": "Customer Success Intern",
-  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Customer-Success-Intern_1211002"
+  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bristol-Avon-United-Kingdom/Customer-Success-Intern_1211002"
  },
  "wd:hpe:1213207": {
   "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
@@ -27794,7 +30390,6 @@
  },
  "wd:iff:R20937": {
   "board": "workday:iff.wd5.myworkdayjobs.com:iff:IFF_Careers",
-  "closed_at": "2026-12-02",
   "company": "iff",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27806,7 +30401,6 @@
  },
  "wd:iff:R22832": {
   "board": "workday:iff.wd5.myworkdayjobs.com:iff:IFF_Careers",
-  "closed_at": "2026-12-02",
   "company": "iff",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27818,7 +30412,6 @@
  },
  "wd:iff:R23214": {
   "board": "workday:iff.wd5.myworkdayjobs.com:iff:IFF_Careers",
-  "closed_at": "2026-12-02",
   "company": "iff",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27840,15 +30433,16 @@
   "url": "https://iff.wd5.myworkdayjobs.com/IFF_Careers/job/Oberhausen-Germany/Werkstudent-in--m-w-d--im-Labor-fr-Produktentwicklung_R23536"
  },
  "wd:infobip:JR105157": {
-  "board": null,
+  "board": "workday:infobip.wd3.myworkdayjobs.com:infobip:infobipcareers",
   "company": "Infobip",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
   "title": "Software Engineering Intern - Zagreb",
-  "url": "https://infobip.wd3.myworkdayjobs.com/en-US/infobipcareers/job/Zagreb-Croatia/Software-Engineering-Intern---Zagreb_JR105157"
+  "url": "https://infobip.wd3.myworkdayjobs.com/infobipcareers/job/Zagreb-Croatia/Software-Engineering-Intern---Zagreb_JR105157"
  },
  "wd:infobip:JR105162": {
   "board": null,
@@ -27862,26 +30456,28 @@
   "url": "https://infobip.wd3.myworkdayjobs.com/en-US/infobipcareers/job/Zagreb-Croatia/DevOps-Engineering-Intern---Zagreb_JR105162"
  },
  "wd:infobip:JR105163": {
-  "board": null,
+  "board": "workday:infobip.wd3.myworkdayjobs.com:infobip:infobipcareers",
   "company": "Infobip",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
   "title": "Software Engineering Intern - Vodnjan",
-  "url": "https://infobip.wd3.myworkdayjobs.com/en-US/infobipcareers/job/Vodnjan-Croatia/Software-Engineering-Intern---Vodnjan_JR105163"
+  "url": "https://infobip.wd3.myworkdayjobs.com/infobipcareers/job/Vodnjan-Croatia/Software-Engineering-Intern---Vodnjan_JR105163"
  },
  "wd:infobip:JR105167": {
-  "board": null,
+  "board": "workday:infobip.wd3.myworkdayjobs.com:infobip:infobipcareers",
   "company": "Infobip",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
   "title": "Software Engineering Intern - Rijeka",
-  "url": "https://infobip.wd3.myworkdayjobs.com/en-US/infobipcareers/job/Rijeka-Croatia/Software-Engineering-Intern---Rijeka_JR105167"
+  "url": "https://infobip.wd3.myworkdayjobs.com/infobipcareers/job/Rijeka-Croatia/Software-Engineering-Intern---Rijeka_JR105167"
  },
  "wd:infobip:JR105180": {
   "board": "workday:infobip.wd3.myworkdayjobs.com:infobip:infobipcareers",
@@ -27916,8 +30512,31 @@
   "title": "AI Engineering Intern - Split",
   "url": "https://infobip.wd3.myworkdayjobs.com/infobipcareers/job/Split-Croatia/AI-Engineering-Intern---Split_JR105223"
  },
+ "wd:ing:REQ-10074041": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Client Coverage im Bereich Corporate Banking (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Stuttgart/Praktikant-Client-Coverage-im-Bereich-Corporate-Banking-Stuttgart--w-m-d-_REQ-10074041"
+ },
+ "wd:ing:REQ-10097584": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Relationship Management – Wholesale Banking (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Mnchen/Praktikant-Relationship-Management---Wholesale-Banking--w-m-d-_REQ-10097584"
+ },
  "wd:ing:REQ-10105644": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "closed_at": "2026-12-02",
   "company": "ing",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27927,8 +30546,31 @@
   "title": "Intern Expertise Tax (f/m/x)",
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Intern-Expertise-Tax--f-m-x-_REQ-10105644"
  },
+ "wd:ing:REQ-10105832": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Produktstrategie Wertpapiere (w/m/d) in Frankfurt / Nürnberg",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Produktstrategie-Wertpapiere--w-m-d--in-Frankfurt---Nrnberg_REQ-10105832"
+ },
+ "wd:ing:REQ-10110433": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Transaction, Advice & Control - Credit Risk (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Transaction--Advice---Control---Credit-Risk--w-m-d-_REQ-10110433"
+ },
  "wd:ing:REQ-10115354": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "closed_at": "2026-12-02",
   "company": "ing",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27940,6 +30582,7 @@
  },
  "wd:ing:REQ-10123015": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "closed_at": "2026-12-02",
   "company": "ing",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27949,8 +30592,86 @@
   "title": "Stagiaire Corporate Lending - Origination & Execution / Credit Analyst",
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Paris-Richelieu/Stagiaire-Corporate-Lending---Origination---Execution---Credit-Analyst_REQ-10123015-1"
  },
+ "wd:ing:REQ-10123697": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Human Resources – Young Talents (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Human-Resources---Young-Talents--w-m-d-_REQ-10123697"
+ },
+ "wd:ing:REQ-10123704": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Payroll (m/w/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Payroll--m-w-d-_REQ-10123704"
+ },
+ "wd:ing:REQ-10123866": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Data Governance, Privacy & AI Regulation (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Data-Governance--Privacy---AI-Regulation--w-m-d-_REQ-10123866"
+ },
+ "wd:ing:REQ-10123912": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Client Services – Wholesale Banking (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Client-Services---Wholesale-Banking--w-m-d-_REQ-10123912"
+ },
+ "wd:ing:REQ-10124251": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Human Resources – Knowledge Management (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Human-Resources---Knowledge-Management--w-m-d-_REQ-10124251"
+ },
+ "wd:ing:REQ-10124530": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Workforce Management (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Hannover/Praktikant-Workforce-Management--w-m-d-_REQ-10124530"
+ },
+ "wd:ing:REQ-10124763": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Corporate & Network Sector Coverage - Wholesale Banking (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Corporate---Network-Sector-Coverage---Wholesale-Banking--w-m-d-_REQ-10124763"
+ },
  "wd:ing:REQ-10124899": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "closed_at": "2026-12-02",
   "company": "ing",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27960,8 +30681,20 @@
   "title": "Internship - Interest Rate Risk in the Banking Book",
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/CDR-Amsterdam---Cedar/Internship---Interest-Rate-Risk-in-the-Banking-Book_REQ-10124899"
  },
+ "wd:ing:REQ-10124924": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Sponsoring & Events (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Sponsoring---Events--w-m-d-_REQ-10124924"
+ },
  "wd:ing:REQ-10125142": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "closed_at": "2026-12-02",
   "company": "ing",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27973,6 +30706,7 @@
  },
  "wd:ing:REQ-10125512": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "closed_at": "2026-12-02",
   "company": "ing",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27984,6 +30718,7 @@
  },
  "wd:ing:REQ-10125530": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "closed_at": "2026-12-02",
   "company": "ing",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -27995,6 +30730,7 @@
  },
  "wd:ing:REQ-10125621": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "closed_at": "2026-12-02",
   "company": "ing",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28040,6 +30776,7 @@
  },
  "wd:intel:JR0288220": {
   "board": "workday:intel.wd1.myworkdayjobs.com:intel:External",
+  "closed_at": "2026-12-02",
   "company": "intel",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28074,6 +30811,7 @@
  },
  "wd:intel:JR0289441": {
   "board": "workday:intel.wd1.myworkdayjobs.com:intel:External",
+  "closed_at": "2026-12-02",
   "company": "intel",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28108,6 +30846,7 @@
  },
  "wd:intel:JR0289615": {
   "board": "workday:intel.wd1.myworkdayjobs.com:intel:External",
+  "closed_at": "2026-12-02",
   "company": "intel",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28119,6 +30858,7 @@
  },
  "wd:intel:JR0289698": {
   "board": "workday:intel.wd1.myworkdayjobs.com:intel:External",
+  "closed_at": "2026-12-02",
   "company": "intel",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28337,6 +31077,17 @@
   "title": "Quant Research Intern",
   "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/London-United-Kingdom/Quant-Research-Intern--Summer-2027---London-_JR100620-2"
  },
+ "wd:jbtm:23275": {
+  "board": "workday:jbtm.wd108.myworkdayjobs.com:jbtm:jbt_marel_career_site",
+  "company": "jbtm",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "IT Department Intern",
+  "url": "https://jbtm.wd108.myworkdayjobs.com/JBT_Marel_Career_Site/job/ES---Madrid/IT-Department-Intern_23275-1"
+ },
  "wd:jd:JR103826": {
   "board": "workday:jd.wd103.myworkdayjobs.com:jd:Campus_Career_Site",
   "closed_at": "2026-12-02",
@@ -28386,7 +31137,7 @@
   "url": "https://jd.wd103.myworkdayjobs.com/Campus_Career_Site/job/FRA-Paris-Paris/JD-Young-Charg-de-Marketing-E-Commerce---Stage-de-6-mois_JR104760"
  },
  "wd:jj:R-095000": {
-  "board": "workday:jj.wd5.myworkdayjobs.com:jj:JJ",
+  "board": "workday:jj.wd5.myworkdayjobs.com:jj:jj",
   "company": "jj",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28394,7 +31145,40 @@
    "job board API"
   ],
   "title": "Pharmazeut im Praktikum 2028",
-  "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Neuss-North-Rhine-Westphalia-Germany/Pharmazeut-im-Praktikum-2028_R-095000"
+  "url": "https://jj.wd5.myworkdayjobs.com/jj/job/Neuss-North-Rhine-Westphalia-Germany/Pharmazeut-im-Praktikum-2028_R-095000"
+ },
+ "wd:jj:R-107908": {
+  "board": "workday:jj.wd5.myworkdayjobs.com:jj:jj",
+  "company": "jj",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Marketing Student Placement 2027",
+  "url": "https://jj.wd5.myworkdayjobs.com/jj/job/Blackpool-Lancashire-United-Kingdom/Marketing-Student-Placement-2027_R-107908"
+ },
+ "wd:jj:R-110497": {
+  "board": "workday:jj.wd5.myworkdayjobs.com:jj:jj",
+  "company": "jj",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Design Engineering Student Placement 2027",
+  "url": "https://jj.wd5.myworkdayjobs.com/jj/job/Leeds-West-Yorkshire-United-Kingdom/Design-Engineering-Student-Placement-2027_R-110497-1"
+ },
+ "wd:jj:R-114238": {
+  "board": "workday:jj.wd5.myworkdayjobs.com:jj:jj",
+  "company": "jj",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern Marketing & Sales",
+  "url": "https://jj.wd5.myworkdayjobs.com/jj/job/Zug-Switzerland/Intern-Marketing---Sales_R-114238"
  },
  "wd:kiongroup:JR-0082859": {
   "board": "workday:kiongroup.wd3.myworkdayjobs.com:kiongroup:KION_SCS",
@@ -28409,6 +31193,7 @@
  },
  "wd:kiongroup:JR-0090985": {
   "board": "workday:kiongroup.wd3.myworkdayjobs.com:kiongroup:kiongroup",
+  "closed_at": "2026-12-02",
   "company": "KION Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28420,6 +31205,7 @@
  },
  "wd:kiongroup:JR-0100017": {
   "board": "workday:kiongroup.wd3.myworkdayjobs.com:kiongroup:kiongroup",
+  "closed_at": "2026-12-02",
   "company": "KION Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28461,6 +31247,17 @@
   ],
   "title": "Applied Data and AI Apprentice",
   "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Edinburgh/Applied-Data-and-AI-Apprentice---Edinburgh_165592"
+ },
+ "wd:leonardocompany:R0027023": {
+  "board": "workday:leonardocompany.wd3.myworkdayjobs.com:leonardocompany:LeonardoCareerSite",
+  "company": "Leonardo",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage-Tesi Quantum",
+  "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/IT---Roma---Via-Tiburtina--KM12400/Stage-Tesi-Quantum_R0027023"
  },
  "wd:leonardocompany:R0033508": {
   "board": null,
@@ -28518,14 +31315,15 @@
   "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Industrial-Placement-Test-Systems-Engineer_R0034207"
  },
  "wd:leonardocompany:R0034212": {
-  "board": null,
+  "board": "workday:leonardocompany.wd3.myworkdayjobs.com:leonardocompany:LeonardoCareerSite",
   "company": "Leonardo",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "Simplify"
   ],
-  "title": "Electronics Engineer Intern",
+  "title": "Industrial Placement Electronics Engineer",
   "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Bristol---Coldharbour-Lane/Industrial-Placement-Electronics_R0034212"
  },
  "wd:leonardocompany:R0034218": {
@@ -28585,6 +31383,7 @@
  },
  "wd:lilly:R-112698": {
   "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "closed_at": "2026-12-02",
   "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28596,6 +31395,7 @@
  },
  "wd:lilly:R-114026": {
   "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "closed_at": "2026-12-02",
   "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28772,7 +31572,6 @@
  },
  "wd:livenation:JR-93749": {
   "board": "workday:livenation.wd503.myworkdayjobs.com:livenation:LNExternalSite",
-  "closed_at": "2026-12-02",
   "company": "Live Nation Entertainment",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28784,7 +31583,6 @@
  },
  "wd:livenation:JR-93982": {
   "board": "workday:livenation.wd503.myworkdayjobs.com:livenation:LNExternalSite",
-  "closed_at": "2026-12-02",
   "company": "Live Nation Entertainment",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28796,7 +31594,6 @@
  },
  "wd:livenation:JR-94209": {
   "board": "workday:livenation.wd503.myworkdayjobs.com:livenation:LNExternalSite",
-  "closed_at": "2026-12-02",
   "company": "Live Nation Entertainment",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28808,7 +31605,6 @@
  },
  "wd:livenation:JR-94398": {
   "board": "workday:livenation.wd503.myworkdayjobs.com:livenation:LNExternalSite",
-  "closed_at": "2026-12-02",
   "company": "Live Nation Entertainment",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -28851,6 +31647,17 @@
   "title": "C++ Software Developer Intern - 3-month contract",
   "url": "https://logitech.wd5.myworkdayjobs.com/en-US/logitech/job/Krakow-Poland/C---Software-Developer-Intern--3-month-contract-_148315"
  },
+ "wd:lombardodier:R0007258": {
+  "board": "workday:lombardodier.wd3.myworkdayjobs.com:lombardodier:lombard_odier_careers",
+  "company": "Lombard Odier",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship - Enhancing Financial Knowledge Access with Generative AI",
+  "url": "https://lombardodier.wd3.myworkdayjobs.com/lombard_odier_careers/job/Geneva/Internship---Enhancing-Financial-Knowledge-Access-with-Generative-AI_R0007258"
+ },
  "wd:lombardodier:R0007628": {
   "board": null,
   "company": "Lombard Odier",
@@ -28874,26 +31681,39 @@
   "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Geneva/Internship---AI-Software-Engineer---Contribution-to-the-Design-and-Implementation-of-an-Agentic-Sandbox-Platform_R0007634"
  },
  "wd:lombardodier:R0007636": {
-  "board": null,
+  "board": "workday:lombardodier.wd3.myworkdayjobs.com:lombardodier:lombard_odier_careers",
   "company": "Lombard Odier",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
-  "title": "Internship - AI Engineer - AI-Powered Software Migration Factory",
-  "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Geneva/Internship---AI-Engineer---AI-Powered-Software-Migration-Factory_R0007636-1"
+  "title": "Internship – AI Engineer - AI-Powered Software Migration Factory",
+  "url": "https://lombardodier.wd3.myworkdayjobs.com/lombard_odier_careers/job/Geneva/Internship---AI-Engineer---AI-Powered-Software-Migration-Factory_R0007636-1"
+ },
+ "wd:lombardodier:R0007637": {
+  "board": "workday:lombardodier.wd3.myworkdayjobs.com:lombardodier:lombard_odier_careers",
+  "company": "Lombard Odier",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship – Data Engineer - Optimization of Data Delivery",
+  "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Data-Engineer---Optimization-of-Data-Delivery_R0007637"
  },
  "wd:lombardodier:R0007641": {
-  "board": null,
+  "board": "workday:lombardodier.wd3.myworkdayjobs.com:lombardodier:lombard_odier_careers",
   "company": "Lombard Odier",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
-  "title": "Internship - AI Software Engineer - AI-Powered Relationship Intelligence for Private Banking",
-  "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Geneva/Internship---AI-Software-Engineer---AI-Powered-Relationship-Intelligence-for-Private-Banking_R0007641"
+  "title": "Internship – AI Software Engineer - AI-Powered Relationship Intelligence for Private Banking",
+  "url": "https://lombardodier.wd3.myworkdayjobs.com/lombard_odier_careers/job/Geneva/Internship---AI-Software-Engineer---AI-Powered-Relationship-Intelligence-for-Private-Banking_R0007641"
  },
  "wd:lombardodier:R0007643": {
   "board": null,
@@ -29451,16 +32271,15 @@
   "url": "https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/mbti_jobportal/job/Ulm/Werkstudent-HR-Management---Digitalisierung--m-w-d-x-_R0007075"
  },
  "wd:messemuenchen:JR100278": {
-  "board": "workday:messemuenchen.wd103.myworkdayjobs.com:messemuenchen:messe",
+  "board": null,
   "company": "Messe München",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
-  "title": "Werkstudent/in AI & Fullstack / Web Application Development (m/w/d)",
-  "url": "https://messemuenchen.wd103.myworkdayjobs.com/messe/job/Mnchen/Werkstudent-in-AI---Fullstack---Web-Application-Development--m-w-d-_JR100278"
+  "title": "Werkstudent/in AI & Fullstack / Web Application Development - m/w/d",
+  "url": "https://messemuenchen.wd103.myworkdayjobs.com/en-US/messe/job/Mnchen/Werkstudent-in-AI---Fullstack---Web-Application-Development--m-w-d-_JR100278"
  },
  "wd:mmc:327852": {
   "board": null,
@@ -29741,16 +32560,15 @@
   "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Gratkorn/Internship--Hardware-and-Software-Development-UWB--m-f-d--_R-10064640-1"
  },
  "wd:nxp:R-10065376": {
-  "board": "workday:nxp.wd116.myworkdayjobs.com:nxp:careers",
+  "board": null,
   "company": "NXP Semiconductors",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
   "title": "Connectivity Software Engineer Intern",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Bucharest/Connectivity-Software-Engineer-Intern_R-10065376"
+  "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Bucharest/Connectivity-Software-Engineer-Intern_R-10065376"
  },
  "wd:nxp:R-10065453": {
   "board": "workday:nxp.wd116.myworkdayjobs.com:nxp:careers",
@@ -29987,6 +32805,7 @@
  },
  "wd:pg:R000161362": {
   "board": null,
+  "closed_at": "2026-12-02",
   "company": "Procter & Gamble",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -30173,16 +32992,15 @@
   "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Hardware_R042837"
  },
  "wd:plexus:R042838": {
-  "board": "workday:plexus.wd504.myworkdayjobs.com:plexus:plexus_careers",
+  "board": null,
   "company": "Plexus",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
   "title": "Intern - Embedded Software Engineering",
-  "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Embedded-Software-Engineering_R042838-1"
+  "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Livingston-United-Kingdom/Intern---Embedded-Software-Engineering_R042838-1"
  },
  "wd:plexus:R042839": {
   "board": "workday:plexus.wd504.myworkdayjobs.com:plexus:plexus_careers",
@@ -30363,6 +33181,7 @@
  },
  "wd:rbs:R-00285732": {
   "board": null,
+  "closed_at": "2026-12-02",
   "company": "NatWest Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
@@ -30395,16 +33214,15 @@
   "url": "https://reliaquest.wd5.myworkdayjobs.com/ReliaQuest_Careers/job/London-Office/Business-Development-Representative-Intern_R15307"
  },
  "wd:relx:R119888": {
-  "board": "workday:relx.wd3.myworkdayjobs.com:relx:RiskSolutions",
+  "board": null,
   "company": "LexisNexis Risk Solutions",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Undergraduate Placement - Data Science & Fraud Analytics",
-  "url": "https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/London-Wall/Intern_R119888"
+  "title": "Data Science & Fraud Analytics Placement Intern",
+  "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/London-Wall/Intern_R119888"
  },
  "wd:richemont:JR129372": {
   "board": "workday:richemont.wd3.myworkdayjobs.com:richemont:richemont",
@@ -30953,16 +33771,15 @@
   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Summer-Internship---Technology_R_1518241"
  },
  "wd:tencent:R108250": {
-  "board": "workday:tencent.wd1.myworkdayjobs.com:tencent:tencent_careers",
+  "board": null,
   "company": "Tencent",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "Simplify"
   ],
   "title": "LLM Agent Research Intern",
-  "url": "https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250-1"
+  "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250"
  },
  "wd:thales:R0321865": {
   "board": null,
@@ -31350,16 +34167,15 @@
   "url": "https://trumpf.wd3.myworkdayjobs.com/en-US/trumpf_students/job/Ditzingen/Praktikum-im-Bereich-der-Build-Infrastruktur-und-Test-Automatisierung-in-Azure-DevOps--SS27-_R00043260"
  },
  "wd:trumpf:R00043344": {
-  "board": "workday:trumpf.wd3.myworkdayjobs.com:trumpf:TRUMPF_Students",
-  "company": "trumpf",
+  "board": null,
+  "company": "TRUMPF",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
-  "title": "Praktikum Embedded Software Engineering (SS27)",
-  "url": "https://trumpf.wd3.myworkdayjobs.com/TRUMPF_Students/job/Freiburg/Praktikum-Embedded-Software-Engineering--SS27-_R00043344"
+  "title": "Praktikum Embedded Software Engineering - SS27",
+  "url": "https://trumpf.wd3.myworkdayjobs.com/en-US/trumpf_students/job/Freiburg/Praktikum-Embedded-Software-Engineering--SS27-_R00043344"
  },
  "wd:trumpf:R00043448": {
   "board": null,
@@ -32376,6 +35192,17 @@
   ],
   "title": "Paid Media Consultant (SEA/SMA) - Stage H/F",
   "url": "https://apply.workable.com/j/EEDA6F5E92"
+ },
+ "workable:F0E122E877": {
+  "board": "workable:bask-health-1",
+  "company": "Bask Health",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "sources": [
+   "job board API"
+  ],
+  "title": "AI Engineering Intern",
+  "url": "https://apply.workable.com/j/F0E122E877"
  },
  "workable:F15E4983DA": {
   "board": "workable:flexion-robotics",
