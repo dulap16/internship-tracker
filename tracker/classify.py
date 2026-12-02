@@ -205,38 +205,58 @@ TRADING_FIRMS = re.compile(
     r"aspect capital|capula|brevan howard|graviton|qrt|caxton|garda|transmarket|nine mile",
     re.I,
 )
+NONTECH = (r"marketing|\bsales\b|human resources|\bhr\b|people (team|operations|lead)|recruit|talent acquisition|accounting|"
+           r"\baudit\b|\btax\b|legal|compliance|communications?\b|\bpr\b|public relations|business development|"
+           r"customer (success|support|service)|procurement|supply chain|logistic|office|event|content|copywrit|editorial|"
+           r"brand|social media|graphic design|merchandis|retail|store|financial analyst|investment banking|"
+           r"m&a|corporate finance|private equity|wealth management|treasury|controlling|esg|sustainab|pricing|"
+           r"consult|strateg|assistant|photograph|influencer|press|journalis|fashion|hospitality|real estate|"
+           # French / German / Dutch / Spanish / Italian
+           r"achats?\b|commercial|juridique|droit|ressources humaines|\brh\b|comptab|contr[oô]le de gestion|"
+           r"communication|vente|chargée? d.affaires|chargée? d.études|chargée? de|gestion de projet|"
+           r"einkauf|personal|vertrieb|buchhaltung|rechnungswesen|presse|veranstaltung|recht|"
+           r"inkoop|verkoop|financ|administraci|ventas|compras|amministrazione|acquisti|edici|lektorat|"
+           r"laborat|technicien|qualit[eé]|hse\b|chimi|chemical|biolog|pharma|clinical|medical|nurs")
+SOFT = (r"software|develop|d[ée]velopp|entwickl|ontwikkel|programm|\bswe\b|\bsde\b|backend|back-end|frontend|front-end|"
+        r"full[- ]?stack|devops|\bsre\b|site reliability|platform engineer|infrastructure engineer|cloud|cyber|security engineer|"
+        r"logiciel|informati|\bit\b|\bict\b|web|mobile|\bios\b|android|game (dev|engineer|programm)|compiler|kernel|"
+        r"network engineer|database|test automation|automati(sation|sierung) de test|testautomati|tests? automati|"
+        r"computer science|technology intern|tech intern|engineering intern|engineer intern|intern(ship)? engineer$|"
+        r"architect|java|python|c\+\+|c#|rust\b|golang|react|\.net|sap developer|application")
 CAT_RULES = [
-    ("Non-tech", r"marketing|\bsales\b|human resources|\bhr\b|people (team|operations)|recruit|talent acquisition|accounting|"
-                 r"\baudit\b|\btax\b|legal|compliance|communications|\bpr\b|public relations|business development|"
-                 r"customer success|customer support|procurement|supply chain|logistics|office|event|content|copywrit|"
-                 r"brand|social media|graphic design|merchandis|retail|store|finance intern|financial analyst|investment banking|"
-                 r"m&a|corporate finance|private equity|wealth management|treasury|controlling|esg|sustainability analyst"),
-    ("Quant / Trading", r"quant|trading|trader|market mak|algorithmic|algo\b|execution|derivatives|options|systematic|alpha|"
-                        r"risk quant"),
-    ("Embedded / Hardware", r"embedded|firmware|fpga|asic|\brtl\b|verilog|vhdl|hardware|electronic|electrical|\bchip|silicon|"
-                            r"semiconductor|robot|mechatronic|\bpcb\b|analog|mixed[- ]signal|digital design|design verification|"
-                            r"\bsoc\b|control (systems|engineer)|autonomous|avionics|photonic|optical|rf\b|microcontroller|"
-                            r"power electronics|test engineer|validation engineer|systems engineer"),
-    ("ML / Data", r"machine learning|\bml\b|\bai\b|artificial intelligence|data scien|data engineer|data analy|analytics|"
-                  r"deep learning|computer vision|\bnlp\b|\bllm|research scientist|research engineer|data\b|agentic|\bagents?\b|research intern"),
-    ("Software", r"software|develop|\bswe\b|\bsde\b|backend|back-end|frontend|front-end|full[- ]?stack|devops|\bsre\b|"
-                 r"site reliability|platform|infrastructure|cloud|security|cyber|systems|programm|computer science|"
-                 r"engineer|architect|technolog|\bit\b|web|mobile|ios|android|game|compiler|kernel|network|database|qa\b|test automation"),
+    ("Quant / Trading", r"quant|trading|trader|market mak|algorithmic|\balgo\b|derivatives|options trad|systematic|"
+                        r"risk quant|strats\b"),
+    ("Embedded / Hardware", r"embedded|embarqu|eingebettet|firmware|fpga|asic|\brtl\b|verilog|vhdl|hardware|electronic|"
+                            r"[ée]lectroni|elektronik|electrical|elektrotechn|\bchip|silicon|semiconductor|robot|mechatroni|"
+                            r"\bpcb\b|analog|mixed[- ]signal|digital design|design verification|\bsoc\b|control (systems|engineer)|"
+                            r"regelungstechn|autonomous|avionic|photonic|\brf\b|microcontroller|power electronics|"
+                            r"system(s)? engineer|systemtechn"),
+    ("ML / Data", r"machine learning|\bml\b|\bai\b|\bia\b|\bki\b|artificial intelligence|intelligence artificielle|"
+                  r"data scien|data engineer|data analy|donn[ée]es|daten|analytics|deep learning|computer vision|\bnlp\b|"
+                  r"\bllm|research scientist|research engineer|\bdata\b|agentic|\bagents?\b|research intern"),
+    ("Software", SOFT),
 ]
 CAT_RES = [(c, re.compile(p, re.I)) for c, p in CAT_RULES]
+NONTECH_RE = re.compile(NONTECH, re.I)
+TECH_TITLE_RE = re.compile(SOFT + r"|engineer|ingénieur|ingenieur|technical|technolog", re.I)
+STRONG_TECH_DESC = re.compile(r"python|c\+\+|java\b|javascript|typescript|\bsql\b|programming|programmier|"
+                              r"software (development|engineering)|développement logiciel|softwareentwicklung|git\b|linux|"
+                              r"algorithm|machine learning|embedded|fpga|verilog|vhdl", re.I)
 
 
 def classify_category(title: str, description: str = "", hint: str = "") -> str:
     t = title
-    # Quant/trading words beat non-tech words ("Trading Operations") only at trading firms; keep it simple:
+    if re.search(r"business development|sales", t, re.I) and not re.search(r"software|engineer", t, re.I):
+        return "Non-tech"
     for cat, rx in CAT_RES:
-        if cat == "Non-tech":
-            # "Software Engineer Intern - Marketing Platform" is still software
-            if rx.search(t) and not re.search(r"software|engineer|develop|data|quant|machine learning|hardware", t, re.I):
-                return "Non-tech"
-            continue
         if rx.search(t):
+            # "Data" or "AI" inside a clearly business title (e.g. "Marketing Data Analyst") stays tech; but
+            # "Software" matched only via generic words in a non-tech title does not.
+            if cat == "Software" and NONTECH_RE.search(t) and not re.search(r"software|(?<!business )develop|d[ée]velopp|entwickl|programm|engineer", t, re.I):
+                return "Non-tech"
             return cat
+    if NONTECH_RE.search(t):
+        return "Non-tech"
     h = hint.lower()
     if "quant" in h:
         return "Quant / Trading"
@@ -246,11 +266,13 @@ def classify_category(title: str, description: str = "", hint: str = "") -> str:
         return "ML / Data"
     if "software" in h:
         return "Software"
-    d = description[:2000]
-    for cat, rx in CAT_RES[1:]:
-        if rx.search(d):
-            return "Other tech" if cat == "Software" else cat
-    return "Non-tech" if description else "Other tech"
+    # generic engineering titles (mechanical, civil, process...) or tech-heavy descriptions
+    hits = len(set(m.group(0).lower() for m in STRONG_TECH_DESC.finditer(description[:4000])))
+    if hits >= 2:
+        return "Other tech"
+    if TECH_TITLE_RE.search(t):
+        return "Other tech"
+    return "Non-tech"
 
 
 # ---------------------------------------------------------------- requirements

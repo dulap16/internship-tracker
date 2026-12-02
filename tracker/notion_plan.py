@@ -82,10 +82,14 @@ def load_json(p: Path, default):
     return json.loads(p.read_text()) if p.exists() else default
 
 
-def plan(max_create: int = 400, max_summaries: int = 60):
+def plan(max_create: int = 400, max_summaries: int = 60, summaries_only: bool = False):
     jobs = load_json(ROOT / "data" / "jobs.json", [])
     closed = {c["id"]: c for c in load_json(ROOT / "data" / "closed.json", [])}
     ledger = load_json(SYNC / "ledger.json", {})
+    summarized = set(load_json(SYNC / "summarized.json", []))  # written only by the Claude run
+    for lid in ledger:
+        if lid in summarized:
+            ledger[lid]["summary"] = True
     by_id = {j["id"]: j for j in jobs}
     # a ledger row can also be matched by URL (protects against id changes)
     url_to_led = {v.get("url"): k for k, v in ledger.items() if v.get("url")}
@@ -106,6 +110,8 @@ def plan(max_create: int = 400, max_summaries: int = 60):
         if lid in closed and row.get("url") not in {j["url"] for j in jobs}:
             close.append({"job_id": lid, "page": row["page"], "closed_on": closed[lid]["closed_at"]})
 
+    if summaries_only:  # the GitHub Action already creates/closes rows
+        create, reopen, close = [], [], []
     # newest + most relevant first
     pri = {"Quant / Trading": 0, "Software": 1, "Embedded / Hardware": 1, "ML / Data": 2, "Other tech": 3}
     create.sort(key=lambda j: (j["first_seen"] != TODAY, pri.get(j["category"], 4), -j["confidence"]))
@@ -149,8 +155,23 @@ def plan(max_create: int = 400, max_summaries: int = 60):
         if miss:
             missing[prop] = miss
 
+    # rows added to Notion since yesterday, for the digest
+    from datetime import timedelta
+    since = (date.today() - timedelta(days=1)).isoformat()
+    digest = []
+    for lid, row in ledger.items():
+        if row.get("added", "") >= since and lid in by_id:
+            j = by_id[lid]
+            digest.append({k: j.get(k) for k in ("company", "title", "category", "trading_firm", "keywords", "locations", "deadline_text", "url")})
+    digest += [{k: j.get(k) for k in ("company", "title", "category", "trading_firm", "keywords", "locations", "deadline_text", "url")}
+               for j in create]
+    closed_pages = [c["page"] for c in close] + [row["page"] for lid, row in ledger.items()
+                    if row.get("posting") == "Likely closed" and closed.get(lid, {}).get("closed_at", "") >= since]
+
     out = {
         "generated": TODAY,
+        "digest_new": digest,
+        "recently_closed_pages": closed_pages,
         "missing_options": missing,  # add these to the Notion property (ALTER COLUMN, keep all existing options) BEFORE creating rows, then add them to sync/notion_options.json
         "counts": {"create": len(new_rows), "reopen": len(reopen), "close": len(close), "summarize": len(summarize),
                    "pending_create_after_this": max(0, sum(1 for j in jobs if j.get("sync") and j["id"] not in ledger) - len(new_rows))},
@@ -163,24 +184,33 @@ def plan(max_create: int = 400, max_summaries: int = 60):
 
 def apply(results_path: str):
     """results.json: {"created": [{"job_id", "page", "summary": bool}], "closed": [job_id],
-                      "reopened": [job_id], "summarized": [job_id]}"""
+                      "reopened": [job_id], "summarized": [job_id]}
+    created/closed/reopened go to sync/ledger.json (only used when the GitHub Action has no NOTION_TOKEN);
+    summary flags go to sync/summarized.json, which only the Claude run writes."""
     res = json.loads(Path(results_path).read_text())
     ledger = load_json(SYNC / "ledger.json", {})
+    summarized = set(load_json(SYNC / "summarized.json", []))
     jobs = {j["id"]: j for j in load_json(ROOT / "data" / "jobs.json", [])}
+    touched_ledger = False
     for c in res.get("created", []):
-        ledger[c["job_id"]] = {"page": c["page"], "posting": "Open", "summary": bool(c.get("summary")),
+        touched_ledger = True
+        ledger[c["job_id"]] = {"page": c["page"], "posting": "Open", "summary": False,
                                "url": jobs.get(c["job_id"], {}).get("url"), "added": TODAY}
+        if c.get("summary"):
+            summarized.add(c["job_id"])
     for jid in res.get("closed", []):
         if jid in ledger:
             ledger[jid]["posting"] = "Likely closed"
+            touched_ledger = True
     for jid in res.get("reopened", []):
         if jid in ledger:
             ledger[jid]["posting"] = "Open"
-    for jid in res.get("summarized", []):
-        if jid in ledger:
-            ledger[jid]["summary"] = True
-    (SYNC / "ledger.json").write_text(json.dumps(ledger, indent=1, ensure_ascii=False, sort_keys=True))
-    print(f"ledger: {len(ledger)} rows")
+            touched_ledger = True
+    summarized |= set(res.get("summarized", []))
+    if touched_ledger:
+        (SYNC / "ledger.json").write_text(json.dumps(ledger, indent=1, ensure_ascii=False, sort_keys=True))
+    (SYNC / "summarized.json").write_text(json.dumps(sorted(summarized), indent=0))
+    print(f"ledger: {len(ledger)} rows, summarized: {len(summarized)}")
 
 
 if __name__ == "__main__":
@@ -190,6 +220,8 @@ if __name__ == "__main__":
         for flag, key in (("--max-create", "max_create"), ("--max-summaries", "max_summaries")):
             if flag in args:
                 kw[key] = int(args[args.index(flag) + 1])
+        if "--summaries-only" in args:
+            kw["summaries_only"] = True
         plan(**kw)
     elif len(sys.argv) == 3 and sys.argv[1] == "apply":
         apply(sys.argv[2])

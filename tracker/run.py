@@ -15,7 +15,7 @@ from urllib.parse import urlparse, urlunparse
 import yaml
 
 from . import classify as C
-from .http import get
+from .http import get, last_status
 from .sources_ats import FETCHERS, board_from_url, board_key, fetch_detail, posting_key, probe
 from .sources_lists import fetch_json_lists, fetch_md_lists
 
@@ -148,9 +148,10 @@ def main():
     def fetch(item):
         k, b = item
         try:
-            return k, *FETCHERS[b["ats"]](b)
+            ok, posts = FETCHERS[b["ats"]](b)
+            return k, ok, posts, last_status()
         except Exception as e:
-            return k, False, [("error", repr(e)[:200])]
+            return k, False, [], f"exception {repr(e)[:120]}"
 
     fails = []
     # oldest-fetched first, so a run that hits the time budget still rotates through every board
@@ -162,7 +163,7 @@ def main():
     done_n = 0
     try:
         for i, f in enumerate(as_completed(futs, timeout=max(1, deadline - time.time()))):
-            k, ok, posts = f.result()
+            k, ok, posts, status = f.result()
             done_n += 1
             boards[k]["last_tried"] = NOW
             b = boards[k]
@@ -177,6 +178,7 @@ def main():
                 raw += posts
             else:
                 b["fails"] = b.get("fails", 0) + 1
+                b["last_status"] = status
                 fails.append(k)
                 # boards that keep failing for 2 weeks (56 runs) get parked; re-enable by deleting "disabled"
                 if b["fails"] >= 56:
@@ -190,6 +192,7 @@ def main():
     health["boards_total"] = len(boards)
     health["boards_ok"] = len(ok_boards)
     health["boards_failed"] = sorted(fails)[:500]
+    health["fail_status"] = _count([{"s": f"{boards[k]['ats']}:{boards[k].get('last_status')}"} for k in fails], "s")
     log(f"board postings: {len(raw)} from {len(ok_boards)} boards ({len(fails)} failed)")
 
     # 4. filter board postings: internship in Europe -----------------------

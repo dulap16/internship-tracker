@@ -7,6 +7,12 @@ import requests
 
 UA = "Mozilla/5.0 (compatible; personal-internship-tracker/1.0; +https://github.com)"
 _local = threading.local()
+# hosts that rate-limit hard get a small concurrency cap
+_HOST_LIMITS = {"apply.workable.com": threading.Semaphore(3), "api.smartrecruiters.com": threading.Semaphore(8)}
+
+
+def last_status():
+    return getattr(_local, "status", None)
 
 
 def session() -> requests.Session:
@@ -19,14 +25,23 @@ def session() -> requests.Session:
 
 
 def _req(method, url, retries=2, timeout=30, **kw):
+    host = url.split("/")[2] if "//" in url else ""
+    sem = _HOST_LIMITS.get(host)
     for attempt in range(retries + 1):
         try:
-            r = session().request(method, url, timeout=timeout, **kw)
+            if sem:
+                with sem:
+                    r = session().request(method, url, timeout=timeout, **kw)
+            else:
+                r = session().request(method, url, timeout=timeout, **kw)
+            _local.status = r.status_code
             if r.status_code in (429, 502, 503, 504) and attempt < retries:
-                time.sleep(2 * (attempt + 1))
+                ra = r.headers.get("Retry-After", "")
+                time.sleep(min(30, int(ra)) if ra.isdigit() else 3 * (attempt + 1))
                 continue
             return r
         except requests.RequestException:
+            _local.status = "conn_error"
             if attempt < retries:
                 time.sleep(1 + attempt)
                 continue

@@ -205,12 +205,34 @@ def smartrecruiters(b):
 
 
 def workable(b):
+    # public widget API: one GET, includes descriptions
+    r = get(f"https://apply.workable.com/api/v1/widget/accounts/{b['slug']}?details=true", timeout=45, retries=3)
+    if r is not None and r.status_code == 200:
+        try:
+            data = r.json()
+        except ValueError:
+            data = None
+        if data is not None:
+            out = []
+            for j in data.get("jobs", []):
+                locs = [", ".join(x for x in [j.get("city"), j.get("state"), j.get("country")] if x)]
+                locs += [", ".join(x for x in [l.get("city"), l.get("country")] if x) for l in j.get("locations") or []]
+                code = j.get("shortcode") or ""
+                out.append({
+                    "company": data.get("name") or b.get("company") or b["slug"], "title": j.get("title", ""),
+                    "url": j.get("url") or j.get("application_url") or f"https://apply.workable.com/{b['slug']}/j/{code}/",
+                    "locations": [l for l in locs if l], "posted_at": (j.get("published_on") or j.get("created_at") or "")[:10] or None,
+                    "description": html_to_text(j.get("description")), "key": f"workable:{code}",
+                    "dept": j.get("department") or "",
+                })
+            return True, out
+    # fallback: v3 search API
     out, token, ok = [], None, False
     for _ in range(20):
         body = {"query": "", "location": [], "department": [], "worktype": [], "remote": []}
         if token:
             body["token"] = token
-        r = post(f"https://apply.workable.com/api/v3/accounts/{b['slug']}/jobs", json=body)
+        r = post(f"https://apply.workable.com/api/v3/accounts/{b['slug']}/jobs", json=body, retries=3)
         if r is None or r.status_code != 200:
             break
         ok = True
