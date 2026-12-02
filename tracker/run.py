@@ -23,7 +23,9 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 TODAY = date.today().isoformat()
 NOW = datetime.now(timezone.utc).isoformat(timespec="seconds")
-WORKERS = int(os.environ.get("TRACKER_WORKERS", "24"))
+WORKERS = int(os.environ.get("TRACKER_WORKERS", "48"))
+BOARD_BUDGET_S = int(os.environ.get("TRACKER_BOARD_BUDGET_S", str(50 * 60)))   # board fetching stops after this
+DETAIL_BUDGET_S = int(os.environ.get("TRACKER_DETAIL_BUDGET_S", str(12 * 60)))
 SHORTLINK_HOSTS = ("go.vansh.nyc", "simplify.jobs/p", "bit.ly", "tinyurl.com")
 
 
@@ -94,7 +96,7 @@ def main():
     # resolve shortlinks: all active list postings first, then discovery urls (cached forever)
     if not os.environ.get("TRACKER_SKIP_BOARDS"):
         resolve_shortlinks([p["url"] for p in list_posts], url_cache, budget=6000)
-        resolve_shortlinks(disc_urls, url_cache, budget=4000)
+        resolve_shortlinks(disc_urls, url_cache, budget=1500)
     for p in list_posts:
         p["url"] = url_cache.get(p["url"], p["url"])
 
@@ -151,10 +153,18 @@ def main():
             return k, False, [("error", repr(e)[:200])]
 
     fails = []
-    with ThreadPoolExecutor(WORKERS) as ex:
-        futs = [ex.submit(fetch, it) for it in boards.items() if not it[1].get("disabled") and not skip_boards]
-        for i, f in enumerate(as_completed(futs)):
+    # oldest-fetched first, so a run that hits the time budget still rotates through every board
+    order = sorted((it for it in boards.items() if not it[1].get("disabled") and not skip_boards),
+                   key=lambda it: (it[1].get("last_tried", ""), it[0]))
+    deadline = time.time() + BOARD_BUDGET_S
+    ex = ThreadPoolExecutor(WORKERS)
+    futs = [ex.submit(fetch, it) for it in order]
+    done_n = 0
+    try:
+        for i, f in enumerate(as_completed(futs, timeout=max(1, deadline - time.time()))):
             k, ok, posts = f.result()
+            done_n += 1
+            boards[k]["last_tried"] = NOW
             b = boards[k]
             if ok:
                 ok_boards.add(k)
@@ -173,6 +183,10 @@ def main():
                     b["disabled"] = TODAY
             if i % 200 == 0:
                 log(f"  boards fetched: {i}/{len(futs)}, postings so far {len(raw)}")
+    except TimeoutError:
+        log(f"board time budget reached after {done_n}/{len(futs)} boards; the rest go first next run")
+    ex.shutdown(wait=False, cancel_futures=True)
+    health["boards_attempted_this_run"] = done_n
     health["boards_total"] = len(boards)
     health["boards_ok"] = len(ok_boards)
     health["boards_failed"] = sorted(fails)[:500]
@@ -192,8 +206,18 @@ def main():
             p.update({k: v for k, v in d.items() if v})
     todo = [p for p in todo if p["key"] not in details]
     log(f"fetching {len(todo)} posting details")
-    with ThreadPoolExecutor(WORKERS) as ex:
-        for p, d in zip(todo, ex.map(lambda p: fetch_detail(p["_detail"]), todo)):
+    dl = time.time() + DETAIL_BUDGET_S
+    ex2 = ThreadPoolExecutor(WORKERS)
+    dfuts = {ex2.submit(fetch_detail, p["_detail"]): p for p in todo}
+    pairs = []
+    try:
+        for f in as_completed(dfuts, timeout=max(1, dl - time.time())):
+            pairs.append((dfuts[f], f.result()))
+    except TimeoutError:
+        log(f"detail budget reached after {len(pairs)}/{len(todo)}")
+    ex2.shutdown(wait=False, cancel_futures=True)
+    if True:
+        for p, d in pairs:
             if d:
                 d = {k: v for k, v in d.items() if v}
                 details[p["key"]] = {k: d[k] for k in ("description", "locations", "url", "posted_at") if k in d}

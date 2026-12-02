@@ -276,7 +276,7 @@ def personio(b):
     return True, out
 
 
-WD_SEARCHES = ["intern", "internship", "praktikum", "placement", "stage", "working student", "werkstudent", "summer"]
+WD_SEARCHES = ["intern", "praktikum", "placement", "stage", "werkstudent"]
 
 
 def workday(b):
