@@ -119,16 +119,17 @@ _US_STATES = "AL|AK|AZ|AR|CA|CO|CT|DE|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|
 NON_EU_RE = re.compile(
     rf"(,\s*({_US_STATES})\b|\b(united states|usa|u\.s\.|canada|ontario|quebec|british columbia|alberta|australia|new south wales|india|singapore|hong kong|china|japan|new mexico|massachusetts|connecticut|alabama|kentucky)\b|,\s*(ON|QC|BC|AB|NSW)\b)",
 )
-_COUNTRY_RES = []
+_COUNTRY_RES = []   # (country, regex, is_short_code)
 for c, names in COUNTRIES.items():
     long = [n for n in names if len(n) > 3]
     short = [n for n in names if len(n) <= 3]
     if long:
-        _COUNTRY_RES.append((c, re.compile(r"\b(" + "|".join(re.escape(n) for n in long) + r")\b", re.I)))
+        _COUNTRY_RES.append((c, re.compile(r"\b(" + "|".join(re.escape(n) for n in long) + r")\b", re.I), False))
     if short:
         # short codes only count as a trailing token, e.g. "Amsterdam, NL" or "Berlin - DE"
-        _COUNTRY_RES.append((c, re.compile(r"(?:^|[,\-–(/]\s*)(" + "|".join(re.escape(n) for n in short) + r")\s*\)?\s*$", re.I)))
+        _COUNTRY_RES.append((c, re.compile(r"(?:^|[,\-–(/]\s*)(" + "|".join(re.escape(n) for n in short) + r")\s*\)?\s*$", re.I), True))
 _CITY_RES = [(c, re.compile(r"\b(" + v + r")\b", re.I)) for c, v in CITIES.items()]
+_CITY_BY_COUNTRY = dict(_CITY_RES)
 
 
 def europe_countries(locations: list[str]) -> list[str]:
@@ -138,8 +139,11 @@ def europe_countries(locations: list[str]) -> list[str]:
         if not loc:
             continue
         hit = False
-        for c, rx in _COUNTRY_RES:
+        for c, rx, short in _COUNTRY_RES:
             if rx.search(loc):
+                # "Wilmington, DE" is Delaware: a 2-letter code only counts next to a known city of that country
+                if short and not (_CITY_BY_COUNTRY.get(c) and _CITY_BY_COUNTRY[c].search(loc)):
+                    continue
                 found.append(c)
                 hit = True
         if not hit and not NON_EU_RE.search(loc):
@@ -208,13 +212,13 @@ CAT_RULES = [
                  r"brand|social media|graphic design|merchandis|retail|store|finance intern|financial analyst|investment banking|"
                  r"m&a|corporate finance|private equity|wealth management|treasury|controlling|esg|sustainability analyst"),
     ("Quant / Trading", r"quant|trading|trader|market mak|algorithmic|algo\b|execution|derivatives|options|systematic|alpha|"
-                        r"research (analyst|intern)|risk (analyst|quant)"),
+                        r"risk quant"),
     ("Embedded / Hardware", r"embedded|firmware|fpga|asic|\brtl\b|verilog|vhdl|hardware|electronic|electrical|\bchip|silicon|"
                             r"semiconductor|robot|mechatronic|\bpcb\b|analog|mixed[- ]signal|digital design|design verification|"
                             r"\bsoc\b|control (systems|engineer)|autonomous|avionics|photonic|optical|rf\b|microcontroller|"
                             r"power electronics|test engineer|validation engineer|systems engineer"),
     ("ML / Data", r"machine learning|\bml\b|\bai\b|artificial intelligence|data scien|data engineer|data analy|analytics|"
-                  r"deep learning|computer vision|\bnlp\b|\bllm|research scientist|research engineer|data\b"),
+                  r"deep learning|computer vision|\bnlp\b|\bllm|research scientist|research engineer|data\b|agentic|\bagents?\b|research intern"),
     ("Software", r"software|develop|\bswe\b|\bsde\b|backend|back-end|frontend|front-end|full[- ]?stack|devops|\bsre\b|"
                  r"site reliability|platform|infrastructure|cloud|security|cyber|systems|programm|computer science|"
                  r"engineer|architect|technolog|\bit\b|web|mobile|ios|android|game|compiler|kernel|network|database|qa\b|test automation"),

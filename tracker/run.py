@@ -263,7 +263,7 @@ def main():
                 j["term"] = "2028"
         j["category"] = C.classify_category(j["title"], desc, j["list_category"] + " " + j["dept"])
         j["trading_firm"] = bool(C.TRADING_FIRMS.search(j["company"]))
-        if j["trading_firm"] and j["category"] in ("Other tech", "Non-tech") and re.search(r"tech|engineer|develop|quant|research", j["title"], re.I):
+        if j["trading_firm"] and j["category"] == "Other tech" and re.search(r"tech|engineer|develop|quant|research", j["title"], re.I):
             j["category"] = "Quant / Trading"
         r = C.extract_requirements(desc)
         j.update(r)

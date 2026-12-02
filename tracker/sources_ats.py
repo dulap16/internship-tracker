@@ -91,9 +91,13 @@ def posting_key(url: str) -> str | None:
         if m:
             return f"workable:{m.group(1)}"
     if "myworkday" in host:
-        m = re.search(r"_([A-Za-z0-9-]+?)(?:-\d+)?/?$", path)
+        m = re.search(r"_([A-Za-z0-9-]+?)(?:-\d{1,2})?/?$", path)
         if m:
-            return f"wd:{host.split('.')[0]}:{m.group(1)}"
+            tenant = host.split(".")[0]
+            parts = [p for p in path.split("/") if p]
+            if "myworkdaysite" in host and len(parts) >= 2 and parts[0] == "recruiting":
+                tenant = parts[1].lower()
+            return f"wd:{tenant}:{m.group(1)}"
     return None
 
 
@@ -299,7 +303,7 @@ def workday(b):
                     "url": f"https://{b['host']}/{b['site']}{path}", "locations": [loc] if loc else [],
                     "multi_location": bool(re.match(r"^\d+ Locations?$", loc, re.I)),
                     "posted_at": None, "posted_text": j.get("postedOn") or "", "description": "",
-                    "key": f"wd:{b['tenant']}:{path.rsplit('_', 1)[-1]}", "_detail": ("workday", base, path),
+                    "key": f"wd:{b['tenant']}:{re.sub(r'-[0-9]{1,2}$', '', path.rsplit('_', 1)[-1])}", "_detail": ("workday", base, path),
                     "dept": "",
                 })
             offset += 20

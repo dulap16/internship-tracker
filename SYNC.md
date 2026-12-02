@@ -24,7 +24,8 @@ or Notes**. Those belong to Tudor.
 5. **Close**: for each item in `plan.close`, update the page: `Posting` = "Likely closed",
    `date:Closed on:start` = `closed_on`. **Reopen**: for each in `plan.reopen`, set `Posting` = "Open" and clear
    `date:Closed on:start` (null).
-6. **Summarize** backfill: for each item in `plan.summarize`, write a Summary as in step 4 and set it on `page`.
+6. **Summarize** backfill: for each item in `plan.summarize`, write a Summary as in step 4 and set it on `page`
+   together with everything in `update_properties` (one `notion-update-page` call per row).
 7. Write `sync/results.json`:
    `{"created":[{"job_id":..., "page":..., "summary": true|false}], "closed":[job_id...], "reopened":[job_id...], "summarized":[job_id...]}`
    then `python -m tracker.notion_plan apply sync/results.json`.

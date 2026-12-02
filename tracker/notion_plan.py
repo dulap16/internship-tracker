@@ -131,8 +131,12 @@ def plan(max_create: int = 400, max_summaries: int = 60):
         if not by_id[lid].get("description"):
             continue
         j = by_id[lid]
+        full = notion_props(j)
+        upd = {k: full[k] for k in ("Requirements", "Tech", "Degree", "Keywords", "Sources", "Open confidence",
+                                     "Category", "Term", "date:Deadline:start") if k in full}
         summarize.append({"job_id": lid, "page": row["page"], "title": j["title"], "company": j["company"],
-                          "url": j["url"], "description": clip(j.get("description", ""), 3500)})
+                          "url": j["url"], "description": clip(j.get("description", ""), 3500),
+                          "update_properties": upd})
         budget -= 1
 
     # multi-select values Notion doesn't know yet (e.g. a keyword added to config.yaml)
@@ -140,6 +144,7 @@ def plan(max_create: int = 400, max_summaries: int = 60):
     missing = {}
     for prop in ("Keywords", "Tech", "Countries"):
         vals = {v for r in new_rows for v in json.loads(r["properties"][prop])}
+        vals |= {v for r in summarize for v in json.loads(r["update_properties"].get(prop, "[]"))}
         miss = sorted(vals - set(known.get(prop, [])))
         if miss:
             missing[prop] = miss
