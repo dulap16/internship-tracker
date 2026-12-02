@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 import threading
 import time
 
@@ -24,9 +25,24 @@ def session() -> requests.Session:
     return s
 
 
+_LOCK = threading.Lock()
+
+
+def _sem_for(host):
+    # Workday tenants share servers (wd1, wd3, wd5, ...), which rate-limit per client: cap per shard
+    m = re.search(r"(wd\d+)\.myworkday(jobs|site)\.com$", host)
+    key = m.group(1) if m else host
+    if key not in _HOST_LIMITS and m:
+        with _LOCK:
+            _HOST_LIMITS.setdefault(key, threading.Semaphore(4))
+    return _HOST_LIMITS.get(key)
+
+
 def _req(method, url, retries=2, timeout=30, **kw):
     host = url.split("/")[2] if "//" in url else ""
-    sem = _HOST_LIMITS.get(host)
+    sem = _sem_for(host)
+    if sem is not None and "workday" in host:
+        retries = max(retries, 4)
     for attempt in range(retries + 1):
         try:
             if sem:
