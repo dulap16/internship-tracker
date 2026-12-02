@@ -1,0 +1,41 @@
+# Internship tracker configuration. Edit freely; the next run picks it up.
+
+# Which internship terms are synced to Notion. Possible values:
+#   "Summer 2027", "Off-cycle 2027", "Working student", "Unspecified", "2028", "2026 (stale)"
+sync_terms: ["Summer 2027", "Off-cycle 2027", "Unspecified", "Working student"]
+
+# Which categories are synced to Notion. Possible values:
+#   "Software", "Quant / Trading", "Embedded / Hardware", "ML / Data", "Other tech", "Non-tech"
+sync_categories: ["Software", "Quant / Trading", "Embedded / Hardware", "ML / Data", "Other tech"]
+
+# Keywords searched for in title + description. Matches appear in the Notion "Keywords"
+# column so you can filter on them. Case-insensitive; add anything you care about.
+keywords:
+  - C++
+  - Rust
+  - low latency
+  - FPGA
+  - Verilog
+  - VHDL
+  - SystemVerilog
+  - RTL
+  - embedded
+  - firmware
+  - robotics
+  - quantum
+  - compiler
+  - distributed systems
+  - networking
+  - Linux kernel
+  - GPU
+  - CUDA
+  - OCaml
+  - market making
+  - trading systems
+
+# Always drop roles whose title matches any of these (case-insensitive regex).
+exclude_title_patterns:
+  - "\\bphd\\b"
+  - "\\bpostdoc"
+  - "apprentice"
+  - "graduate programme|graduate program"
