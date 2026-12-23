@@ -219,6 +219,18 @@
   "title": "Software Engineering Intern - Fullstack (x/f/m) - Niort",
   "url": "https://jobs.ashbyhq.com/doctolib/0ec84e52-5047-440c-9a67-e0d0898c9783"
  },
+ "ashby:117be4d8-f8d9-4483-915d-55482f2280f1": {
+  "board": "ashby:hcompany",
+  "company": "HCompany",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API",
+   "Simplify"
+  ],
+  "title": "Research Intern (PhD)",
+  "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1"
+ },
  "ashby:11e1a6db-f039-481f-98f2-6eb98698dfec": {
   "board": "ashby:doctolib",
   "company": "doctolib",
@@ -1140,6 +1152,18 @@
   "title": "Data Intern",
   "url": "https://jobs.ashbyhq.com/ariesglobal/669ab0e1-cbbf-49e4-9136-accbff724f54/application?embed=true"
  },
+ "ashby:68f79328-6531-4b87-aafa-bb0b860b344f": {
+  "board": "ashby:hcompany",
+  "company": "HCompany",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API",
+   "Simplify"
+  ],
+  "title": "Research Intern (PhD), Reinforcement Learning Team",
+  "url": "https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f"
+ },
  "ashby:69448319-5261-4828-a5c2-af35dc8c42b0": {
   "board": "ashby:generalintuition-medal",
   "company": "General Intuition & Medal",
@@ -1938,6 +1962,17 @@
   "title": "PhD Research Intern",
   "url": "https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f"
  },
+ "ashby:ad445b6c-9054-4d59-a9dd-a9bdde9333f3": {
+  "board": "ashby:hcompany",
+  "company": "HCompany",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Legal Operations Intern",
+  "url": "https://jobs.ashbyhq.com/hcompany/ad445b6c-9054-4d59-a9dd-a9bdde9333f3"
+ },
  "ashby:ae0b69b8-4051-4a31-a11f-f624be54b4e8": {
   "board": "ashby:backmarket",
   "closed_at": "2026-12-17",
@@ -2021,6 +2056,17 @@
   "title": "Software Engineering intern - Fullstack (x/f/m) - Nantes",
   "url": "https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f"
  },
+ "ashby:b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1": {
+  "board": "ashby:hcompany",
+  "company": "HCompany",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Graduation Internship, Research Team (MSc, PhD)",
+  "url": "https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1"
+ },
  "ashby:baf7d39d-d107-4d0b-baf5-3998e8ea2fd1": {
   "board": "ashby:voodoo",
   "company": "Voodoo",
@@ -2058,6 +2104,7 @@
  },
  "ashby:bdb17a37-2330-4893-87ba-9ca342bb0748": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "The Exploration Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -2146,6 +2193,17 @@
   ],
   "title": "Operations Intern (x/f/m)",
   "url": "https://jobs.ashbyhq.com/doctolib/c2ef8ded-5efb-44d2-b289-3efd69aeee3d"
+ },
+ "ashby:c8beaf12-675c-4b63-a07c-8bad9260c08c": {
+  "board": "ashby:mistral.ai",
+  "company": "Mistral AI",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Applied Scientist (Internship), EMEA",
+  "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c"
  },
  "ashby:c8cc0294-fc17-425a-895e-230f74a7880c": {
   "board": "ashby:rivianvw.tech",
@@ -2380,16 +2438,15 @@
   "url": "https://jobs.ashbyhq.com/doctolib/dda0530c-043e-4ee5-8e82-f1e98c944af4"
  },
  "ashby:de46ba8b-00cb-4618-83df-66e15a78434e": {
-  "board": "ashby:mistral.ai",
+  "board": null,
   "company": "Mistral AI",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Applied Scientist  (Internship)",
-  "url": "https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e"
+  "title": "Applied Scientist / Research Engineer Intern",
+  "url": "https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e/application?embed=true"
  },
  "ashby:de8c4068-e5aa-4f17-8eda-808344ec4d9f": {
   "board": "ashby:telus-digital",
@@ -2594,6 +2651,7 @@
  },
  "ashby:eeb6c811-c162-4986-9260-67d93cc4c64a": {
   "board": "ashby:pennylane",
+  "closed_at": "2026-12-23",
   "company": "Pennylane",
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-23",
@@ -4589,7 +4647,7 @@
  },
  "gh:7011493": {
   "board": "greenhouse:us:towerresearchcapital",
-  "company": "towerresearchcapital",
+  "company": "Tower Research Capital",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -5439,7 +5497,7 @@
  },
  "gh:8168634": {
   "board": "greenhouse:us:towerresearchcapital",
-  "company": "towerresearchcapital",
+  "company": "Tower Research Capital",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -5450,7 +5508,7 @@
  },
  "gh:8168750": {
   "board": "greenhouse:us:towerresearchcapital",
-  "company": "towerresearchcapital",
+  "company": "Tower Research Capital",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -5952,6 +6010,7 @@
  },
  "gh:8364818": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "BYTE/DEPT®",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -6171,6 +6230,7 @@
  },
  "gh:8416639": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Formlabs",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -6498,15 +6558,14 @@
   "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8620541002"
  },
  "gh:8623972002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, Data Engineering",
+  "title": "Data Engineering Intern",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002"
  },
  "gh:8631180002": {
@@ -6615,15 +6674,14 @@
   "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002"
  },
  "gh:8773084002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, Software Engineering and Quantitative Development",
+  "title": "Software Engineering Intern - Quantitative Development",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002"
  },
  "gh:8773447002": {
@@ -6704,15 +6762,14 @@
   "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8785636002"
  },
  "gh:8785833002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, Quantitative Research and Trading",
+  "title": "Quantitative Research and Trading Intern",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785833002"
  },
  "gh:8795538002": {
@@ -6836,6 +6893,7 @@
  },
  "gh:8888090002": {
   "board": "greenhouse:us:capstoneinvestmentadvisors",
+  "closed_at": "2026-12-23",
   "company": "Capstone Investment Advisors",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -6988,27 +7046,25 @@
   "url": "https://job-boards.greenhouse.io/tensordyne/jobs/8926410002"
  },
  "gh:8926633002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, Business Data Analytics",
+  "title": "Business Data Analytics Intern",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002"
  },
  "gh:8926642002": {
-  "board": "greenhouse:us:quberesearchandtechnologies",
+  "board": null,
   "company": "Qube Research & Technologies",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 - Internship, HR Technology",
+  "title": "HR Technology Intern",
   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926642002"
  },
  "gh:8926644002": {
@@ -7454,6 +7510,17 @@
   ],
   "title": "2027 Intern - ABS (Dublin)",
   "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8992750002"
+ },
+ "gh:8998925002": {
+  "board": "greenhouse:us:cssmerge",
+  "company": "Atoms",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship – Real Estate Junior Analyst",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8998925002"
  },
  "lever:0443e27d-c670-4def-8d14-d5253210e26b": {
   "board": "lever:us:protolabs",
@@ -9100,7 +9167,7 @@
   "url": "https://jobs.smartrecruiters.com/Socotec/744000029921222--stage-ingenieur-optoelectronique"
  },
  "sr:744000075490135": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9111,7 +9178,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000075490135-internship-apprenticeship-offer-career-fairs"
  },
  "sr:744000079501450": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9313,7 +9380,7 @@
   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000120610097-werkstudent-m-w-d-im-bereich-wafermessplatze"
  },
  "sr:744000122620144": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9324,7 +9391,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000122620144-stage-de-fin-d-etudes-business-developer-compte-l-oreal-division-luxe-beaute-retail"
  },
  "sr:744000122624430": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9335,7 +9402,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000122624430-stage-de-fin-d-etudes-business-developer-compte-danone-division-cpg-retail"
  },
  "sr:744000122626049": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9401,7 +9468,7 @@
   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000125105059-werkstudent-sap-data-analytics-m-w-d-"
  },
  "sr:744000125944065": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9480,7 +9547,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000130406807-stage-de-fin-d-etudes-consultant-e-cybersecurite-lyon-"
  },
  "sr:744000130407480": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9491,7 +9558,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000130407480-stage-de-fin-d-etudes-consultant-e-en-management-cybersecurite-marseille"
  },
  "sr:744000130408158": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9828,7 +9895,7 @@
   "url": "https://jobs.smartrecruiters.com/Aumovio/744000138088449-pflichtpraktikum-quality-engineering-claim-management-ref7416p"
  },
  "sr:744000138095032": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9873,7 +9940,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000139306510-consultant-e-s-stage-de-fin-d-etudes-nantes-cio-cyb-comment-structurer-une-gouvernance-ia-responsable-et-inclusive-ai-act-biais-accessibilite-adaptation-culturelle"
  },
  "sr:744000139310519": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9906,7 +9973,7 @@
   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000140214699-practicas-marketing-y-comunicacion"
  },
  "sr:744000140453260": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9917,7 +9984,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140453260-stage-securisation-des-acces-a-privilege-proteger-les-cles-du-royaume"
  },
  "sr:744000140453915": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9928,7 +9995,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140453915-stage-gestion-de-crise-de-grande-ampleur-quelles-solutions-pour-la-resilience-des-entreprises-"
  },
  "sr:744000140454334": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9939,7 +10006,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140454334-stage-trust-services-garantir-la-confiance-dans-les-echanges-electroniques-pour-accompagner-la-digitalisation-des-metiers-de-nos-clients"
  },
  "sr:744000140454570": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9950,7 +10017,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140454570-stage-securite-des-iot-methodologie-d-analyse-iam"
  },
  "sr:744000140454926": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9961,7 +10028,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140454926-stage-cybersecurite-iot-comment-securiser-l-ecosysteme-iot-de-bout-en-bout-depuis-les-puces-des-circuits-imprimes-jusqu-aux-plateformes-cloud-de-gestion-"
  },
  "sr:744000140455084": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9972,7 +10039,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140455084-stage-inventer-la-sensibilisation-du-futur"
  },
  "sr:744000140455096": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9983,7 +10050,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140455096-stage-protection-des-donnees-personnelles-quels-outils-it-pour-repondre-aux-enjeux-de-confiance-"
  },
  "sr:744000140455650": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -9994,7 +10061,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140455650-stage-data-privacy-digital-marketing-comment-garantir-la-protection-des-donnees-personnelles-"
  },
  "sr:744000140456190": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10005,7 +10072,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140456190-stage-panorama-start-ups-cyber-en-france-quelle-est-la-pepite-de-demain-"
  },
  "sr:744000140456385": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10016,7 +10083,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140456385-stage-garantir-la-confiance-dans-les-echanges-electroniques-pour-accompagner-la-digitalisation-des-metiers-de-nos-clients"
  },
  "sr:744000140456485": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10027,7 +10094,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140456485-stage-identity-governance-administration-repenser-la-place-et-la-gestion-de-l-identite-numerique"
  },
  "sr:744000140456530": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10038,7 +10105,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140456530-stage-quelles-nouvelles-methodologies-et-modeles-de-gouvernance-pour-la-securite-"
  },
  "sr:744000140456739": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10049,7 +10116,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140456739-stage-comment-securiser-nos-moyens-de-transports-et-garantir-le-maintien-de-leur-conformite-tout-au-long-de-leur-cycle-de-vie-"
  },
  "sr:744000140457004": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10060,7 +10127,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140457004-stage-comment-la-cybersecurite-conditionne-les-m-a-"
  },
  "sr:744000140457101": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10071,7 +10138,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140457101-stage-identity-analytics-intelligence-la-tour-de-controle-des-identites-numeriques"
  },
  "sr:744000140457240": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10082,7 +10149,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140457240-stage-devsecops-et-agilite"
  },
  "sr:744000140457419": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10093,7 +10160,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140457419-stage-cybersecurite-comment-proteger-les-activites-financieres-les-plus-critiques-"
  },
  "sr:744000140457424": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10104,7 +10171,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140457424-stage-cloud-et-securite-vers-une-association-gagnante-"
  },
  "sr:744000140457535": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10115,7 +10182,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140457535-stage-data-privacy-comment-garantir-la-protection-des-donnees-personnelles-clients-"
  },
  "sr:744000140458367": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10126,7 +10193,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140458367-stage-zero-trust-quelle-demarche-concrete-de-mise-en-uvre-"
  },
  "sr:744000140458519": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10137,7 +10204,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140458519-stage-ciam-comment-securiser-les-donnees-des-clients-grand-public-b2b-b2c-tout-en-proposant-une-experience-utilisateur-aboutie-"
  },
  "sr:744000140458551": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10148,7 +10215,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140458551-stage-cybersecurite-des-si-industriels-comment-maitriser-les-risques-lies-a-l-intelligence-artificielle-et-a-l-industrie-4-0-"
  },
  "sr:744000140458560": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10159,7 +10226,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140458560-stage-cybersecurite-des-si-industriels-et-innovation-quelles-solutions-emergentes-et-que-valent-elles-"
  },
  "sr:744000140458760": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10170,7 +10237,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140458760-stage-modern-authentication-proteger-l-identite-numerique-de-demain"
  },
  "sr:744000140458909": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10181,7 +10248,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140458909-stage-active-directory-une-cible-de-choix-pour-les-attaquants-le-proteger-et-se-preparer-au-pire"
  },
  "sr:744000140459329": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10248,7 +10315,7 @@
   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000141253869-internship-in-group-systems-services-gss-support-processes-tasks-automation-m-f-"
  },
  "sr:744000141487086": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10259,7 +10326,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141487086-consultant-e-s-stage-de-fin-d-etudes-nantes-cyb-quel-framework-et-socle-de-securite-a-l-ere-des-nouvelles-reglementations-europeennes-nis-2-rec-cra-dora-"
  },
  "sr:744000141488271": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10270,7 +10337,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141488271-consultant-e-s-stage-de-fin-d-etudes-nantes-cio-intelligence-artificielle-comment-choisir-son-architecture-rag-"
  },
  "sr:744000141491839": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10281,7 +10348,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141491839-consultant-e-s-stage-de-fin-d-etudes-nantes-cio-ia-rse-comment-maitriser-couts-et-empreinte-environnementale-d-un-systeme-d-ia-generative-finops-greenops-des-sia-"
  },
  "sr:744000141492638": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10292,7 +10359,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141492638-consultant-e-s-stage-de-fin-d-etudes-nantes-cyb-devsecops-et-agilite"
  },
  "sr:744000141493249": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10303,7 +10370,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141493249-consultant-e-s-stage-de-fin-d-etudes-nantes-cyb-identity-governance-administration-repenser-la-place-et-la-gestion-de-l-identite-numerique"
  },
  "sr:744000141493420": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10326,7 +10393,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141494489-consultant-e-s-stage-de-fin-d-etudes-nantes-cio-citizen-it-quels-leviers-pour-repondre-aux-besoins-metiers-au-plus-vite-et-au-plus-pres-des-utilisateurs-"
  },
  "sr:744000141495999": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10337,7 +10404,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141495999-consultant-e-s-stage-de-fin-d-etudes-nantes-cio-comment-deployer-un-dispositif-genbi-a-l-echelle-architecture-gouvernance-semantique-et-conduite-du-changement-"
  },
  "sr:744000141496819": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10348,7 +10415,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141496819-consultant-e-stage-de-fin-d-etudes-nantes-cyb-comment-augmenter-le-pentest-et-le-red-teaming-a-l-ere-de-l-ia-generative-infrastructure-usages-et-doctrine-offensive-assistee-par-ia-"
  },
  "sr:744000141498150": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10359,7 +10426,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141498150-consultant-e-s-stage-de-fin-d-etudes-nantes-cio-ia-responsable-quels-kpi-et-outils-pour-suivre-et-implementer-explicabilite-biais-censure-"
  },
  "sr:744000141498439": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10370,7 +10437,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141498439-consultant-e-s-stage-de-fin-d-etudes-nantes-cyb-les-agents-ia-pour-le-developpement-informatique-augmentent-ils-le-niveau-de-securite-du-code-"
  },
  "sr:744000141499589": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10381,7 +10448,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141499589-consultant-e-s-stage-de-fin-d-etudes-nantes-cio-architecture-it-quelle-est-la-place-de-l-architecte-aujourd-hui-dans-les-organisations-en-transformation-agile-et-agile-scale-"
  },
  "sr:744000141501619": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10392,7 +10459,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141501619-consultant-e-s-stage-de-fin-d-etudes-nantes-cio-comment-garantir-la-maitrise-et-la-coherence-des-pratiques-d-architecture-dans-un-contexte-multi-cloud-"
  },
  "sr:744000141503245": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10403,7 +10470,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141503245-consultant-e-s-stage-de-fin-d-etudes-nantes-cyb-quelles-nouvelles-methodologies-et-modeles-de-gouvernance-pour-la-securite-"
  },
  "sr:744000141503529": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10414,7 +10481,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141503529-consultant-e-s-stage-de-fin-d-etudes-nantes-cyb-cloud-et-securite-vers-une-association-gagnante-"
  },
  "sr:744000141503840": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10425,7 +10492,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141503840-consultant-e-stage-de-fin-d-etudes-nantes-cyb-detection-des-menaces-dans-le-si-industriel"
  },
  "sr:744000141504199": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10436,7 +10503,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000141504199-consultant-e-stage-de-fin-d-etudes-nantes-cyb-proof-of-concept-de-l-usage-de-l-ia-pour-automatiser-la-realisation-d-analyses-de-risques-"
  },
  "sr:744000141506609": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10756,7 +10823,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000146931689-sujet-de-stage-sustainability-accompagnement-des-collaborateurs-face-a-l-intelligence-artificielle"
  },
  "sr:744000147239559": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10846,7 +10913,7 @@
   "url": "https://jobs.smartrecruiters.com/Artelia/744000147846379-stage-pfe-6-mois-ingenieur-ingenieure-mecanique-janvier-2027"
  },
  "sr:744000148173704": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -10995,7 +11062,7 @@
   "url": "https://jobs.smartrecruiters.com/ASSYSTEM/744000148961809-ingenieur-genie-civil-dynamique-rapide-impact-avion-stage-h-f"
  },
  "sr:744000148973439": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11006,7 +11073,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000148973439-consultant-e-s-en-transformation-it-nantes-stage-de-fin-d-etudes"
  },
  "sr:744000148988379": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11017,7 +11084,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000148988379-consultant-e-s-en-transformation-ia-data-nantes-stage-de-fin-d-etudes"
  },
  "sr:744000148988599": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11288,7 +11355,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149370510-stage-consultant-ai-data-accelerer-l-integration-des-solutions-data-et-ia-dans-les-metiers"
  },
  "sr:744000149382459": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11299,7 +11366,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149382459-stage-comment-l-ia-peut-elle-piloter-et-accelerer-la-transformation-de-la-resilience-des-organisations-"
  },
  "sr:744000149384430": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11334,7 +11401,7 @@
   "url": "https://jobs.smartrecruiters.com/Artelia/744000149517920-stage-pfe-ingenieur-ingenieure-genie-industriel"
  },
  "sr:744000149525606": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11345,7 +11412,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149525606-stage-de-fin-d-etudes-sujet-de-stage-accompagner-la-transformation-digitale-et-durable-des-supply-chains-industrielles"
  },
  "sr:744000149525650": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11356,7 +11423,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149525650-stage-de-fin-d-etudes-alternance-sujet-de-stage-performance-et-digitalisation-de-l-ingenierie"
  },
  "sr:744000149526315": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11367,7 +11434,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149526315-stage-de-fin-d-etudes-alternance-sujet-de-stage-industrie-5-0-et-performance-des-operations-au-c-ur-des-strategies-et-des-transformations-des-acteurs-industriels-"
  },
  "sr:744000149526499": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11378,7 +11445,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149526499-stage-de-fin-d-etudes-sujet-de-stage-change-accompagner-les-organisations-dans-la-conduite-du-changement"
  },
  "sr:744000149526849": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11389,7 +11456,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149526849-stage-de-fin-d-etudes-sujet-de-stage-data-ia-iot-la-performance-des-entreprises-par-la-donnee-"
  },
  "sr:744000149527089": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11400,7 +11467,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149527089--stage-de-fin-d-etudes-alternance-sujet-de-stage-financement-de-l-innovation-et-de-la-r-d"
  },
  "sr:744000149527379": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11411,7 +11478,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149527379-stage-de-fin-d-etudes-alternance-sujet-de-stage-transformation-si-transformer-les-si-pour-repondre-aux-nouveaux-enjeux-du-monde-industriel-et-energetique-"
  },
  "sr:744000149527719": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -11422,7 +11489,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000149527719-stage-de-fin-d-etudes-alternance-sujet-de-stage-management-des-directions-recherche-et-innovation"
  },
  "sr:744000149527969": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -12046,6 +12113,7 @@
  },
  "sr:744000151393020": {
   "board": "smartrecruiters:EgisGroup",
+  "closed_at": "2026-12-23",
   "company": "Egis Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -12116,7 +12184,8 @@
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API"
+   "job board API",
+   "speedyapply"
   ],
   "title": "Stage Innovation : Ingénieur Génie logiciel / Développement Backend",
   "url": "https://jobs.smartrecruiters.com/ALTEN/744000151634093-stage-innovation-ingenieur-genie-logiciel-developpement-backend"
@@ -12464,7 +12533,7 @@
   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000152233108-stage-de-fin-d-etudes-consultant-e-en-transformation-digitale-services-publics-idf"
  },
  "sr:744000152348439": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -12566,7 +12635,7 @@
   "url": "https://jobs.smartrecruiters.com/Aumovio/744000152632319-praktikum-innovationsmanagement"
  },
  "sr:744000152672059": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -13157,7 +13226,7 @@
   "url": "https://jobs.smartrecruiters.com/Aumovio/744000153538319-odometry-algorithm-developer-intern"
  },
  "sr:744000153550645": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -13168,7 +13237,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000153550645-business-analytics-data-visualization-bi-stage-de-fin-d-etude"
  },
  "sr:744000153551869": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -13179,7 +13248,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000153551869-data-gouvernance-data-management-stage-de-fin-d-etude"
  },
  "sr:744000153552099": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -13390,7 +13459,7 @@
   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000154054944-stage-charge-e-de-mission-ia-6-mois"
  },
  "sr:744000154094559": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -13413,7 +13482,7 @@
   "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000154109855-talent-acquisition-campus-assistant-stage-6-mois-janvier-2027-f-h-nb-"
  },
  "sr:744000154348939": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -13459,7 +13528,7 @@
   "url": "https://jobs.smartrecruiters.com/Solidigm/744000154595052-undergrad-engineering-internship-in-firmware-team"
  },
  "sr:744000154596239": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -13539,7 +13608,7 @@
   "url": "https://jobs.smartrecruiters.com/Coface/744000154675689-marketing-internship-coface-belgium"
  },
  "sr:744000154678122": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -13550,7 +13619,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000154678122-ai-strategy-business-transformation-stage-de-fin-d-etudes-h-f-nantes"
  },
  "sr:744000154678960": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -13732,7 +13801,7 @@
   "url": "https://jobs.smartrecruiters.com/Socotec/744000155211370-stage-charge-d-affaires-icpe-risques-industriels-h-f"
  },
  "sr:744000155232930": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -14180,7 +14249,7 @@
   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000156241624-stagiaire-analyste-strategique-h-f"
  },
  "sr:744000156269469": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -14950,7 +15019,7 @@
   "url": "https://jobs.smartrecruiters.com/VusionGroupSA/744000157462644-stage-consultant-grande-distribution"
  },
  "sr:744000157476886": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -14961,7 +15030,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000157476886-stage-business-developer-grand-compte-luxe-retail-services"
  },
  "sr:744000157477227": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -15205,7 +15274,7 @@
   "url": "https://jobs.smartrecruiters.com/AccorCorpo/744000157812611-brand-creative-intern-6-months-internship"
  },
  "sr:744000157829717": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -15216,7 +15285,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000157829717-stage-audits-techniques-et-tests-d-intrusion-realiser-et-detecter-une-attaque-en-milieu-industriel-"
  },
  "sr:744000157834029": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -15260,7 +15329,7 @@
   "url": "https://jobs.smartrecruiters.com/ASSYSTEM/744000157848639-ingenierie-commerciale-conseil-en-transformation-digitale-stage-h-f"
  },
  "sr:744000157852192": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -15271,7 +15340,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000157852192-stage-de-fin-d-etudes-account-manager-junior-ia-transformation-grands-comptes-"
  },
  "sr:744000157852930": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -15282,7 +15351,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000157852930-stage-de-fin-d-etudes-account-manager-junior-industrie-transport-et-energie-a-l-ere-de-l-ia-"
  },
  "sr:744000157854164": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -15363,6 +15432,7 @@
  },
  "sr:744000158026564": {
   "board": "smartrecruiters:RedBull",
+  "closed_at": "2026-12-23",
   "company": "Red Bull",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -15508,7 +15578,7 @@
   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000158326163-stage-video-en-contentcreatie-"
  },
  "sr:744000158333839": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -15565,7 +15635,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158459509-praktikum-im-bereich-unternehmenssicherheit"
  },
  "sr:744000158462674": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -15576,7 +15646,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000158462674-suggestion-stage-de-fin-d-etudes-experience-client-et-performance-commerciale-par-le-digital"
  },
  "sr:744000158463159": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -16030,6 +16100,7 @@
  },
  "sr:744000158705732": {
   "board": "smartrecruiters:RedBull",
+  "closed_at": "2026-12-23",
   "company": "Red Bull",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -16356,7 +16427,7 @@
   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000159118598-hse-internship"
  },
  "sr:744000159131411": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -16621,7 +16692,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159333431-working-student-in-automotive-security-f-m-div-"
  },
  "sr:744000159334350": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -16889,7 +16960,7 @@
   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000159450210-stage-ingenieur-e-environnementaliste-reglementaire-h-f"
  },
  "sr:744000159460240": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -17268,6 +17339,7 @@
  },
  "sr:744000159652569": {
   "board": "smartrecruiters:Bertelsmann-Jobs",
+  "closed_at": "2026-12-23",
   "company": "Bertelsmann",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -18424,7 +18496,7 @@
   "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160639364-stagiaire-pmo-transport-aix-en-provence"
  },
  "sr:744000160639781": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -19131,7 +19203,7 @@
   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000161241009-werkstudent-kundenbetreuung-m-w-x-"
  },
  "sr:744000161251025": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -22585,7 +22657,7 @@
   "url": "https://jobs.smartrecruiters.com/Eurofins/744000163215098-laborant-praktikant-2027-vbm-laboratoriet-ish-j"
  },
  "sr:744000163225819": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -22793,7 +22865,7 @@
   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000163404929-assistant-chef-de-projet-stage-h-f"
  },
  "sr:744000163405019": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -24850,7 +24922,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164251863-smart-connectivity-consultant-e-junior-en-transformation-digitale-cto-advisory-stage-de-fin-d-etudes"
  },
  "sr:744000164253900": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -24873,7 +24945,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164254185-ia-digital-workplace-consultant-e-junior-en-transformation-digitale-cto-advisory-stage-de-fin-d-etudes"
  },
  "sr:744000164254689": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25342,7 +25414,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349072-praktikum-im-bereich-arbeits-und-umweltschutz-environment-health-and-safety-ehs-"
  },
  "sr:744000164349100": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25353,7 +25425,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164349100-ai-agentic-engineer-stage-de-fin-d-etudes-h-f-"
  },
  "sr:744000164349354": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25364,7 +25436,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164349354-ai-strategy-and-governance-stage-de-fin-d-etudes-h-f-"
  },
  "sr:744000164350810": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25376,7 +25448,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164350810-ai-for-software-cloud-operations-stage-de-fin-d-etudes-h-f-"
  },
  "sr:744000164350978": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25387,7 +25459,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164350978-ai-cybersecurity-consultant-stage-de-fin-d-etudes-h-f-"
  },
  "sr:744000164351019": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25398,7 +25470,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164351019-consultant-e-ai-technology-transformation-stage-de-fin-d-etudes-h-f-"
  },
  "sr:744000164352200": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25420,7 +25492,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164352207-praktikum-marketing-customer-success-bei-bosch-officeon"
  },
  "sr:744000164352974": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25431,7 +25503,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164352974-stage-de-fin-d-etudes-data-platform-construire-comprendre-et-gouverner-la-plateforme-data-ia-moderne-h-f-"
  },
  "sr:744000164353586": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25442,7 +25514,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164353586-stage-de-fin-d-etudes-consultant-e-artificial-intelligence-for-business-transformation-h-f-"
  },
  "sr:744000164353750": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25453,7 +25525,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164353750-stage-de-fin-d-etudes-conception-deploiement-et-operations-des-systemes-d-ia-h-f-"
  },
  "sr:744000164353910": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25464,7 +25536,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164353910-stage-de-fin-d-etudes-plateformes-agentiques-ia-concevoir-et-piloter-les-plateformes-de-demain-h-f-"
  },
  "sr:744000164354069": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25475,7 +25547,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164354069-stage-de-fin-d-etudes-mlops-ia-en-production-fiabilisation-optimisation-et-scalabilite-des-modeles-h-f-"
  },
  "sr:744000164354192": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25486,7 +25558,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164354192-stage-de-fin-d-etudes-consultant-e-agentic-genai-engineer-h-f-"
  },
  "sr:744000164354209": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25497,7 +25569,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164354209-stage-de-fin-d-etudes-llm-as-a-judge-evaluation-automatique-fiabilite-et-qualite-des-modeles-d-ia-h-f-"
  },
  "sr:744000164354251": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25508,7 +25580,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164354251-stage-de-fin-d-etudes-process-mining-intelligence-strategique-eclairer-les-decisions-et-les-opportunites-d-ia-h-f-"
  },
  "sr:744000164354389": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25531,7 +25603,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164354444-stage-de-fin-d-etudes-strategie-gouvernance-et-securite-de-l-ia-en-entreprise-h-f-"
  },
  "sr:744000164354679": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25542,7 +25614,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164354679-stage-de-fin-d-etudes-piloter-l-ia-gouvernance-et-modele-operationnel-pour-l-ia-et-la-data-h-f-"
  },
  "sr:744000164354710": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25553,7 +25625,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164354710-stage-de-fin-d-etudes-consultant-e-machine-learning-ai-engineer-h-f-"
  },
  "sr:744000164354862": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -25564,7 +25636,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164354862-stage-de-fin-d-etudes-consultant-e-data-et-ai-engineer-h-f-"
  },
  "sr:744000164355079": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -26647,7 +26719,7 @@
   "url": "https://jobs.smartrecruiters.com/RedBull/744000164796879-internship-automation-solutions"
  },
  "sr:744000164797270": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -26658,7 +26730,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164797270-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-finance"
  },
  "sr:744000164797549": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -26669,7 +26741,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164797549-stage-de-fin-d-etudes-consultant-e-en-transformation-digitale-banque-assurance"
  },
  "sr:744000164797826": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -26680,7 +26752,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164797826-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-agile-operating-model"
  },
  "sr:744000164798075": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -26702,7 +26774,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164798274-pflichtpraktikum-im-projekteinkauf-service"
  },
  "sr:744000164798851": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -26713,7 +26785,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164798851-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-cib-corporate-investment-banking-"
  },
  "sr:744000164799042": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -26736,7 +26808,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164799279-pflichtpraktikum-im-vertrieb-ford-w-m-div-"
  },
  "sr:744000164799729": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -26758,7 +26830,7 @@
   "url": "https://jobs.smartrecruiters.com/Sia/744000164799878-final-year-internship-consultant-in-financial-transformation"
  },
  "sr:744000164800549": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -26769,7 +26841,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164800549-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-operational-resilience"
  },
  "sr:744000164800929": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -28415,6 +28487,7 @@
  },
  "sr:744000165728159": {
   "board": "smartrecruiters:SopraSteria1",
+  "closed_at": "2026-12-23",
   "company": "Sopra Steria",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-23",
@@ -29175,7 +29248,7 @@
   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165947599-werkstudent-business-development-marketing-m-w-x-"
  },
  "sr:744000165947865": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-23",
@@ -29619,7 +29692,7 @@
   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166133339-werkstudent-treasury-billing-und-collection-m-w-d-"
  },
  "sr:744000166140564": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-23",
@@ -29772,7 +29845,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166201160-pflichtpraktikum-im-bereich-content-creation-videoproduktion-und-social-media"
  },
  "sr:744000166201659": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-23",
@@ -29808,6 +29881,7 @@
  },
  "sr:744000166207389": {
   "board": "smartrecruiters:Bertelsmann-Jobs",
+  "closed_at": "2026-12-23",
   "company": "Bertelsmann",
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-23",
@@ -30293,7 +30367,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000166416170-eu-account-business-development-intern-end-study-internship-6-months-"
  },
  "sr:744000166418879": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-23",
@@ -33089,7 +33163,7 @@
   "url": "https://jobs.smartrecruiters.com/Aumovio/744000167370939-praktikum-automotive-communication-public-affairs"
  },
  "sr:744000167372300": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33100,7 +33174,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167372300-decryptage-des-innovations-du-digital-workplace-et-decouverte-des-tendances-emergentes-stage-de-fin-d-etudes-"
  },
  "sr:744000167372573": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33111,7 +33185,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167372573-evolution-des-infrastructures-reseau-quels-enjeux-pour-les-organisations-stage-de-fin-d-etudes-"
  },
  "sr:744000167373529": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33122,7 +33196,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373529-comment-creer-de-la-valeur-avec-l-ia-au-sein-du-si-stage-de-fin-d-etudes-"
  },
  "sr:744000167373564": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33133,7 +33207,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373564-comment-tirer-part-du-modern-management-pour-fluidifier-et-securiser-l-environnement-de-travail-des-collaborateurs-stage-de-fin-d-etudes-"
  },
  "sr:744000167373579": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33144,7 +33218,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373579-comment-redefinir-l-experience-collaborateur-et-le-support-utilisateur-de-demain-stage-de-fin-d-etudes-"
  },
  "sr:744000167373739": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33156,7 +33230,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373739-cloud-connect-architecture-applicative-integration-et-middleware-quels-defis-pour-la-modernisation-du-si-stage-de-fin-d-etudes-"
  },
  "sr:744000167373774": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33168,7 +33242,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373774-comment-moderniser-les-infrastructures-cloud-face-aux-defis-technologiques-et-organisationnels-stage-de-fin-d-etudes-"
  },
  "sr:744000167373809": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33180,7 +33254,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373809-cloud-comment-adapter-les-systemes-d-information-aux-enjeux-de-resilience-et-de-souverainete-stage-de-fin-d-etudes-"
  },
  "sr:744000167373815": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33191,7 +33265,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373815-ia-si-consultant-e-junior-cto-advisory-stage-de-fin-d-etudes"
  },
  "sr:744000167373889": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33203,7 +33277,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373889-comment-faire-du-cloud-un-levier-de-transformation-du-systeme-d-information-stage-de-fin-d-etudes-"
  },
  "sr:744000167374149": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33214,7 +33288,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167374149-recording-et-telephonie-comment-repondre-aux-enjeux-operationnels-et-reglementaires-stage-de-fin-d-etudes-"
  },
  "sr:744000167374519": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33225,7 +33299,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167374519-it-finance-management-comment-optimiser-le-pilotage-de-la-depense-it-stage-de-fin-d-etudes-"
  },
  "sr:744000167374629": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33236,7 +33310,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167374629-modern-management-collab-comment-construire-les-environnements-collaboratifs-de-demain-stage-de-fin-d-etudes-"
  },
  "sr:744000167374683": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33247,7 +33321,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167374683-workplace-souverain-quelles-solutions-souveraines-pour-remplacer-office-365-stage-de-fin-d-etudes-"
  },
  "sr:744000167374779": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33258,7 +33332,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167374779-cto-cio-ia-consultant-e-junior-en-transformation-digitale-cto-cio-advisory-stage-de-fin-d-etudes-"
  },
  "sr:744000167375039": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33269,7 +33343,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167375039-ia-digital-workplace-consultant-e-junior-en-transformation-digitale-cto-advisory-stage-de-fin-d-etudes"
  },
  "sr:744000167375219": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
@@ -33900,7 +33974,7 @@
   "url": "https://jobs.smartrecruiters.com/ALTEN/744000167634679-ingenieur-experimente-placement-routage-de-cartes-electroniques-f-h-"
  },
  "sr:744000167636264": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-23",
@@ -33911,7 +33985,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167636264-cybersecurity-consultant-internship-6-months"
  },
  "sr:744000167636734": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-23",
@@ -33955,7 +34029,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167638538-praktikum-in-der-technologieentwicklung"
  },
  "sr:744000167639818": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-23",
@@ -34959,7 +35033,7 @@
   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167893609-mbo-stage-mechatronica"
  },
  "sr:744000167896284": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-23",
@@ -34970,7 +35044,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167896284-consultant-e-ai-strategy-solutions-h-f-cdi-ou-stage"
  },
  "sr:744000167897791": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-23",
@@ -34981,7 +35055,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167897791-stage-de-fin-d-etudes-consultant-e-sustainability-transformation-durable"
  },
  "sr:744000167898579": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-23",
@@ -34992,7 +35066,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167898579-stage-de-fin-d-etudes-consultant-e-transformation-rh-et-competences"
  },
  "sr:744000167898619": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-23",
@@ -35003,7 +35077,7 @@
   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167898619-stage-de-fin-d-etudes-consultant-e-change-management-"
  },
  "sr:744000167902025": {
-  "board": "smartrecruiters:Wavestone1",
+  "board": "smartrecruiters:wavestone1",
   "company": "Wavestone",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-23",
@@ -35081,6 +35155,7 @@
  },
  "sr:744000167907349": {
   "board": "smartrecruiters:Veolia",
+  "closed_at": "2026-12-23",
   "company": "Veolia",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-23",
@@ -35882,6 +35957,7 @@
  },
  "sr:744000168485584": {
   "board": "smartrecruiters:SopraSteria1",
+  "closed_at": "2026-12-23",
   "company": "Sopra Steria",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-23",
@@ -35904,6 +35980,7 @@
  },
  "sr:744000168486101": {
   "board": "smartrecruiters:SopraSteria1",
+  "closed_at": "2026-12-23",
   "company": "Sopra Steria",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-23",
@@ -35915,6 +35992,7 @@
  },
  "sr:744000168486139": {
   "board": "smartrecruiters:SopraSteria1",
+  "closed_at": "2026-12-23",
   "company": "Sopra Steria",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-23",
@@ -35937,6 +36015,7 @@
  },
  "sr:744000168486466": {
   "board": "smartrecruiters:SopraSteria1",
+  "closed_at": "2026-12-23",
   "company": "Sopra Steria",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-23",
@@ -35948,6 +36027,7 @@
  },
  "sr:744000168486579": {
   "board": "smartrecruiters:SopraSteria1",
+  "closed_at": "2026-12-23",
   "company": "Sopra Steria",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-23",
@@ -36479,6 +36559,7 @@
  },
  "sr:744000168712069": {
   "board": "smartrecruiters:ASSYSTEM",
+  "closed_at": "2026-12-23",
   "company": "Assystem",
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-23",
@@ -36653,6 +36734,28 @@
   ],
   "title": "Stage Qualité - Champ-sur-Drac - 3 mois (H/F)",
   "url": "https://jobs.smartrecruiters.com/AveryDennison/744000168757285-stage-qualite-champ-sur-drac-3-mois-h-f-"
+ },
+ "sr:744000168758773": {
+  "board": "smartrecruiters:Veolia",
+  "company": "Veolia",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage - Ingénieur Méthodes H/F",
+  "url": "https://jobs.smartrecruiters.com/Veolia/744000168758773-stage-ingenieur-methodes-h-f"
+ },
+ "sr:744000168783365": {
+  "board": "smartrecruiters:ASSYSTEM",
+  "company": "Assystem",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Déploiement et industrialisation d’agents IA en bureau d’études - Stage - H/F",
+  "url": "https://jobs.smartrecruiters.com/ASSYSTEM/744000168783365-deploiement-et-industrialisation-d-agents-ia-en-bureau-d-etudes-stage-h-f"
  },
  "sr:83337338": {
   "board": "smartrecruiters:LuxeMediaLLC",
@@ -36868,6 +36971,7 @@
  },
  "url:https://apply.careers.microsoft.com/careers/job/1970393556998387": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Microsoft",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -37242,10 +37346,9 @@
  },
  "url:https://careers.qualcomm.com/careers/job/446722247054": {
   "board": null,
-  "closed_at": "2026-12-19",
   "company": "Qualcomm",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "sources": [
    "speedyapply"
   ],
@@ -37254,6 +37357,7 @@
  },
  "url:https://careers.qualcomm.com/careers/job/446722247294": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Qualcomm",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -37896,6 +38000,7 @@
  },
  "url:https://jobs.apple.com/en-us/details/200697050": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Apple",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -38211,6 +38316,17 @@
   "title": "Design Engineer Intern",
   "url": "https://lowrisc.applytojob.com/apply/YDXpDtU0O2/Summer-Internship-Design-Engineer"
  },
+ "url:https://qualcomm.eightfold.ai/careers/job/446721846554": {
+  "board": null,
+  "company": "Qualcomm",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "Simplify"
+  ],
+  "title": "Voice and Music Hardware Intern",
+  "url": "https://qualcomm.eightfold.ai/careers/job/446721846554"
+ },
  "url:https://qualcomm.eightfold.ai/careers/job/446722000505": {
   "board": null,
   "company": "Qualcomm",
@@ -38224,6 +38340,7 @@
  },
  "url:https://qualcomm.eightfold.ai/careers/job/446722152489": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Qualcomm",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -38235,6 +38352,7 @@
  },
  "url:https://qualcomm.eightfold.ai/careers/job/446722247294": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Qualcomm",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -38717,10 +38835,9 @@
  },
  "wd:abb:JR00026201": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-19",
   "company": "ABB",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -38729,10 +38846,9 @@
  },
  "wd:abb:JR00028623": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -38813,10 +38929,9 @@
  },
  "wd:abb:JR00041990": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -38825,10 +38940,9 @@
  },
  "wd:abb:JR00043170": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -38873,15 +38987,14 @@
  },
  "wd:abb:JR00046368": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Working student (m/f/d) in the Development of Pole Parts",
-  "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-student--m-f-d--in-the-Development-of-Pole-Pieces_JR00046368"
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-student--m-f-d--in-the-Development-of-Pole-Pieces_JR00046368"
  },
  "wd:abb:JR00046970": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
@@ -38921,10 +39034,9 @@
  },
  "wd:abb:JR00049120": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -38969,10 +39081,9 @@
  },
  "wd:abb:JR00050947": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -38981,10 +39092,9 @@
  },
  "wd:abb:JR00051727": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -39005,10 +39115,9 @@
  },
  "wd:abb:JR00053139": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -39017,15 +39126,14 @@
  },
  "wd:abb:JR00053865": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Quality Assurance Lab Intern",
-  "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Tallinn-Harju-Estonia/Quality-Assurance-Lab-Intern_JR00053865"
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Tallinn-Harju-Estonia/Quality-Assurance-Lab-Intern_JR00053865"
  },
  "wd:abb:JR00053866": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
@@ -39101,10 +39209,9 @@
  },
  "wd:abb:JR00054478": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -39113,15 +39220,14 @@
  },
  "wd:abb:JR00054503": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Working Student (f/m/d) Talent Acquisition & Employer Branding",
-  "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Mannheim-Baden-Wurttemberg-Germany/Working-Student--f-m-d--Talent-Acquisition---Employer-Branding_JR00054503"
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Mannheim-Baden-Wurttemberg-Germany/Working-Student--f-m-d--Talent-Acquisition---Employer-Branding_JR00054503"
  },
  "wd:abb:JR00054674": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
@@ -39161,15 +39267,14 @@
  },
  "wd:abb:JR00055701": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Working student (m/f/d) in the field of Circuit Breaker Product Development",
-  "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-student--m-f-d--in-the-field-of-Circuit-Breaker-Product-Development_JR00055701"
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-student--m-f-d--in-the-field-of-Circuit-Breaker-Product-Development_JR00055701"
  },
  "wd:abb:JR00055712": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
@@ -39185,21 +39290,20 @@
  },
  "wd:abb:JR00055894": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
-  "closed_at": "2026-12-22",
   "company": "ABB",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Working Student (m/f/d) – Mechanical Testing Laboratory",
-  "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-Student--m-f-d----Mechanical-Testing-Laboratory_JR00055894"
+  "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Ratingen-North-Rhine-Westphalia-Germany/Working-Student--m-f-d----Mechanical-Testing-Laboratory_JR00055894"
  },
  "wd:abb:JR00055987": {
   "board": "workday:abb.wd3.myworkdayjobs.com:abb:external_career_page",
   "company": "ABB",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -39837,6 +39941,7 @@
  },
  "wd:accenture:R00361871": {
   "board": "workday:accenture.wd103.myworkdayjobs.com:accenture:avanadecareers",
+  "closed_at": "2026-12-23",
   "company": "Avanade",
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-23",
@@ -39963,6 +40068,7 @@
  },
  "wd:accenture:R00375758": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Accenture",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -40005,6 +40111,17 @@
   "title": "iOS Developer Internship Program - She/He/They",
   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/iOS-Developer-Internship-Program--She-He-They-_R00382594"
  },
+ "wd:accenture:R00383723": {
+  "board": null,
+  "company": "Accenture",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "speedyapply"
+  ],
+  "title": "Rust Developer Internship Program - She/He/They",
+  "url": "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Wroclaw-Dominikanski-Center/Rust-Developer-Internship-Program--She-He-They-_R00383723-1"
+ },
  "wd:adient:R-20904": {
   "board": "workday:adient.wd3.myworkdayjobs.com:adient:External",
   "closed_at": "2026-12-23",
@@ -40033,7 +40150,7 @@
   "board": "workday:adobe.wd5.myworkdayjobs.com:adobe:external_experienced",
   "company": "Adobe",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -40128,7 +40245,7 @@
   "board": "workday:adobe.wd5.myworkdayjobs.com:adobe:external_experienced",
   "company": "Adobe",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -40160,6 +40277,7 @@
  },
  "wd:adobe:R173439": {
   "board": "workday:adobe.wd5.myworkdayjobs.com:adobe:external_experienced",
+  "closed_at": "2026-12-23",
   "company": "Adobe",
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-21",
@@ -40171,6 +40289,7 @@
  },
  "wd:adobe:R173893": {
   "board": "workday:adobe.wd5.myworkdayjobs.com:adobe:external_experienced",
+  "closed_at": "2026-12-23",
   "company": "Adobe",
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-21",
@@ -40315,10 +40434,9 @@
  },
  "wd:ag:JR10411843": {
   "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
-  "closed_at": "2026-12-22",
   "company": "Airbus",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -40327,10 +40445,9 @@
  },
  "wd:ag:JR10416290": {
   "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
-  "closed_at": "2026-12-22",
   "company": "Airbus",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -41056,10 +41173,9 @@
  },
  "wd:ag:JR10453667": {
   "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
-  "closed_at": "2026-12-22",
   "company": "Airbus",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -41068,10 +41184,9 @@
  },
  "wd:ag:JR10453675": {
   "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
-  "closed_at": "2026-12-22",
   "company": "Airbus",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -41236,10 +41351,9 @@
  },
  "wd:ag:JR10457058": {
   "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
-  "closed_at": "2026-12-22",
   "company": "Airbus",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -41332,10 +41446,9 @@
  },
  "wd:ag:JR10458533": {
   "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
-  "closed_at": "2026-12-22",
   "company": "Airbus",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -41548,10 +41661,9 @@
  },
  "wd:ag:JR10463750": {
   "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
-  "closed_at": "2026-12-22",
   "company": "Airbus",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -41644,10 +41756,9 @@
  },
  "wd:ag:JR10465658": {
   "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
-  "closed_at": "2026-12-22",
   "company": "Airbus",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -41678,6 +41789,7 @@
  },
  "wd:ag:JR10468410": {
   "board": "workday:ag.wd3.myworkdayjobs.com:ag:Airbus",
+  "closed_at": "2026-12-23",
   "company": "Airbus",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-22",
@@ -42025,6 +42137,7 @@
  },
  "wd:airliquidehr:R10103108": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42036,6 +42149,7 @@
  },
  "wd:airliquidehr:R10103187": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42095,6 +42209,7 @@
  },
  "wd:airliquidehr:R10103493": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42130,6 +42245,7 @@
  },
  "wd:airliquidehr:R10103753": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42141,6 +42257,7 @@
  },
  "wd:airliquidehr:R10103849": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42212,6 +42329,7 @@
  },
  "wd:airliquidehr:R10104316": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42235,6 +42353,7 @@
  },
  "wd:airliquidehr:R10104333": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-22",
@@ -42246,6 +42365,7 @@
  },
  "wd:airliquidehr:R10104336": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42281,6 +42401,7 @@
  },
  "wd:airliquidehr:R10104524": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42304,6 +42425,7 @@
  },
  "wd:airliquidehr:R10104879": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42459,6 +42581,7 @@
  },
  "wd:airliquidehr:R10105301": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42482,6 +42605,7 @@
  },
  "wd:airliquidehr:R10105356": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42541,6 +42665,7 @@
  },
  "wd:airliquidehr:R10105869": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42564,6 +42689,7 @@
  },
  "wd:airliquidehr:R10105915": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-22",
@@ -42587,6 +42713,7 @@
  },
  "wd:airliquidehr:R10106113": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -42598,6 +42725,7 @@
  },
  "wd:airliquidehr:R10106123": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-22",
@@ -42681,6 +42809,7 @@
  },
  "wd:airliquidehr:R10106723": {
   "board": "workday:airliquidehr.wd3.myworkdayjobs.com:airliquidehr:AirLiquideExternalCareer",
+  "closed_at": "2026-12-23",
   "company": "airliquidehr",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-22",
@@ -42879,6 +43008,7 @@
  },
  "wd:allina:R-0069776": {
   "board": "workday:allina.wd5.myworkdayjobs.com:allina:external",
+  "closed_at": "2026-12-23",
   "company": "allina",
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-23",
@@ -43579,6 +43709,7 @@
  },
  "wd:ardian:JR1002108": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "closed_at": "2026-12-23",
   "company": "Ardian",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -43674,6 +43805,7 @@
  },
  "wd:ardian:JR1002141": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "closed_at": "2026-12-23",
   "company": "Ardian",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-23",
@@ -43685,6 +43817,7 @@
  },
  "wd:ardian:JR1002143": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "closed_at": "2026-12-23",
   "company": "Ardian",
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-23",
@@ -43696,6 +43829,7 @@
  },
  "wd:ardian:JR1002170": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "closed_at": "2026-12-23",
   "company": "Ardian",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -43742,10 +43876,9 @@
  },
  "wd:ardian:JR1002222": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
-  "closed_at": "2026-12-22",
   "company": "Ardian",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -43754,6 +43887,7 @@
  },
  "wd:ardian:JR1002229": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "closed_at": "2026-12-23",
   "company": "Ardian",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -43788,10 +43922,9 @@
  },
  "wd:ardian:JR1002270": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
-  "closed_at": "2026-12-22",
   "company": "Ardian",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -43836,10 +43969,9 @@
  },
  "wd:ardian:JR1002313": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
-  "closed_at": "2026-12-22",
   "company": "Ardian",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -43848,10 +43980,9 @@
  },
  "wd:ardian:JR1002317": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
-  "closed_at": "2026-12-22",
   "company": "Ardian",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -43860,6 +43991,7 @@
  },
  "wd:ardian:JR1002323": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "closed_at": "2026-12-23",
   "company": "Ardian",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -43894,10 +44026,9 @@
  },
  "wd:ardian:JR1002349": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
-  "closed_at": "2026-12-22",
   "company": "Ardian",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -43917,10 +44048,9 @@
  },
  "wd:ardian:JR1002358": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
-  "closed_at": "2026-12-22",
   "company": "Ardian",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -43929,10 +44059,9 @@
  },
  "wd:ardian:JR1002364": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
-  "closed_at": "2026-12-22",
   "company": "Ardian",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -43952,6 +44081,7 @@
  },
  "wd:ardian:JR1002372": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "closed_at": "2026-12-23",
   "company": "Ardian",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-23",
@@ -43963,6 +44093,7 @@
  },
  "wd:ardian:JR1002377": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "closed_at": "2026-12-23",
   "company": "Ardian",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-23",
@@ -43986,6 +44117,7 @@
  },
  "wd:ardian:JR1002396": {
   "board": "workday:ardian.wd103.myworkdayjobs.com:ardian:ArdianCareers",
+  "closed_at": "2026-12-23",
   "company": "Ardian",
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-23",
@@ -44081,6 +44213,7 @@
  },
  "wd:asml:J-00349896": {
   "board": "workday:asml.wd3.myworkdayjobs.com:asml:asmlext1",
+  "closed_at": "2026-12-23",
   "company": "ASML",
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-23",
@@ -44152,10 +44285,9 @@
  },
  "wd:asml:J-00355824": {
   "board": "workday:asml.wd3.myworkdayjobs.com:asml:asmlext1",
-  "closed_at": "2026-12-23",
   "company": "ASML",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -44260,6 +44392,7 @@
  },
  "wd:asml:J-00359811": {
   "board": "workday:asml.wd3.myworkdayjobs.com:asml:asmlext1",
+  "closed_at": "2026-12-23",
   "company": "ASML",
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-23",
@@ -44283,6 +44416,7 @@
  },
  "wd:asml:J-00359840": {
   "board": "workday:asml.wd3.myworkdayjobs.com:asml:asmlext1",
+  "closed_at": "2026-12-23",
   "company": "ASML",
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-23",
@@ -44389,19 +44523,18 @@
   "url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/Cambridge-MA--100-Binney-Street/Summer-2027-Upstream-Intern--Viral-Vector-Product-Development_R-265459"
  },
  "wd:astrazeneca:R-265931": {
-  "board": "workday:astrazeneca.wd3.myworkdayjobs.com:astrazeneca:alexion",
-  "company": "Alexion",
+  "board": "workday:astrazeneca.wd3.myworkdayjobs.com:astrazeneca:Careers",
+  "company": "AstraZeneca",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Stage Medical Advisor – Affaires Médicales (H/F)",
-  "url": "https://astrazeneca.wd3.myworkdayjobs.com/Alexion/job/France---Levallois-Perret/Stage-Medical-Advisor---Affaires-Mdicales--H-F-_R-265931"
+  "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/France---Levallois-Perret/Stage-Medical-Advisor---Affaires-Mdicales--H-F-_R-265931-2"
  },
  "wd:astrazeneca:R-266059": {
   "board": "workday:astrazeneca.wd3.myworkdayjobs.com:astrazeneca:Careers",
-  "closed_at": "2026-12-23",
   "company": "AstraZeneca",
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-23",
@@ -44413,7 +44546,6 @@
  },
  "wd:astrazeneca:R-266535": {
   "board": "workday:astrazeneca.wd3.myworkdayjobs.com:astrazeneca:Careers",
-  "closed_at": "2026-12-23",
   "company": "AstraZeneca",
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-23",
@@ -44460,20 +44592,20 @@
   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Lab-Operations---Insights-Intern_R-266653"
  },
  "wd:aveva:R015082": {
-  "board": "workday:aveva.wd3.myworkdayjobs.com:aveva:aveva_careers",
+  "board": null,
   "company": "AVEVA",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify",
    "speedyapply"
   ],
-  "title": "Software Developer Intern - UK",
-  "url": "https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082"
+  "title": "Software Developer Intern",
+  "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082"
  },
  "wd:avisbudget:R0192033": {
   "board": "workday:avisbudget.wd1.myworkdayjobs.com:avisbudget:abg_careers",
+  "closed_at": "2026-12-23",
   "company": "Avis Budget Group",
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-22",
@@ -44511,7 +44643,7 @@
   "board": "workday:awepeople.wd3.myworkdayjobs.com:awepeople:Grad_Careers",
   "company": "awepeople",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -44578,15 +44710,15 @@
   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Emerging-Talent---Engineering-Intern-2026-Opportunities--Florence-_R158404"
  },
  "wd:bakerhughes:R158468": {
-  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
+  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
   "company": "Baker Hughes",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Intern - Services - 2026 (M/F/D)",
-  "url": "https://bakerhughes.wd5.myworkdayjobs.com/bakerhughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Emerging-Talent---Services-Intern-2026-Opportunities--Florence-_R158468"
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Emerging-Talent---Services-Intern-2026-Opportunities--Florence-_R158468"
  },
  "wd:bakerhughes:R162949": {
   "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
@@ -44613,15 +44745,15 @@
   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-LONDON-245-HAMMERSMITH-ROAD/Intern---GTS-Commercial-Finance---Florence--Italy---2026--M-F-D-_R167508"
  },
  "wd:bakerhughes:R170297": {
-  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
+  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
   "company": "Baker Hughes",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Intern – Engineering – 2027 (M/F/D)",
-  "url": "https://bakerhughes.wd5.myworkdayjobs.com/bakerhughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Engineering---2027--M-F-D-_R170297"
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Engineering---2027--M-F-D-_R170297"
  },
  "wd:bakerhughes:R170298": {
   "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
@@ -44636,10 +44768,10 @@
   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Sourcing---Sourcing-Initiatives---2027--M-F-D-_R170298"
  },
  "wd:bakerhughes:R170509": {
-  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
+  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
   "company": "Baker Hughes",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -44671,10 +44803,10 @@
   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Generative-AI---2027--M-F-D-_R170543"
  },
  "wd:bakerhughes:R170763": {
-  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
+  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
   "company": "Baker Hughes",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -44740,59 +44872,59 @@
   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Sourcing-Intern---Pro-Log-Initiatives---2027-Opportunities--M-F-D-_R171955"
  },
  "wd:bakerhughes:R172646": {
-  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
+  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
   "company": "Baker Hughes",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Intern – Procurement Contract Management – 2027 Opportunities (M/F/D)",
-  "url": "https://bakerhughes.wd5.myworkdayjobs.com/bakerhughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Procurement-Contract-Management---2027-Opportunities--M-F-D-_R172646"
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Procurement-Contract-Management---2027-Opportunities--M-F-D-_R172646"
  },
  "wd:bakerhughes:R173788": {
-  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
+  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
   "company": "Baker Hughes",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Intern – Manufacturing - 2027 (M/F/D)",
-  "url": "https://bakerhughes.wd5.myworkdayjobs.com/bakerhughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Manufacturing---2027--M-F-D-_R173788"
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Manufacturing---2027--M-F-D-_R173788"
  },
  "wd:bakerhughes:R173797": {
-  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
+  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
   "company": "Baker Hughes",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Intern – Product Analyst – 2027 (M/F/D)",
-  "url": "https://bakerhughes.wd5.myworkdayjobs.com/bakerhughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Product-Analyst---2027--M-F-D-_R173797"
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Product-Analyst---2027--M-F-D-_R173797"
  },
  "wd:bakerhughes:R173964": {
-  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
+  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
   "company": "Baker Hughes",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Intern - Service - 2027 (M/F/D)",
-  "url": "https://bakerhughes.wd5.myworkdayjobs.com/bakerhughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Service---2027--M-F-D-_R173964"
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Service---2027--M-F-D-_R173964"
  },
  "wd:bakerhughes:R175158": {
-  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:bakerhughes",
+  "board": "workday:bakerhughes.wd5.myworkdayjobs.com:bakerhughes:BakerHughes",
   "company": "Baker Hughes",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Intern– Global Supplier Execution- 2027 (M/F/D)",
-  "url": "https://bakerhughes.wd5.myworkdayjobs.com/bakerhughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern--Global-Supplier-Execution--2027--M-F-D-_R175158"
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern--Global-Supplier-Execution--2027--M-F-D-_R175158"
  },
  "wd:barclays:JR-0000124685": {
   "board": null,
@@ -45210,18 +45342,19 @@
   "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/R-D-Mechanical-Engineering-Intern_JR102288"
  },
  "wd:biotechne:JR102294": {
-  "board": null,
+  "board": "workday:biotechne.wd5.myworkdayjobs.com:biotechne:Biotechne",
   "company": "Bio-Techne",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
   "title": "Software Engineering Intern",
-  "url": "https://biotechne.wd5.myworkdayjobs.com/en-US/biotechne/job/Tolochenaz-Switzerland/Software-Engineering-Intern_JR102294"
+  "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/Software-Engineering-Intern_JR102294"
  },
  "wd:biotechne:JR102320": {
-  "board": "workday:biotechne.wd5.myworkdayjobs.com:biotechne:biotechne",
+  "board": "workday:biotechne.wd5.myworkdayjobs.com:biotechne:Biotechne",
   "company": "Bio-Techne",
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-23",
@@ -45229,7 +45362,7 @@
    "job board API"
   ],
   "title": "Marketing & Events Intern",
-  "url": "https://biotechne.wd5.myworkdayjobs.com/biotechne/job/Tolochenaz-Switzerland/Marketing---Events-Intern_JR102320"
+  "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/Marketing---Events-Intern_JR102320"
  },
  "wd:biotechne:JR102329": {
   "board": "workday:biotechne.wd5.myworkdayjobs.com:biotechne:biotechne",
@@ -45742,27 +45875,25 @@
   "url": "https://brambles.wd5.myworkdayjobs.com/Brambles_Careers/job/Warsaw-Mazowieckie-Poland/Demand-Planning-Intern_JR25668"
  },
  "wd:brevanhoward:JR101584": {
-  "board": "workday:wd3.myworkdaysite.com:brevanhoward:BH_ExternalCareers",
+  "board": null,
   "company": "Brevan Howard",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 Summer Internship Program – Trading, London",
+  "title": "Trading Intern",
   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/London/XMLNAME-2027-Summer-Internship-Program---Trading--London_JR101584"
  },
  "wd:brevanhoward:JR101605": {
-  "board": "workday:wd3.myworkdaysite.com:brevanhoward:BH_ExternalCareers",
+  "board": null,
   "company": "Brevan Howard",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "2027 Summer Internship Program - AI & Quantitative Analyst, London",
+  "title": "Quantitative Analyst Intern",
   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/London/AI---Quantitative-Analyst--London_JR101605"
  },
  "wd:brevanhoward:JR101607": {
@@ -45778,15 +45909,14 @@
   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/Geneva/XMLNAME-2027-Summer-Internship-Program---Trading--Geneva_JR101607"
  },
  "wd:brevanhoward:JR101609": {
-  "board": "workday:wd3.myworkdaysite.com:brevanhoward:BH_ExternalCareers",
+  "board": null,
   "company": "Brevan Howard",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "3 – 6 Month Off Cycle Internship",
+  "title": "Off Cycle Internship",
   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/Geneva/XMLNAME-3---6-Month-Off-Cycle-Internship_JR101609"
  },
  "wd:brevanhoward:JR101619": {
@@ -47365,27 +47495,25 @@
   "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Engineering-Summer-Intern_R0093693"
  },
  "wd:centrica:R0093714": {
-  "board": "workday:centrica.wd3.myworkdayjobs.com:centrica:Centrica",
+  "board": null,
   "company": "Centrica",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Technology Summer Intern",
+  "title": "Technology Intern",
   "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714"
  },
  "wd:centrica:R0093720": {
-  "board": "workday:centrica.wd3.myworkdayjobs.com:centrica:Centrica",
+  "board": null,
   "company": "Centrica",
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Commercial Analyst Summer Intern",
+  "title": "Commercial Analyst Intern",
   "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720"
  },
  "wd:centrica:R0093721": {
@@ -47585,15 +47713,14 @@
   "url": "https://cerved.wd3.myworkdayjobs.com/en-US/cerved/job/San-Donato-Milanese-Italy/AI-Software-Developer-Intern_R-0000003702"
  },
  "wd:cgg:JR101336": {
-  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
+  "board": null,
   "company": "Viridien",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Software Engineering Intern",
+  "title": "Software Engineer Intern",
   "url": "https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Crawley-United-Kingdom/Software-Engineering-Intern_JR101336-1"
  },
  "wd:cgg:JR101477": {
@@ -47654,16 +47781,15 @@
   "url": "https://cgg.wd103.myworkdayjobs.com/viridienfairs/job/Massy-France/Geoscientist-Researcher---Internship--6-months-_JR101521-1"
  },
  "wd:cgg:JR101543": {
-  "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridienfairs",
+  "board": null,
   "company": "Viridien",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
   "title": "Software Web Developer Intern",
-  "url": "https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Massy-France/Software-Web-Developer-Intern_JR101543-2"
+  "url": "https://cgg.wd103.myworkdayjobs.com/en-US/viridiencareers/job/Massy-France/Software-Web-Developer-Intern_JR101543-2"
  },
  "wd:cgg:JR101544": {
   "board": "workday:cgg.wd103.myworkdayjobs.com:cgg:viridiengraduate",
@@ -47891,10 +48017,9 @@
  },
  "wd:citi:261002927": {
   "board": null,
-  "closed_at": "2026-12-18",
   "company": "Citi",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-23",
   "sources": [
    "Simplify"
   ],
@@ -48247,6 +48372,17 @@
   "title": "Technical Writer Intern",
   "url": "https://cloudera.wd5.myworkdayjobs.com/external_career/job/Hungary--Budapest/Technical-Writer-Intern_261567-1"
  },
+ "wd:cognex:R0012851": {
+  "board": "workday:cognex.wd1.myworkdayjobs.com:cognex:External_Career_Site",
+  "company": "cognex",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Student Worker - Intern Software Engineering",
+  "url": "https://cognex.wd1.myworkdayjobs.com/External_Career_Site/job/Aachen-Germany/Student-Worker---Intern-Software-Engineering_R0012851"
+ },
  "wd:cohesity:R04742": {
   "board": "workday:cohesity.wd5.myworkdayjobs.com:cohesity:Cohesity_Careers",
   "closed_at": "2026-12-20",
@@ -48380,18 +48516,18 @@
   "board": "workday:corteva.wd5.myworkdayjobs.com:corteva:corteva",
   "company": "corteva",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "STAGE 2027 - Développement/gestion base de données en protection des cultures",
-  "url": "https://corteva.wd5.myworkdayjobs.com/Corteva/job/Guyancourt-le-de-France-France/STAGE-2027---Dveloppement-gestion-base-de-donnes-en-protection-des-cultures_248464W"
+  "url": "https://corteva.wd5.myworkdayjobs.com/corteva/job/Guyancourt-le-de-France-France/STAGE-2027---Dveloppement-gestion-base-de-donnes-en-protection-des-cultures_248464W"
  },
  "wd:corteva:248465W": {
   "board": "workday:corteva.wd5.myworkdayjobs.com:corteva:corteva",
   "company": "corteva",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -48402,12 +48538,23 @@
   "board": "workday:corteva.wd5.myworkdayjobs.com:corteva:corteva",
   "company": "corteva",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "STAGE 2027 - Déploiement de solutions et projets de biocontrôle",
   "url": "https://corteva.wd5.myworkdayjobs.com/corteva/job/Guyancourt-le-de-France-France/STAGE-2027---Dploiement-de-solutions-et-projets-de-biocontrle_248466W"
+ },
+ "wd:corteva:248506W": {
+  "board": "workday:corteva.wd5.myworkdayjobs.com:corteva:corteva",
+  "company": "corteva",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Field sciences Intern",
+  "url": "https://corteva.wd5.myworkdayjobs.com/corteva/job/Warwick-Warwickshire-United-Kingdom/Field-sciences-Intern_248506W"
  },
  "wd:corteva:248530W": {
   "board": "workday:corteva.wd5.myworkdayjobs.com:corteva:corteva",
@@ -48425,7 +48572,7 @@
   "board": "workday:corteva.wd5.myworkdayjobs.com:corteva:corteva",
   "company": "corteva",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -48434,6 +48581,7 @@
  },
  "wd:corteva:248563W": {
   "board": "workday:corteva.wd5.myworkdayjobs.com:corteva:corteva",
+  "closed_at": "2026-12-23",
   "company": "corteva",
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-21",
@@ -48445,10 +48593,9 @@
  },
  "wd:covestro:JR-2026-00881": {
   "board": "workday:covestro.wd3.myworkdayjobs.com:covestro:cov_external",
-  "closed_at": "2026-12-20",
   "company": "covestro",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -48457,10 +48604,9 @@
  },
  "wd:covestro:JR-2026-00900": {
   "board": "workday:covestro.wd3.myworkdayjobs.com:covestro:cov_external",
-  "closed_at": "2026-12-20",
   "company": "covestro",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -48469,10 +48615,9 @@
  },
  "wd:covestro:JR-2026-02523": {
   "board": "workday:covestro.wd3.myworkdayjobs.com:covestro:cov_external",
-  "closed_at": "2026-12-20",
   "company": "covestro",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -48481,10 +48626,9 @@
  },
  "wd:covestro:JR-2026-02773": {
   "board": "workday:covestro.wd3.myworkdayjobs.com:covestro:cov_external",
-  "closed_at": "2026-12-20",
   "company": "covestro",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -49012,10 +49156,9 @@
  },
  "wd:dover:JR101669": {
   "board": "workday:dover.wd103.myworkdayjobs.com:dover:Dover",
-  "closed_at": "2026-12-21",
   "company": "Dover",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -49024,10 +49167,9 @@
  },
  "wd:dover:JR102435": {
   "board": "workday:dover.wd103.myworkdayjobs.com:dover:Dover",
-  "closed_at": "2026-12-21",
   "company": "Dover",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -49036,10 +49178,9 @@
  },
  "wd:dover:JR103642": {
   "board": "workday:dover.wd103.myworkdayjobs.com:dover:Dover",
-  "closed_at": "2026-12-21",
   "company": "Dover",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -49297,6 +49438,17 @@
   ],
   "title": "Intern SWE - Hadoop Platform",
   "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Dublin/Intern-SWE--Hadoop-Platform_R0077963"
+ },
+ "wd:ebay:R0078074": {
+  "board": null,
+  "company": "eBay",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "speedyapply"
+  ],
+  "title": "Intern SWE - Cloud Platform",
+  "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Dublin/Intern-SWE--Cloud-Platform_R0078074"
  },
  "wd:ebi:REQ107819": {
   "board": "workday:ebi.wd5.myworkdayjobs.com:ebi:ebicareers",
@@ -49685,16 +49837,15 @@
   "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397"
  },
  "wd:entrust:R004524": {
-  "board": "workday:entrust.wd1.myworkdayjobs.com:entrust:EntrustCareers",
+  "board": null,
   "company": "Entrust",
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Applied Science Intern - London, UK",
-  "url": "https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004524"
+  "title": "Applied Science Intern",
+  "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004524"
  },
  "wd:entrust:R004526": {
   "board": "workday:entrust.wd1.myworkdayjobs.com:entrust:EntrustCareers",
@@ -49811,39 +49962,36 @@
   "url": "https://evonik.wd3.myworkdayjobs.com/External_Careers/job/Marl/Praktikanten--m-w-d--der-Fachrichtungen-Regelungs--und-Verfahrenstechnik_R5294"
  },
  "wd:expedia:R-110540": {
-  "board": "workday:expedia.wd108.myworkdayjobs.com:expedia:private",
+  "board": null,
   "company": "Expedia Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Applied Science Intern - Masters - 2027 - London",
+  "title": "Applied Science Intern",
   "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---Masters---2027---London_R-110540"
  },
  "wd:expedia:R-110545": {
-  "board": "workday:expedia.wd108.myworkdayjobs.com:expedia:private",
+  "board": null,
   "company": "Expedia Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Mobile Engineering Intern - 2027 - London",
+  "title": "Mobile Engineer Intern",
   "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Mobile-Engineering-Intern---2027---London_R-110545"
  },
  "wd:expedia:R-110737": {
-  "board": "workday:expedia.wd108.myworkdayjobs.com:expedia:private",
+  "board": null,
   "company": "Expedia Group",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Applied Science Intern - PhD - 2027 - London",
+  "title": "Machine Learning Science Intern",
   "url": "https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737-2"
  },
  "wd:factset:R33497": {
@@ -51013,18 +51161,19 @@
   "url": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/ITA01-01-Milan-Via-Privata-Galeno-36/Clinical-Education-Project---Digital-Programs-Intern_R4046957"
  },
  "wd:gehc:R4047832": {
-  "board": "workday:gehc.wd5.myworkdayjobs.com:gehc:gehc_externalsite",
-  "company": "GE HealthCare",
+  "board": "workday:gehc.wd5.myworkdayjobs.com:gehc:GEHC_ExternalSite",
+  "company": "GE Healthcare",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "WHXR Modality Sales Support Intern",
-  "url": "https://gehc.wd5.myworkdayjobs.com/gehc_externalsite/job/ITA01-01-Milan-Via-Privata-Galeno-36/WHXR-Modality-Sales-Support-Intern_R4047832-1"
+  "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/ITA01-01-Milan-Via-Privata-Galeno-36/WHXR-Modality-Sales-Support-Intern_R4047832-1"
  },
  "wd:gehc:R4048759": {
   "board": "workday:gehc.wd5.myworkdayjobs.com:gehc:gehc_externalsite",
+  "closed_at": "2026-12-23",
   "company": "GE HealthCare",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-21",
@@ -51153,6 +51302,7 @@
  },
  "wd:globalfoundries:JR-2604238": {
   "board": "workday:globalfoundries.wd1.myworkdayjobs.com:globalfoundries:external",
+  "closed_at": "2026-12-23",
   "company": "GlobalFoundries",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -51210,6 +51360,7 @@
  },
  "wd:globalfoundries:JR-2604434": {
   "board": "workday:globalfoundries.wd1.myworkdayjobs.com:globalfoundries:external",
+  "closed_at": "2026-12-23",
   "company": "GlobalFoundries",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -51278,6 +51429,7 @@
  },
  "wd:globalfoundries:JR-2604575": {
   "board": "workday:globalfoundries.wd1.myworkdayjobs.com:globalfoundries:external",
+  "closed_at": "2026-12-23",
   "company": "GlobalFoundries",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -51303,7 +51455,7 @@
   "board": "workday:globalfoundries.wd1.myworkdayjobs.com:globalfoundries:external",
   "company": "GlobalFoundries",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -51428,6 +51580,7 @@
  },
  "wd:gresearch:R3759": {
   "board": "workday:gresearch.wd103.myworkdayjobs.com:gresearch:G-Research",
+  "closed_at": "2026-12-23",
   "company": "G-Research",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -51592,6 +51745,7 @@
  },
  "wd:gsknch:547603": {
   "board": "workday:gsknch.wd3.myworkdayjobs.com:gsknch:GSKCareers",
+  "closed_at": "2026-12-23",
   "company": "Haleon",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-19",
@@ -51603,6 +51757,7 @@
  },
  "wd:gsknch:547621": {
   "board": "workday:gsknch.wd3.myworkdayjobs.com:gsknch:GSKCareers",
+  "closed_at": "2026-12-23",
   "company": "Haleon",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-19",
@@ -51614,6 +51769,7 @@
  },
  "wd:gsknch:547662": {
   "board": "workday:gsknch.wd3.myworkdayjobs.com:gsknch:GSKCareers",
+  "closed_at": "2026-12-23",
   "company": "Haleon",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-19",
@@ -51625,6 +51781,7 @@
  },
  "wd:gsknch:547663": {
   "board": "workday:gsknch.wd3.myworkdayjobs.com:gsknch:GSKCareers",
+  "closed_at": "2026-12-23",
   "company": "Haleon",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-19",
@@ -51846,6 +52003,7 @@
  },
  "wd:hcmportal:R26036471": {
   "board": "workday:hcmportal.wd5.myworkdayjobs.com:hcmportal:Search",
+  "closed_at": "2026-12-23",
   "company": "United Parcel Service",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -52368,16 +52526,15 @@
   "url": "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers_UR/job/Nijmegen/Process-Development-Intern_R-76460"
  },
  "wd:heinz:R-81316": {
-  "board": "workday:heinz.wd1.myworkdayjobs.com:heinz:KraftHeinz_Careers_UR",
-  "closed_at": "2026-12-21",
+  "board": "workday:heinz.wd1.myworkdayjobs.com:heinz:KraftHeinz_Careers",
   "company": "heinz",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Law Internship (Stage)",
-  "url": "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers_UR/job/Amsterdam/Law-Internship--Stage-_R-81316"
+  "url": "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Amsterdam/Law-Internship--Stage-_R-81316-1"
  },
  "wd:heinz:R-92434": {
   "board": "workday:heinz.wd1.myworkdayjobs.com:heinz:KraftHeinz_Careers_UR",
@@ -52428,7 +52585,7 @@
   "url": "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers_UR/job/Amsterdam/Global-Manufacturing---EHS-Intern_R-94897"
  },
  "wd:heinz:R-96047": {
-  "board": "workday:heinz.wd1.myworkdayjobs.com:heinz:KraftHeinz_Careers_UR",
+  "board": "workday:heinz.wd1.myworkdayjobs.com:heinz:KraftHeinz_Careers",
   "company": "heinz",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -52436,7 +52593,7 @@
    "job board API"
   ],
   "title": "Praktikant (m/w/d) HR & Recruiting",
-  "url": "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers_UR/job/Dsseldorf/Praktikant--m-w-d--HR---Recruiting_R-96047"
+  "url": "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Dsseldorf/Praktikant--m-w-d--HR---Recruiting_R-96047-1"
  },
  "wd:heinz:R-96657": {
   "board": "workday:heinz.wd1.myworkdayjobs.com:heinz:KraftHeinz_Careers_UR",
@@ -52548,10 +52705,9 @@
  },
  "wd:heinz:R-98139": {
   "board": "workday:heinz.wd1.myworkdayjobs.com:heinz:KraftHeinz_Careers_BC",
-  "closed_at": "2026-12-22",
   "company": "heinz",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -52938,6 +53094,17 @@
   "title": "Werkstudent Learning & Development (m/w/d)",
   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stuttgart-Baden-Wrttemberg-Germany/Werkstudent-Personalentwicklung--m-w-d-_R1012919"
  },
+ "wd:hl:R2889": {
+  "board": "workday:hl.wd1.myworkdayjobs.com:hl:Campus",
+  "company": "hl",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "3 Month Internship -  Financial Restructuring (Q2 2027)",
+  "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Frankfurt-Germany/XMLNAME-3-Month-Internship----Financial-Restructuring--Q2-Q3--2026-_R2889"
+ },
  "wd:hl:R3443": {
   "board": "workday:hl.wd1.myworkdayjobs.com:hl:Campus",
   "closed_at": "2026-12-21",
@@ -52962,17 +53129,60 @@
   "title": "2027 4-Month Off-Cycle Internship (Munich)",
   "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Munich-Germany/XMLNAME-2027-4-Month-Off-Cycle-Internship--February--Munich-_R3459"
  },
+ "wd:hl:R3577": {
+  "board": "workday:hl.wd1.myworkdayjobs.com:hl:Campus",
+  "company": "hl",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Off-Cycle Intern, Financial and Valuation Advisory - London",
+  "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/London-UK/Off-Cycle-Intern--Financial-and-Valuation-Advisory---London_R3577"
+ },
  "wd:hl:R3827": {
   "board": "workday:hl.wd1.myworkdayjobs.com:hl:Campus",
-  "closed_at": "2026-12-06",
   "company": "hl",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "6-Month Off-Cycle Internship - Corporate Finance (M&A)",
   "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Paris-France/XMLNAME-6-Month-Off-Cycle-Internship---Corporate-Finance--M-A-_R3827"
+ },
+ "wd:hl:R3839": {
+  "board": "workday:hl.wd1.myworkdayjobs.com:hl:Campus",
+  "company": "hl",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Q3 2027 Off-Cycle Internship - Corporate Finance (Technology)",
+  "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--Technology-_R3839"
+ },
+ "wd:hl:R3840": {
+  "board": "workday:hl.wd1.myworkdayjobs.com:hl:Campus",
+  "company": "hl",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Q3 2027 Off-Cycle Internship - Corporate Finance (Industrials)",
+  "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--Industrials-_R3840"
+ },
+ "wd:hl:R3841": {
+  "board": "workday:hl.wd1.myworkdayjobs.com:hl:Campus",
+  "company": "hl",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Q3 2027 Off-Cycle Internship - Corporate Finance (IT Services)",
+  "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--IT-Services-_R3841"
  },
  "wd:hp:3156048": {
   "board": "workday:hp.wd5.myworkdayjobs.com:hp:EXTEU-AC-CareerSite",
@@ -52998,16 +53208,15 @@
   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Cambridge-Cambridgeshire-United-Kingdom/Browser-Software-Engineer-Intern_3160410"
  },
  "wd:hp:3170784": {
-  "board": "workday:hp.wd5.myworkdayjobs.com:hp:ExternalCareerSite",
-  "closed_at": "2026-12-23",
-  "company": "Hewlett Packard (HP)",
+  "board": "workday:hp.wd5.myworkdayjobs.com:hp:externalcareersite",
+  "company": "Hewlett Packard",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Werkstudent (m-w-d) Vertrieb",
-  "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Boeblingen-Baden-Wurttemberg-Germany/Werkstudent--m-w-d--Vertrieb_3170784"
+  "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Boeblingen-Baden-Wurttemberg-Germany/Werkstudent--m-w-d--Vertrieb_3170784"
  },
  "wd:hp:3170785": {
   "board": "workday:hp.wd5.myworkdayjobs.com:hp:exteu-ac-careersite",
@@ -53323,6 +53532,7 @@
  },
  "wd:hpe:1195936": {
   "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
+  "closed_at": "2026-12-23",
   "company": "Hewlett Packard Enterprise",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -53333,11 +53543,10 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sofia-Sofia-Bulgaria/Partner-Management-Intern_1195936"
  },
  "wd:hpe:1206143": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -53345,16 +53554,15 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Strategy---Planning-Intern_1206143"
  },
  "wd:hpe:1206153": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Finance Strategy & Planning Intern",
-  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Finance-Strategy---Planning-Intern_1206153"
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Finance-Strategy---Planning-Intern_1206153"
  },
  "wd:hpe:1211002": {
   "board": null,
@@ -53369,6 +53577,7 @@
  },
  "wd:hpe:1213207": {
   "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
+  "closed_at": "2026-12-23",
   "company": "Hewlett Packard Enterprise",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -53403,11 +53612,10 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/ACJobSite/job/Las-Rozas-Madrid-Spain/Cybersecurity-Sales---Business---Part-time-Intern_1213973"
  },
  "wd:hpe:1213975": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -53461,47 +53669,43 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Wroclaw-Lower-Silesian-Poland/Intern_1215171"
  },
  "wd:hpe:1216186": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Technical Project Management Intern - Placement Year",
-  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Sales-Intern---Unstructured-Storage_1216186"
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Sales-Intern---Unstructured-Storage_1216186"
  },
  "wd:hpe:1216276": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Sales Intern - Manchester (Placement)",
-  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Manchester-Lancashire-United-Kingdom/Sales-Intern---Manchester--Placement-_1216276"
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Manchester-Lancashire-United-Kingdom/Sales-Intern---Manchester--Placement-_1216276"
  },
  "wd:hpe:1216277": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Sales Intern (Placement)",
-  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-United-Kingdom/Sales-Intern--Placement-_1216277"
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-United-Kingdom/Sales-Intern--Placement-_1216277"
  },
  "wd:hpe:1216282": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -53509,11 +53713,10 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-United-Kingdom/Networking-Intern---Placement-Year_1216282"
  },
  "wd:hpe:1216747": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -53521,16 +53724,15 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Manchester-Lancashire-United-Kingdom/Sales-Development-Representative---Intern--Placement-_1216747"
  },
  "wd:hpe:1216748": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Business Cloud Intern",
-  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Interns_1216748"
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Interns_1216748"
  },
  "wd:hpe:1216754": {
   "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
@@ -53545,11 +53747,10 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/London-London-United-Kingdom/Sales-Intern_1216754"
  },
  "wd:hpe:1216768": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -53569,28 +53770,26 @@
   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Manchester-Lancashire-United-Kingdom/Business-Development-Intern---Spanish-Portuguese-Speaker_1216772"
  },
  "wd:hpe:1216773": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Enterprise Architect Intern",
-  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Enterprise-Architect-Intern_1216773"
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Enterprise-Architect-Intern_1216773"
  },
  "wd:hpe:1216776": {
-  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
-  "closed_at": "2026-12-22",
-  "company": "Hewlett Packard Enterprise",
+  "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:Jobsathpe",
+  "company": "Juniper Networks",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Sales Programmes Intern - High Performance Computing & AI",
-  "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Sales-Programmes-Intern_1216776"
+  "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Sales-Programmes-Intern_1216776"
  },
  "wd:hpe:1216851": {
   "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:acjobsite",
@@ -53606,6 +53805,7 @@
  },
  "wd:hpe:1217171": {
   "board": "workday:hpe.wd5.myworkdayjobs.com:hpe:jobsathpe",
+  "closed_at": "2026-12-23",
   "company": "Hewlett Packard Enterprise",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -53927,7 +54127,7 @@
   "board": "workday:huntsman.wd1.myworkdayjobs.com:huntsman:Huntsman",
   "company": "huntsman",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -54027,6 +54227,7 @@
  },
  "wd:icon:JR166114": {
   "board": "workday:icon.wd3.myworkdayjobs.com:icon:broadbean_external",
+  "closed_at": "2026-12-23",
   "company": "icon",
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-23",
@@ -54062,6 +54263,7 @@
  },
  "wd:iff:R22999": {
   "board": "workday:iff.wd5.myworkdayjobs.com:iff:IFF_Careers",
+  "closed_at": "2026-12-23",
   "company": "iff",
   "first_seen": "2026-12-21",
   "last_seen": "2026-12-21",
@@ -54085,6 +54287,7 @@
  },
  "wd:iff:R23536": {
   "board": "workday:iff.wd5.myworkdayjobs.com:iff:IFF_Careers",
+  "closed_at": "2026-12-23",
   "company": "iff",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-21",
@@ -54108,6 +54311,7 @@
  },
  "wd:iff:R24362": {
   "board": "workday:iff.wd5.myworkdayjobs.com:iff:IFF_Careers",
+  "closed_at": "2026-12-23",
   "company": "iff",
   "first_seen": "2026-12-21",
   "last_seen": "2026-12-21",
@@ -54119,10 +54323,9 @@
  },
  "wd:imerys:REQ-08062": {
   "board": "workday:imerys.wd3.myworkdayjobs.com:imerys:imerys_career2",
-  "closed_at": "2026-12-23",
   "company": "imerys",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -54357,6 +54560,17 @@
   "title": "Internship CoE Pricing Mortgages NL",
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/HBP-Amsterdam---Haarlerbergpark/Internship-CoE-Pricing-Mortgages-NL_REQ-10116551"
  },
+ "wd:ing:REQ-10118087": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Klantcommunicatie Jeugd & Beleggen",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/ACT-Amsterdam---Acanthus/Stage-Klantcommunicatie-Jeugd---Beleggen_REQ-10118087"
+ },
  "wd:ing:REQ-10120022": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
   "closed_at": "2026-12-23",
@@ -54383,10 +54597,9 @@
  },
  "wd:ing:REQ-10121282": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
-  "closed_at": "2026-12-21",
   "company": "ing",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -54395,10 +54608,9 @@
  },
  "wd:ing:REQ-10121751": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
-  "closed_at": "2026-12-21",
   "company": "ing",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -54755,10 +54967,9 @@
  },
  "wd:ing:REQ-10126055": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
-  "closed_at": "2026-12-21",
   "company": "ing",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -54824,6 +55035,17 @@
   ],
   "title": "MSc Internship Financial Markets | Quantitative Analytics",
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/TRC-Amsterdam---Treasury-Center/MSc-Internship-Financial-Markets---Quantitative-Analytics_REQ-10126414"
+ },
+ "wd:ing:REQ-10126441": {
+  "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
+  "company": "ing",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stagiair Accountmanagement Private Banking NO",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/KCM-Zwolle---Friesewal/Stagiair-Accountmanagement-Private-Banking-NO_REQ-10126441"
  },
  "wd:ing:REQ-10126481": {
   "board": "workday:ing.wd3.myworkdayjobs.com:ing:icsgblcor",
@@ -55521,6 +55743,7 @@
  },
  "wd:jd:JR103826": {
   "board": "workday:jd.wd103.myworkdayjobs.com:jd:Campus_Career_Site",
+  "closed_at": "2026-12-23",
   "company": "jd",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-21",
@@ -55678,7 +55901,7 @@
   "board": "workday:jd.wd103.myworkdayjobs.com:jd:Campus_Career_Site",
   "company": "jd",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -55701,7 +55924,7 @@
   "board": "workday:jd.wd103.myworkdayjobs.com:jd:Campus_Career_Site",
   "company": "jd",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -55724,7 +55947,7 @@
   "board": "workday:jd.wd103.myworkdayjobs.com:jd:Campus_Career_Site",
   "company": "jd",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -56097,6 +56320,17 @@
   "title": "Stagiaire Supply Chain Co-packing H/F",
   "url": "https://kenvue.wd5.myworkdayjobs.com/kenvue/job/EuropeMiddle-EastAfrica-France-Haute-de-Seine-Issy-Les-Moulineaux/Stagiaire-Supply-Chain-Co-packing-H-F_2607049204W"
  },
+ "wd:kenvue:2607049325W": {
+  "board": "workday:kenvue.wd5.myworkdayjobs.com:kenvue:kenvue",
+  "company": "kenvue",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikant Brand Activation OTC (m/w/d)",
+  "url": "https://kenvue.wd5.myworkdayjobs.com/kenvue/job/EuropeMiddle-EastAfrica-Germany-North-Rhine-Westphalia-Rhein-Kreis-Neuss/Praktikant-Brand-Activation-OTC--m-w-d-_2607049325W"
+ },
  "wd:kenvue:2607049393W": {
   "board": "workday:kenvue.wd5.myworkdayjobs.com:kenvue:kenvue",
   "closed_at": "2026-12-17",
@@ -56145,6 +56379,17 @@
   "title": "Technical Operations Intern",
   "url": "https://kenvue.wd5.myworkdayjobs.com/kenvue/job/EuropeMiddle-EastAfrica-Italy-Lazio-Rome/Technical-Operations-Intern_2607049656W"
  },
+ "wd:kenvue:2607049698W": {
+  "board": "workday:kenvue.wd5.myworkdayjobs.com:kenvue:kenvue",
+  "company": "kenvue",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Praktikum Customer Activation / Trade Activation (m/w/d)",
+  "url": "https://kenvue.wd5.myworkdayjobs.com/kenvue/job/EuropeMiddle-EastAfrica-Germany-North-Rhine-Westphalia-Rhein-Kreis-Neuss/Praktikum-Customer-Activation---Trade-Activation--m-w-d-_2607049698W"
+ },
  "wd:kenvue:2607049749W": {
   "board": "workday:kenvue.wd5.myworkdayjobs.com:kenvue:kenvue",
   "closed_at": "2026-12-19",
@@ -56159,6 +56404,7 @@
  },
  "wd:kenvue:2607050153W": {
   "board": "workday:kenvue.wd5.myworkdayjobs.com:kenvue:kenvue",
+  "closed_at": "2026-12-23",
   "company": "kenvue",
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-21",
@@ -56191,6 +56437,28 @@
   ],
   "title": "Working Student Manufacturing Automation & Digitalization (m/f/d)",
   "url": "https://kenvue.wd5.myworkdayjobs.com/kenvue/job/EuropeMiddle-EastAfrica-Germany-North-Rhine-Westphalia-Wuppertal/Working-Student-Manufacturing-Automation---Digitalization--m-f-d-_2607050394W"
+ },
+ "wd:kenvue:2607050506W": {
+  "board": "workday:kenvue.wd5.myworkdayjobs.com:kenvue:kenvue",
+  "company": "kenvue",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Werkstudent Customer Activation & Perfect Store (m/w/d)",
+  "url": "https://kenvue.wd5.myworkdayjobs.com/kenvue/job/EuropeMiddle-EastAfrica-Germany-North-Rhine-Westphalia-Rhein-Kreis-Neuss/Werkstudent-Customer-Activation---Perfect-Store--m-w-d-_2607050506W"
+ },
+ "wd:kenvue:2607050665W": {
+  "board": "workday:kenvue.wd5.myworkdayjobs.com:kenvue:kenvue",
+  "company": "kenvue",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Internship – New Product Introduction (NPI) & Project Coordination (m/f/d)",
+  "url": "https://kenvue.wd5.myworkdayjobs.com/kenvue/job/EuropeMiddle-EastAfrica-Germany-North-Rhine-Westphalia-Wuppertal/Internship---New-Product-Introduction--NPI----Project-Coordination--m-f-d--_2607050665W"
  },
  "wd:kiongroup:JR-0082859": {
   "board": "workday:kiongroup.wd3.myworkdayjobs.com:kiongroup:KION_SCS",
@@ -56287,7 +56555,7 @@
  },
  "wd:lego:0000040608": {
   "board": "workday:lego.wd103.myworkdayjobs.com:lego:LEGO_External",
-  "company": "lego",
+  "company": "LEGO",
   "first_seen": "2026-12-06",
   "last_seen": "2026-12-23",
   "sources": [
@@ -56295,6 +56563,17 @@
   ],
   "title": "Praktikant*in (m/w/d) im Bereich PR, Creator Marketing & Events",
   "url": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/Munich-Sales-Office/Praktikant-in--m-w-d--im-Bereich-PR--Creator-Marketing---Events_0000040608"
+ },
+ "wd:lego:0000040842": {
+  "board": null,
+  "company": "LEGO",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "Simplify"
+  ],
+  "title": "Analytics Intern",
+  "url": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/London/Analytics-Intern_0000040842"
  },
  "wd:leonardocompany:R0027023": {
   "board": "workday:leonardocompany.wd3.myworkdayjobs.com:leonardocompany:LeonardoCareerSite",
@@ -56534,10 +56813,9 @@
  },
  "wd:lighting:364282": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
-  "closed_at": "2026-12-19",
   "company": "Signify",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -56594,6 +56872,7 @@
  },
  "wd:lighting:365944": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
+  "closed_at": "2026-12-23",
   "company": "Signify",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-23",
@@ -56602,6 +56881,17 @@
   ],
   "title": "Werkstudent Marketing Communications & Online-Marketing",
   "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Hamburg/Werkstudent-Marketing-Communications---Online-Marketing_365944"
+ },
+ "wd:lighting:366375": {
+  "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
+  "company": "Signify",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Data Analyst Intern",
+  "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Data-Analyst-Intern_366375"
  },
  "wd:lighting:366382": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
@@ -56653,10 +56943,9 @@
  },
  "wd:lighting:366804": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
-  "closed_at": "2026-12-19",
   "company": "Signify",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -56761,10 +57050,9 @@
  },
  "wd:lighting:367161": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
-  "closed_at": "2026-12-19",
   "company": "Signify",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -56773,6 +57061,7 @@
  },
  "wd:lighting:367177": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
+  "closed_at": "2026-12-23",
   "company": "Signify",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-23",
@@ -56784,10 +57073,9 @@
  },
  "wd:lighting:367191": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
-  "closed_at": "2026-12-17",
   "company": "Signify",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -56808,10 +57096,9 @@
  },
  "wd:lighting:367240": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
-  "closed_at": "2026-12-19",
   "company": "Signify",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -56820,10 +57107,9 @@
  },
  "wd:lighting:367283": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
-  "closed_at": "2026-12-19",
   "company": "Signify",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -56844,10 +57130,9 @@
  },
  "wd:lighting:367517": {
   "board": "workday:lighting.wd3.myworkdayjobs.com:lighting:jobs-and-careers",
-  "closed_at": "2026-12-19",
   "company": "Signify",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -56868,15 +57153,14 @@
  },
  "wd:lilly:R-110962": {
   "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
-  "closed_at": "2026-12-23",
   "company": "Eli Lilly and Company",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Intern - Procurement H2",
-  "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/Ireland-Kinsale/Intern---Procurement-H2_R-110962"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Ireland-Kinsale/Intern---Procurement-H2_R-110962"
  },
  "wd:lilly:R-112698": {
   "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
@@ -56927,8 +57211,8 @@
   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/Ireland-Limerick/Intern-Occupational-Health-and-Safety_R-114142"
  },
  "wd:lilly:R-114539": {
-  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
-  "company": "lilly",
+  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -56946,11 +57230,11 @@
    "job board API"
   ],
   "title": "Intern - Electrical Engineer",
-  "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/Ireland-Kinsale/Intern---Electrical-Engineer_R-114550"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Ireland-Kinsale/Intern---Electrical-Engineer_R-114550"
  },
  "wd:lilly:R-114588": {
-  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
-  "company": "lilly",
+  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -56968,11 +57252,11 @@
    "job board API"
   ],
   "title": "Intern - Process Engineer",
-  "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/Ireland-Kinsale/Intern---Process-Engineer_R-114722"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Ireland-Kinsale/Intern---Process-Engineer_R-114722"
  },
  "wd:lilly:R-114735": {
-  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
-  "company": "lilly",
+  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -56994,15 +57278,15 @@
   "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Germany-Bad-Homburg/Praktikum-Market-Access_R-114770-3"
  },
  "wd:lilly:R-114782": {
-  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
-  "company": "lilly",
+  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Finance & Supply Chain Intern",
-  "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Czech-Republic-Praha-8/Finance---Supply-Chain-Intern_R-114782-1"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Czech-Republic-Praha-8/Finance---Supply-Chain-Intern_R-114782-2"
  },
  "wd:lilly:R-114789": {
   "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
@@ -57017,8 +57301,8 @@
   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Italy-Sesto-Fiorentino/HSE-Intern--Health--Safety---Environment-_R-114789"
  },
  "wd:lilly:R-114791": {
-  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
-  "company": "lilly",
+  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -57036,11 +57320,11 @@
    "job board API"
   ],
   "title": "Intern - Engineer",
-  "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/Ireland-Kinsale/Intern---Engineer_R-114873"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Ireland-Kinsale/Intern---Engineer_R-114873"
  },
  "wd:lilly:R-115028": {
-  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
-  "company": "lilly",
+  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -57050,8 +57334,8 @@
   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/France-Neuilly-Sur-Seine/Stage---Associ-e--PRA---H-F_R-115028-2"
  },
  "wd:lilly:R-115036": {
-  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
-  "company": "lilly",
+  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -57069,7 +57353,7 @@
    "job board API"
   ],
   "title": "Intern - Process Engineering",
-  "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/Ireland-Kinsale/Intern---Process-Engineering_R-115235"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Ireland-Kinsale/Intern---Process-Engineering_R-115235"
  },
  "wd:lilly:R-115672": {
   "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
@@ -57092,14 +57376,13 @@
    "job board API"
   ],
   "title": "Stagiaire Chargé(e) d'Affaires Médicales - Hématologie",
-  "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/France-Neuilly-Sur-Seine/Stagiaire-Charg-e--d-Affaires-Mdicales---Hmatologie_R-115978-2"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/France-Neuilly-Sur-Seine/Stagiaire-Charg-e--d-Affaires-Mdicales---Hmatologie_R-115978-2"
  },
  "wd:lilly:R-116459": {
   "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
-  "closed_at": "2026-12-23",
   "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -57107,8 +57390,8 @@
   "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Ireland-Cork/Intern-Co-op---Competitive-Intelligence---Data-Curation_R-116459"
  },
  "wd:lilly:R-116578": {
-  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
-  "company": "lilly",
+  "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
+  "company": "Eli Lilly and Company",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
@@ -57126,14 +57409,13 @@
    "job board API"
   ],
   "title": "Intern – PhD Statistician",
-  "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/Ireland-Cork/Intern---PhD-Statistician_R-117420"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Ireland-Cork/Intern---PhD-Statistician_R-117420"
  },
  "wd:lilly:R-117460": {
   "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:cmp",
-  "closed_at": "2026-12-23",
   "company": "Eli Lilly and Company",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -57149,7 +57431,7 @@
    "job board API"
   ],
   "title": "Intern - Biotech Operations",
-  "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/Ireland-Limerick/Intern---Biotech-Operations_R-117700"
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/Ireland-Limerick/Intern---Biotech-Operations_R-117700"
  },
  "wd:lilly:R-79227": {
   "board": "workday:lilly.wd115.myworkdayjobs.com:lilly:LLY",
@@ -57467,10 +57749,9 @@
  },
  "wd:lombardodier:R0007631": {
   "board": null,
-  "closed_at": "2026-12-22",
   "company": "Lombard Odier",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "speedyapply"
   ],
@@ -57479,6 +57760,7 @@
  },
  "wd:lombardodier:R0007632": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Lombard Odier",
   "first_seen": "2026-12-07",
   "last_seen": "2026-12-23",
@@ -57490,6 +57772,7 @@
  },
  "wd:lombardodier:R0007633": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Lombard Odier",
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-23",
@@ -57524,16 +57807,15 @@
   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---AI-Engineer---AI-in-Enterprise-Java-Application-Frameworks_R0007635"
  },
  "wd:lombardodier:R0007636": {
-  "board": "workday:lombardodier.wd3.myworkdayjobs.com:lombardodier:lombard_odier_careers",
+  "board": null,
   "company": "Lombard Odier",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
-  "title": "Internship – AI Engineer - AI-Powered Software Migration Factory",
-  "url": "https://lombardodier.wd3.myworkdayjobs.com/lombard_odier_careers/job/Geneva/Internship---AI-Engineer---AI-Powered-Software-Migration-Factory_R0007636-1"
+  "title": "Internship - AI Engineer - AI-Powered Software Migration Factory",
+  "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Geneva/Internship---AI-Engineer---AI-Powered-Software-Migration-Factory_R0007636-1"
  },
  "wd:lombardodier:R0007637": {
   "board": "workday:lombardodier.wd3.myworkdayjobs.com:lombardodier:lombard_odier_careers",
@@ -57829,7 +58111,7 @@
   "url": "https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers/job/Munich---Germany/Werkstudentin-HR--m-w-d-_R0024048-1"
  },
  "wd:marmon:JR0000047459": {
-  "board": "workday:marmon.wd501.myworkdayjobs.com:marmon:Marmon_Internships",
+  "board": "workday:marmon.wd501.myworkdayjobs.com:marmon:Marmon_Careers",
   "company": "Marmon Holdings",
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-23",
@@ -58613,16 +58895,15 @@
   "url": "https://medtronic.wd1.myworkdayjobs.com/RedeploymentMedtronicCareers/job/Milano-Lombardia-Italy/Tirocinio-Extracurriculare--Product-Operations---Analytics_R77190-2"
  },
  "wd:medtronic:R80087": {
-  "board": "workday:medtronic.wd1.myworkdayjobs.com:medtronic:redeploymentmedtroniccareers",
-  "closed_at": "2026-12-20",
+  "board": "workday:medtronic.wd1.myworkdayjobs.com:medtronic:MedtronicCareers",
   "company": "medtronic",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "Communications Intern",
-  "url": "https://medtronic.wd1.myworkdayjobs.com/redeploymentmedtroniccareers/job/Heerlen-Limburg-Netherlands/Communications-Intern_R80087-1"
+  "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Heerlen-Limburg-Netherlands/Communications-Intern_R80087-2"
  },
  "wd:medtronic:R81693": {
   "board": "workday:medtronic.wd1.myworkdayjobs.com:medtronic:redeploymentmedtroniccareers",
@@ -58674,6 +58955,7 @@
  },
  "wd:medtronic:R82878": {
   "board": "workday:medtronic.wd1.myworkdayjobs.com:medtronic:medtroniccareers",
+  "closed_at": "2026-12-23",
   "company": "medtronic",
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-19",
@@ -58843,7 +59125,7 @@
   "board": "workday:mercedesbenztechinnovation.wd3.myworkdayjobs.com:mercedesbenztechinnovation:mbti_jobportal",
   "company": "Mercedes-Benz Tech Innovation",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -58851,15 +59133,16 @@
   "url": "https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/mbti_jobportal/job/Stuttgart/Werkstudent-Digitale-Medienproduktion---Digital-Learning--m-w-d-x-_R0007095"
  },
  "wd:messemuenchen:JR100278": {
-  "board": null,
+  "board": "workday:messemuenchen.wd103.myworkdayjobs.com:messemuenchen:messe",
   "company": "Messe München",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
-  "title": "Werkstudent/in AI & Fullstack / Web Application Development - m/w/d",
-  "url": "https://messemuenchen.wd103.myworkdayjobs.com/en-US/messe/job/Mnchen/Werkstudent-in-AI---Fullstack---Web-Application-Development--m-w-d-_JR100278"
+  "title": "Werkstudent/in AI & Fullstack / Web Application Development (m/w/d)",
+  "url": "https://messemuenchen.wd103.myworkdayjobs.com/messe/job/Mnchen/Werkstudent-in-AI---Fullstack---Web-Application-Development--m-w-d-_JR100278"
  },
  "wd:mgpru:R20812": {
   "board": "workday:mgpru.wd3.myworkdayjobs.com:mgpru:mandgprudential",
@@ -58980,8 +59263,8 @@
   "url": "https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/EUROMASTER-MANNHEIM-NECKARST/Praktikant_R-2026044136"
  },
  "wd:microchiphr:R5084": {
-  "board": "workday:wd5.myworkdaysite.com:microchiphr:External",
-  "company": "Microchip Technology",
+  "board": "workday:microchiphr.wd5.myworkdayjobs.com:microchiphr:external",
+  "company": "Microchip",
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-23",
   "sources": [
@@ -59048,10 +59331,9 @@
  },
  "wd:mizuho:R6459": {
   "board": "workday:mizuho.wd1.myworkdayjobs.com:mizuho:Mizuho_Confidential",
-  "closed_at": "2026-12-16",
   "company": "Mizuho Securities USA",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -59069,6 +59351,17 @@
   ],
   "title": "Financial Planning and Analysis (FP&A) Intern (1 year)",
   "url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersEMEA/job/Poland-Poznan/Financial-Planning-and-Analysis--FP-A--Intern--1-year-_R20775"
+ },
+ "wd:mksinst:R20786": {
+  "board": "workday:mksinst.wd1.myworkdayjobs.com:mksinst:MKSCareersUniversity",
+  "company": "mksinst",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Stage Ingénieur Simulation Numérique – Mécanique des Fluides (CFD) et Thermique (H/F)",
+  "url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersUniversity/job/France-Beaune-La-Rolande/Stage-Ingnieur-Simulation-Numrique---Mcanique-des-Fluides--CFD--et-Thermique--H-F-_R20786"
  },
  "wd:mksinst:R23914": {
   "board": "workday:mksinst.wd1.myworkdayjobs.com:mksinst:mkscareersemea",
@@ -59397,6 +59690,7 @@
  },
  "wd:morningstar:REQ-049644": {
   "board": "workday:morningstar.wd5.myworkdayjobs.com:morningstar:Morningstar",
+  "closed_at": "2026-12-23",
   "company": "morningstar",
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-19",
@@ -59408,6 +59702,7 @@
  },
  "wd:morningstar:REQ-059448": {
   "board": "workday:morningstar.wd5.myworkdayjobs.com:morningstar:Morningstar",
+  "closed_at": "2026-12-23",
   "company": "morningstar",
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-19",
@@ -59419,6 +59714,7 @@
  },
  "wd:morningstar:REQ-059467": {
   "board": "workday:morningstar.wd5.myworkdayjobs.com:morningstar:Morningstar",
+  "closed_at": "2026-12-23",
   "company": "morningstar",
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-19",
@@ -59522,10 +59818,9 @@
  },
  "wd:motorolasolutions:R70757": {
   "board": null,
-  "closed_at": "2026-12-22",
   "company": "Motorola Solutions",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "speedyapply"
   ],
@@ -59546,6 +59841,7 @@
  },
  "wd:motorolasolutions:R71595": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Motorola Solutions",
   "first_seen": "2026-12-15",
   "last_seen": "2026-12-23",
@@ -59733,6 +60029,7 @@
  },
  "wd:mufgub:10080532-WD": {
   "board": "workday:mufgub.wd3.myworkdayjobs.com:mufgub:mufg-careers",
+  "closed_at": "2026-12-23",
   "company": "Mitsubishi UFG",
   "first_seen": "2026-12-11",
   "last_seen": "2026-12-21",
@@ -59744,6 +60041,7 @@
  },
  "wd:mufgub:10081574-WD": {
   "board": "workday:mufgub.wd3.myworkdayjobs.com:mufgub:mufg-careers",
+  "closed_at": "2026-12-23",
   "company": "Mitsubishi UFG",
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-21",
@@ -59837,28 +60135,26 @@
   "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Seiches-sur-le-Loire/STAGE-ASSURANCE-QUALITE--H-F-_R2516462"
  },
  "wd:myhrabc:R2610321": {
-  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:Global",
-  "closed_at": "2026-12-23",
-  "company": "Cencora",
+  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:global",
+  "company": "myhrabc",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "STAGE – Ingénieur Performance et Amélioration Continue (H/F)",
-  "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Paris-France/STAGE---Chef-de-projet-Excellence-Oprationnelle--H-F-_R2610321"
+  "url": "https://myhrabc.wd5.myworkdayjobs.com/global/job/Paris-France/STAGE---Chef-de-projet-Excellence-Oprationnelle--H-F-_R2610321"
  },
  "wd:myhrabc:R2610991": {
-  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:Global",
-  "closed_at": "2026-12-23",
-  "company": "Cencora",
+  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:global",
+  "company": "myhrabc",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "STAGE - Logistique (H/F)",
-  "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Lyon/STAGE---Logistique--H-F-_R2610991"
+  "url": "https://myhrabc.wd5.myworkdayjobs.com/global/job/Lyon/STAGE---Logistique--H-F-_R2610991"
  },
  "wd:myhrabc:R2614388": {
   "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:Global",
@@ -59873,11 +60169,10 @@
   "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Gennevilliers/STAGE---Assistant-Chef-de-Produits-ALVITA--H-F-_R2614388"
  },
  "wd:myhrabc:R265345": {
-  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:Global",
-  "closed_at": "2026-12-23",
-  "company": "Cencora",
+  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:global",
+  "company": "myhrabc",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -59885,40 +60180,37 @@
   "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Lyon/Process-Improvement--Stage--H-F_R265345"
  },
  "wd:myhrabc:R266671": {
-  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:Global",
-  "closed_at": "2026-12-23",
-  "company": "Cencora",
+  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:global",
+  "company": "myhrabc",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "STAGE - Chef de produit services digitaux (H/F)",
-  "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/WEMEA--France--Courbevoie-AHR/Assistant-chef-de-produit-services-digitaux--H-F-_R266671"
+  "url": "https://myhrabc.wd5.myworkdayjobs.com/global/job/WEMEA--France--Courbevoie-AHR/Assistant-chef-de-produit-services-digitaux--H-F-_R266671"
  },
  "wd:myhrabc:R267342": {
-  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:Global",
-  "closed_at": "2026-12-23",
-  "company": "Cencora",
+  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:global",
+  "company": "myhrabc",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "STAGE - Juriste (H/F)",
-  "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/WEMEA--France--Courbevoie-AHR/STAGE---Juriste--H-F-_R267342"
+  "url": "https://myhrabc.wd5.myworkdayjobs.com/global/job/WEMEA--France--Courbevoie-AHR/STAGE---Juriste--H-F-_R267342"
  },
  "wd:myhrabc:R267592": {
-  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:Global",
-  "closed_at": "2026-12-23",
-  "company": "Cencora",
+  "board": "workday:myhrabc.wd5.myworkdayjobs.com:myhrabc:global",
+  "company": "myhrabc",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
   "title": "STAGE-  Assistant chef de Produit Formation (H/F)",
-  "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Paris-France/STAGE---Assistant-chef-de-Produit-Formation--H-F-_R267592"
+  "url": "https://myhrabc.wd5.myworkdayjobs.com/global/job/Paris-France/STAGE---Assistant-chef-de-Produit-Formation--H-F-_R267592"
  },
  "wd:namsa:R5490": {
   "board": "workday:namsa.wd5.myworkdayjobs.com:namsa:NAMSA",
@@ -59985,7 +60277,7 @@
    "speedyapply"
   ],
   "title": "Software Engineering Internship",
-  "url": "https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_intern_emea/job/DUNDEE-GBR/Software-Engineering-Internship_R1154942-1"
+  "url": "https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_non_usalteos/job/DUNDEE-GBR/Software-Engineering-Internship_R1154942"
  },
  "wd:ncratleos:R1154944": {
   "board": null,
@@ -60036,6 +60328,7 @@
  },
  "wd:novanta:R009721": {
   "board": "workday:novanta.wd5.myworkdayjobs.com:novanta:Novanta-Careers",
+  "closed_at": "2026-12-23",
   "company": "novanta",
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-21",
@@ -60047,6 +60340,7 @@
  },
  "wd:novanta:R009727": {
   "board": "workday:novanta.wd5.myworkdayjobs.com:novanta:Novanta-Careers",
+  "closed_at": "2026-12-23",
   "company": "novanta",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-21",
@@ -60058,6 +60352,7 @@
  },
  "wd:novanta:R009806": {
   "board": "workday:novanta.wd5.myworkdayjobs.com:novanta:Novanta-Careers",
+  "closed_at": "2026-12-23",
   "company": "novanta",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-21",
@@ -60069,6 +60364,7 @@
  },
  "wd:novanta:R009807": {
   "board": "workday:novanta.wd5.myworkdayjobs.com:novanta:Novanta-Careers",
+  "closed_at": "2026-12-23",
   "company": "novanta",
   "first_seen": "2026-12-21",
   "last_seen": "2026-12-21",
@@ -60101,6 +60397,17 @@
   ],
   "title": "AR Accountant (Intern)",
   "url": "https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Brno/AR-Accountant--Intern-_R009938"
+ },
+ "wd:novanta:R010030": {
+  "board": "workday:novanta.wd5.myworkdayjobs.com:novanta:Novanta-Careers",
+  "company": "novanta",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "AP Accounting Trainee (Internship)",
+  "url": "https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Brno/AP-Accounting-Trainee--Internship-_R010030"
  },
  "wd:novartis:REQ-10090585": {
   "board": "workday:novartis.wd3.myworkdayjobs.com:novartis:Novartis_Careers",
@@ -60631,21 +60938,22 @@
   "url": "https://nrf.wd3.myworkdayjobs.com/External/job/Paris-France/Stage-dpartement-Corporate---quipe-projets-ressources-naturelles--nergie--dveloppement-et-financement-d-infrastructures---1er-semestre-2028_R-4585"
  },
  "wd:nvidia:JR2029184": {
-  "board": null,
+  "board": "workday:nvidia.wd5.myworkdayjobs.com:nvidia:nvidiaexternalcareersite",
   "company": "NVIDIA",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-23",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
   "title": "Software Engineering Intern - 2027",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern---2027_JR2029184"
  },
  "wd:nvidia:JR2029779": {
   "board": "workday:nvidia.wd5.myworkdayjobs.com:nvidia:nvidiaexternalcareersite",
   "company": "NVIDIA",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -60653,15 +60961,16 @@
   "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Switzerland-Zurich/GPU-Compiler-Intern_JR2029779"
  },
  "wd:nvidia:JR2029859": {
-  "board": null,
+  "board": "workday:nvidia.wd5.myworkdayjobs.com:nvidia:nvidiaexternalcareersite",
   "company": "NVIDIA",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
   "title": "Developer Technology Intern - Video",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859"
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859"
  },
  "wd:nvidia:JR2030004": {
   "board": null,
@@ -60687,10 +60996,9 @@
  },
  "wd:nvidia:JR2030742": {
   "board": "workday:nvidia.wd5.myworkdayjobs.com:nvidia:nvidiaexternalcareersite",
-  "closed_at": "2026-12-19",
   "company": "NVIDIA",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-23",
   "sources": [
    "job board API"
   ],
@@ -60729,7 +61037,7 @@
    "job board API"
   ],
   "title": "Praktikant:in (w/m/d) Corporate Real Estate & Workplace Management",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Hamburg/Corporate-Real-Estate---Workplace-Intern--m-f-d-_R-10059455"
+  "url": "https://nxp.wd116.myworkdayjobs.com/careers/job/Hamburg/Corporate-Real-Estate---Workplace-Intern--m-f-d-_R-10059455"
  },
  "wd:nxp:R-10063737": {
   "board": "workday:nxp.wd116.myworkdayjobs.com:nxp:careers",
@@ -60762,7 +61070,7 @@
    "job board API"
   ],
   "title": "Internship/Thesis – Signal Processing and AI for autonomous driving",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Eindhoven/Internship-Thesis---Signal-Processing-and-AI-for-autonomous-driving-_R-10064090"
+  "url": "https://nxp.wd116.myworkdayjobs.com/careers/job/Eindhoven/Internship-Thesis---Signal-Processing-and-AI-for-autonomous-driving-_R-10064090"
  },
  "wd:nxp:R-10064096": {
   "board": "workday:nxp.wd116.myworkdayjobs.com:nxp:careers",
@@ -60833,7 +61141,7 @@
    "job board API"
   ],
   "title": "Stage ingénieur : Simulation CEM de cartes électroniques (H/F)",
-  "url": "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Simulation-CEM-de-cartes-lectroniques--H-F-_R-10065565"
+  "url": "https://nxp.wd116.myworkdayjobs.com/careers/job/Toulouse/Stage-ingnieur---Simulation-CEM-de-cartes-lectroniques--H-F-_R-10065565"
  },
  "wd:nxp:R-10066554": {
   "board": "workday:nxp.wd116.myworkdayjobs.com:nxp:careers",
@@ -61091,7 +61399,7 @@
    "job board API"
   ],
   "title": "Stage Ingénieur : Développement d'outils IA et d'automatisation pour la gestion de projets R&D (F/H)",
-  "url": "https://nxp.wd116.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Dveloppement-d-outils-IA-et-d-automatisation-pour-la-gestion-de-projets-R-D--F-H-_R-10068327"
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Toulouse/Stage-Ingnieur---Dveloppement-d-outils-IA-et-d-automatisation-pour-la-gestion-de-projets-R-D--F-H-_R-10068327"
  },
  "wd:nxp:R-10068331": {
   "board": "workday:nxp.wd116.myworkdayjobs.com:nxp:careers",
@@ -61116,6 +61424,28 @@
   ],
   "title": "Intern Software Engineer - Embedded Benchmarking & Thermal Characterization",
   "url": "https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Bucharest/Intern-Software-Engineer---Embedded-Benchmarking---Thermal-Characterization_R-10068507"
+ },
+ "wd:nxp:R-10068695": {
+  "board": "workday:nxp.wd116.myworkdayjobs.com:nxp:careers",
+  "company": "NXP Semiconductors",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern EHS",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Intern-EHS_R-10068695"
+ },
+ "wd:nxp:R-10068722": {
+  "board": "workday:nxp.wd116.myworkdayjobs.com:nxp:careers",
+  "company": "NXP Semiconductors",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "sources": [
+   "job board API"
+  ],
+  "title": "Intern - Manufacturing Engineer",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Intern---Manufacturing-Engineer_R-10068722"
  },
  "wd:omers:JR-8593": {
   "board": "workday:omers.wd3.myworkdayjobs.com:omers:omers_external",
@@ -62202,6 +62532,7 @@
  },
  "wd:pierrefabre:JR114868": {
   "board": "workday:pierrefabre.wd3.myworkdayjobs.com:pierrefabre:External_Career_Site",
+  "closed_at": "2026-12-23",
   "company": "pierrefabre",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22",
@@ -62276,7 +62607,7 @@
    "job board API"
   ],
   "title": "Internship - Logistics & Materials",
-  "url": "https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Oradea-Romania/Internship---Logistics---Materials_R032113"
+  "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Oradea-Romania/Internship---Logistics---Materials_R032113"
  },
  "wd:plexus:R042837": {
   "board": "workday:plexus.wd504.myworkdayjobs.com:plexus:plexus_careers",
@@ -62290,15 +62621,16 @@
   "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Hardware_R042837"
  },
  "wd:plexus:R042838": {
-  "board": null,
+  "board": "workday:plexus.wd504.myworkdayjobs.com:plexus:plexus_careers",
   "company": "Plexus",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
+   "job board API",
    "speedyapply"
   ],
   "title": "Intern - Embedded Software Engineering",
-  "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Livingston-United-Kingdom/Intern---Embedded-Software-Engineering_R042838-1"
+  "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Embedded-Software-Engineering_R042838-1"
  },
  "wd:plexus:R042839": {
   "board": "workday:plexus.wd504.myworkdayjobs.com:plexus:plexus_careers",
@@ -62309,7 +62641,7 @@
    "job board API"
   ],
   "title": "Intern - Design Assurance",
-  "url": "https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Livingston-United-Kingdom/Intern---Design-Assurance_R042839"
+  "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Design-Assurance_R042839"
  },
  "wd:pnc:R243877": {
   "board": "workday:pnc.wd5.myworkdayjobs.com:pnc:External",
@@ -63987,16 +64319,15 @@
   "url": "https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/Utrecht-Croeselaan-18/Internship-Business-Continuity-Management---IT-Recovery-_JR_00148467"
  },
  "wd:rabobank:00149299": {
-  "board": "workday:wd3.myworkdaysite.com:rabobank:jobs",
+  "board": null,
   "company": "Rabobank",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
   "title": "Internship Software Engineering Payments Cards",
-  "url": "https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/Utrecht-Winthontlaan-1/Internship-Software-Engineering-Payments-Cards_JR_00149299"
+  "url": "https://rabobank.wd3.myworkdayjobs.com/en-US/jobs/job/Utrecht-Winthontlaan-1/Internship-Software-Engineering-Payments-Cards_JR_00149299"
  },
  "wd:rbc:R-0000193834": {
   "board": "workday:rbc.wd3.myworkdayjobs.com:rbc:ExternalPrivatePostingStudents",
@@ -64129,16 +64460,15 @@
   "url": "https://relx.wd3.myworkdayjobs.com/LexisNexisLegal/job/Paris/Stage-en-droit-de-la-proprit-industrielle-F-H_R113117"
  },
  "wd:relx:R119888": {
-  "board": "workday:relx.wd3.myworkdayjobs.com:relx:RiskSolutions",
+  "board": null,
   "company": "LexisNexis Risk Solutions",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Undergraduate Placement - Data Science & Fraud Analytics",
-  "url": "https://relx.wd3.myworkdayjobs.com/RiskSolutions/job/London-Wall/Intern_R119888"
+  "title": "Data Science & Fraud Analytics Placement Intern",
+  "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/London-Wall/Intern_R119888"
  },
  "wd:relx:R121574": {
   "board": "workday:relx.wd3.myworkdayjobs.com:relx:RiskSolutions",
@@ -65703,15 +66033,14 @@
   "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Product-Engineer-Internship--University-Placement-Year-2027-_REQ3724"
  },
  "wd:semtech:REQ3737": {
-  "board": "workday:semtech.wd1.myworkdayjobs.com:semtech:semtechcareers",
+  "board": null,
   "company": "Semtech",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
-  "title": "Test Engineer Internship (University Placement Year 2027)",
+  "title": "Test Engineer Intern",
   "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737"
  },
  "wd:silabs:21170": {
@@ -66479,7 +66808,7 @@
    "job board API"
   ],
   "title": "Regulatory Affairs Assistant - Placement Programme",
-  "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Paddington-Great-Britain/Regulatory-Affairs-Assistant_R0196509"
+  "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Paddington-Great-Britain/Regulatory-Affairs-Assistant_R0196509"
  },
  "wd:takeda:R0196755": {
   "board": "workday:takeda.wd502.myworkdayjobs.com:takeda:external",
@@ -66586,16 +66915,15 @@
   "url": "https://tencent.wd1.myworkdayjobs.com/tencent_careers/job/Germany-Munich/PR-Intern--Communications_R108221"
  },
  "wd:tencent:R108250": {
-  "board": "workday:tencent.wd1.myworkdayjobs.com:tencent:OA_Huoshui_Platform",
+  "board": null,
   "company": "Tencent",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "Simplify"
   ],
   "title": "LLM Agent Research Intern",
-  "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250-1"
+  "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250"
  },
  "wd:tencent:R108259": {
   "board": "workday:tencent.wd1.myworkdayjobs.com:tencent:OA_Huoshui_Platform",
@@ -67354,10 +67682,9 @@
  },
  "wd:thermofisher:R-01374101": {
   "board": null,
-  "closed_at": "2026-12-22",
   "company": "Thermo Fisher Scientific",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "sources": [
    "speedyapply"
   ],
@@ -67366,6 +67693,7 @@
  },
  "wd:thermofisher:R-01374102": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Thermo Fisher Scientific",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -67745,16 +68073,15 @@
   "url": "https://trumpf.wd3.myworkdayjobs.com/trumpf_students/job/Freiburg/Werkstudent--m-w-d--Production-Engineering-Electronics--SS27-_R00043342"
  },
  "wd:trumpf:R00043344": {
-  "board": "workday:trumpf.wd3.myworkdayjobs.com:trumpf:TRUMPF_Students",
-  "company": "trumpf",
+  "board": null,
+  "company": "TRUMPF",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
-  "title": "Praktikum Embedded Software Engineering (SS27)",
-  "url": "https://trumpf.wd3.myworkdayjobs.com/TRUMPF_Students/job/Freiburg/Praktikum-Embedded-Software-Engineering--SS27-_R00043344"
+  "title": "Praktikum Embedded Software Engineering - SS27",
+  "url": "https://trumpf.wd3.myworkdayjobs.com/en-US/trumpf_students/job/Freiburg/Praktikum-Embedded-Software-Engineering--SS27-_R00043344"
  },
  "wd:trumpf:R00043345": {
   "board": "workday:trumpf.wd3.myworkdayjobs.com:trumpf:trumpf_students",
@@ -68495,16 +68822,16 @@
   "url": "https://visa.wd5.myworkdayjobs.com/visa_early_careers/job/UA---Kyiv-Ukraine/Marketing-Services-Intern---Students-Graduating-Summer-2028-or-December-2027_REF086805W"
  },
  "wd:visa:REF088379W": {
-  "board": "workday:visa.wd5.myworkdayjobs.com:visa:visa_early_careers",
+  "board": null,
   "company": "Visa",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
-   "Simplify"
+   "Simplify",
+   "speedyapply"
   ],
-  "title": "Software Engineer Placement Year",
-  "url": "https://visa.wd5.myworkdayjobs.com/visa_early_careers/job/GB---Belfast-United-Kingdom/Software-Engineer-Placement-Year_REF088379W"
+  "title": "Software Engineer Intern",
+  "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Belfast-United-Kingdom/Software-Engineer-Placement-Year_REF088379W"
  },
  "wd:visa:REF089189W": {
   "board": "workday:visa.wd5.myworkdayjobs.com:visa:visa_talent_portal",
@@ -68599,7 +68926,7 @@
    "speedyapply"
   ],
   "title": "Software Engineer Intern",
-  "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2"
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-1"
  },
  "wd:visa:REF089690W": {
   "board": "workday:visa.wd5.myworkdayjobs.com:visa:visa_early_careers",
@@ -68723,6 +69050,7 @@
  },
  "wd:visa:REF090467W": {
   "board": null,
+  "closed_at": "2026-12-23",
   "company": "Visa",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23",
@@ -69769,16 +70097,15 @@
   "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Internship-in-Advanced-Development-of-ZEISS-Medical-Technology--f-m-x-_JR_1055913"
  },
  "wd:zeissgroup:1055936": {
-  "board": "workday:zeissgroup.wd3.myworkdayjobs.com:zeissgroup:External",
-  "company": "zeissgroup",
+  "board": null,
+  "company": "ZEISS",
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-23",
   "sources": [
-   "job board API",
    "speedyapply"
   ],
-  "title": "Praktikum Embedded Software (m/w/x)",
-  "url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Praktikum-Embedded-Software--m-w-x-_JR_1055936"
+  "title": "Praktikum Embedded Software - m/w/x",
+  "url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/external/job/Oberkochen/Praktikum-Embedded-Software--m-w-x-_JR_1055936"
  },
  "wd:zeissgroup:1055983": {
   "board": "workday:zeissgroup.wd3.myworkdayjobs.com:zeissgroup:external",
