@@ -2218,6 +2218,20 @@
   "summary": false,
   "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002"
  },
+ "gh:8494553": {
+  "added": "2026-12-26",
+  "page": "4426ab49-c7e9-8179-a1a7-d19334c58cba",
+  "posting": "Open",
+  "summary": false,
+  "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494553"
+ },
+ "gh:8494557": {
+  "added": "2026-12-26",
+  "page": "4426ab49-c7e9-812c-a616-efd79e4e6c2d",
+  "posting": "Open",
+  "summary": false,
+  "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494557"
+ },
  "gh:8551566002": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-8119-847b-ef11fa72088a",
@@ -5812,14 +5826,14 @@
  "sr:744000161474019": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-81c0-962b-f317786871be",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161474019-werkstudent-it-w-m-div-"
  },
  "sr:744000161476996": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-8178-aa8a-d22e1cf552e9",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161476996-praktikum-im-bereich-human-resources-talent-acquisition-development"
  },
@@ -11230,7 +11244,7 @@
  "wd:abb:JR00037528": {
   "added": "2026-12-20",
   "page": "43c6ab49-c7e9-813a-89c3-feed4e25e5c9",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Krakow-Lesser-Poland-Poland/Data---Process-Analyst-Intern_JR00037528"
  },
@@ -11339,6 +11353,13 @@
   "summary": false,
   "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Untersiggenthal-Aargau-Switzerland/Internship-in-Mechanical-Engineering-R-D-f-m-d--80-100--_JR00054674"
  },
+ "wd:abb:JR00054864": {
+  "added": "2026-12-26",
+  "page": "4426ab49-c7e9-81f8-818f-f16da3b0fef9",
+  "posting": "Open",
+  "summary": false,
+  "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Gorinchem-South-Holland-Netherlands/Stagiaire-Project-Engineer_JR00054864"
+ },
  "wd:abb:JR00055701": {
   "added": "2026-12-17",
   "page": "4396ab49-c7e9-8169-ad44-f65027a0be29",
@@ -11363,14 +11384,14 @@
  "wd:abbott:31155903": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-816f-918c-cfea040f82ec",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Ireland---Dublin/Internship---IT_31155903"
  },
  "wd:abbott:31164197": {
   "added": "2026-12-08",
   "page": "4306ab49-c7e9-814b-8561-dcd126dd0b7e",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/France---Issy-les-Moulineaux/Stage-M1---Alternance-M2----Ingnieur-Application-Neuromodulation---Lille-ou-Paris_31164197-1"
  },
@@ -11384,21 +11405,21 @@
  "wd:abbott:31164615": {
   "added": "2026-12-08",
   "page": "4306ab49-c7e9-8143-98a3-d6e2712250aa",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Netherlands---Zwolle/HBO-WO-stage--Ontwikkelen-leidingspecificatie-voor-onze-voedingsmiddelenfabriek_31164615-1"
  },
  "wd:abbott:31164623": {
   "added": "2026-12-08",
   "page": "4306ab49-c7e9-810c-aaa1-e4af40769617",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Netherlands---Zwolle/HBO-WO-stage-Validatie--Gap-analyse-Validatieprocessen---Quality-optimalisatie-programma_31164623"
  },
  "wd:abbott:31167875": {
   "added": "2026-12-06",
   "page": "42e6ab49-c7e9-813e-b159-e7de3ca7030f",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Italy---Milan/Marketing---Therapy-Development-Intern---LAAO_31167875"
  },
@@ -11419,7 +11440,7 @@
  "wd:abbott:31168834": {
   "added": "2026-12-06",
   "page": "42e6ab49-c7e9-81bb-bef9-cb9ef8e5c220",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Italy---Milan/Internship---AlinIQ-Informatics-Technical-Specialist_31168834"
  },
@@ -11447,7 +11468,7 @@
  "wd:accenture:R00361400": {
   "added": "2026-12-08",
   "page": "4306ab49-c7e9-8139-9a9f-f51149d40385",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Amsterdam/Afstudeerstage-AI-in-Dynamics365-Customer-Engagement_R00361400"
  },
@@ -11475,7 +11496,7 @@
  "wd:accenture:R00361664": {
   "added": "2026-12-06",
   "page": "42e6ab49-c7e9-8103-81d7-fa43c116aab4",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Amsterdam/Graduation-Internship-Data---AI---AI---Gen-AI---AI-Engineering_R00361664"
  },
@@ -11517,14 +11538,14 @@
  "wd:accenture:R00369512": {
   "added": "2026-12-06",
   "page": "42e6ab49-c7e9-818c-9138-e377aa893ef5",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Paris-Issy-Bords-de-Seine-1/Stagiaire-Modern-Workplace-Engineering_R00369512"
  },
  "wd:accenture:R00371002": {
   "added": "2026-12-06",
   "page": "42e6ab49-c7e9-81a1-881f-d948ebcbae6c",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Lyon/Stagiaire-Dveloppeur-ERP-Microsoft-Dynamics-365-F-O_R00371002"
  },
@@ -11650,21 +11671,21 @@
  "wd:ag2rlamondiale:DP004733": {
   "added": "2026-12-16",
   "page": "4386ab49-c7e9-81b2-8b53-f95e1d0ae394",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://ag2rlamondiale.wd3.myworkdayjobs.com/candidats/job/PARIS/STAGE-CONCEPTEUR-DEVELOPPEUR-FULL-STACK-IA---WEB-FACTORY-DSID-F-H_DP004733"
  },
  "wd:ag2rlamondiale:DP004734": {
   "added": "2026-12-16",
   "page": "4386ab49-c7e9-8159-9622-f2334f47dc26",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://ag2rlamondiale.wd3.myworkdayjobs.com/Candidats/job/PARIS/STAGE---CONCEPTEUR-DEVELOPPEUR-FULL-STACK-IA-F-H_DP004734"
  },
  "wd:ag2rlamondiale:DP004736": {
   "added": "2026-12-16",
   "page": "4386ab49-c7e9-818d-b34f-c60889071d9d",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://ag2rlamondiale.wd3.myworkdayjobs.com/candidats/job/PARIS/STAGE---INGENIEUR-PILOTAGE-BUDGETAIRE-IT---AUTOMATISATION-F-H_DP004736"
  },
@@ -11685,14 +11706,14 @@
  "wd:ag:JR10411843": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-81af-a9fd-c743bd270720",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum-im-Operativen-Einkauf-fr-Elektronik--d-m-w-_JR10411843"
  },
  "wd:ag:JR10416290": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-8195-bfc5-f99d1cc7f798",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/JR10416290--Praktikum-Abschlussarbeit-im-Bereich-Development-Security-Operations---d-m-w-_JR10416290"
  },
@@ -11860,35 +11881,35 @@
  "wd:ag:JR10447649": {
   "added": "2026-12-17",
   "page": "4396ab49-c7e9-81aa-988c-cd58c19585f5",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum--Entwurf-eines-analogen-Power-Limiters-fr-robuste-Ka-Band-HF-Systeme-in-der-Raumfahrt----d-m-w-_JR10447649-1"
  },
  "wd:ag:JR10448238": {
   "added": "2026-12-03",
   "page": "42b6ab49-c7e9-8130-84c0-c91bfacb34f9",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/airbus/job/Stuttgart-Area/Praktikum-im-Bereich--Power-Supply-Entwicklung-fr-Raumfahrtanwendungen---d-m-w-_JR10448238-1"
  },
  "wd:ag:JR10453113": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-817b-aa3e-d0675c38bd0e",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum-Abschlussarbeit--KI-gesttzte-Auswertung--Prfbefund-Datenbank---d-m-w-_JR10453113"
  },
  "wd:ag:JR10453667": {
   "added": "2026-12-17",
   "page": "4396ab49-c7e9-81a6-9449-f2457d940c28",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/airbus/job/Stuttgart-Area/Praktikum-im-Bereich--Elektrotechnik---Mechatronik--Automatisierungstechnik---d-m-w-_JR10453667"
  },
  "wd:ag:JR10453675": {
   "added": "2026-12-17",
   "page": "4396ab49-c7e9-81b7-abc1-ebfa774a9e9a",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/airbus/job/Stuttgart-Area/Praktikum-Abschlussarbeit--Softwareentwicklung-fr-Druckprfstand---d-m-w-_JR10453675"
  },
@@ -11923,14 +11944,14 @@
  "wd:ag:JR10456730": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-81dc-a019-da30742ea8ac",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Gdansk/Site-Reliability-Intern_JR10456730"
  },
  "wd:ag:JR10457058": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-81dd-9a87-ec415d8f49b4",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen-Area/Testia-GmbH---Praktikant-IT-Support---IT-Service-Desk--m-w-d----Pflichtpraktikum_JR10457058"
  },
@@ -11958,7 +11979,7 @@
  "wd:ag:JR10460095": {
   "added": "2026-12-03",
   "page": "42b6ab49-c7e9-817b-a3e0-c531968abec0",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum--AI-Softwareentwicklung---d-m-w-_JR10460095"
  },
@@ -12238,7 +12259,7 @@
  "wd:airliquidehr:R10106622": {
   "added": "2026-12-11",
   "page": "4336ab49-c7e9-8184-9e47-d9b1aa8047c6",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Germany-Norderstedt/Werkstudent-Legal--Compliance---Datenschutz--m-w-d-_R10106622-1"
  },
@@ -12315,21 +12336,21 @@
  "wd:amadeus:R37333": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-814e-9db0-ec76c4ec80e4",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/Internship---Data-scientist_R37333"
  },
  "wd:amadeus:R37334": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-8197-bdf3-c4d012f365f9",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/Internship---Data-engineer_R37334"
  },
  "wd:amadeus:R37336": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-8136-bc61-c6ca86a18e28",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/Internship---Security-engineer_R37336"
  },
@@ -12350,7 +12371,7 @@
  "wd:amat:R2626998": {
   "added": "2026-12-20",
   "page": "43c6ab49-c7e9-81a2-bef2-d81001e57dd1",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://amat.wd1.myworkdayjobs.com/External/job/FagareITA/Mechanical-Engineer--Intern-_R2626998"
  },
@@ -12399,7 +12420,7 @@
  "wd:analogdevices:R265309": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-8199-a29c-d0eb7d54b932",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/Spain-Valencia-Cortes-Valencianas/FY27--Engineering-Intern---Hardware--Software---Systems_R265309"
  },
@@ -12420,7 +12441,7 @@
  "wd:analogdevices:R266838": {
   "added": "2026-12-10",
   "page": "4326ab49-c7e9-81e8-b8e9-c58b8f0b841b",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Germany-Munich-Otl-Aicher-Strasse/FY27-Field-Applications-Engineer-Intern_R266838"
  },
@@ -12434,7 +12455,7 @@
  "wd:analogdevices:R267038": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-81fa-80cb-f597da0f4dd5",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://analogdevices.wd1.myworkdayjobs.com/external/job/Spain-Valencia-Cortes-Valencianas/Product-Applications-Intern_R267038"
  },
@@ -12539,14 +12560,14 @@
  "wd:analogdevices:R267540": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-813c-988f-ef2ad71c54b2",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://analogdevices.wd1.myworkdayjobs.com/external/job/Italy-Milan-Assago/Analog-Designer-Intern_R267540-1"
  },
  "wd:analogdevices:R268173": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-81c9-8b9f-caa162e7bb0a",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://analogdevices.wd1.myworkdayjobs.com/external/job/Italy-Catania/Power-Applications-Intern_R268173"
  },
@@ -12742,7 +12763,7 @@
  "wd:bakerhughes:R170297": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-8129-9248-c32726928b57",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Engineering---2027--M-F-D-_R170297"
  },
@@ -12805,7 +12826,7 @@
  "wd:barrywehmiller:R023877": {
   "added": "2026-12-19",
   "page": "43b6ab49-c7e9-81c1-b845-cf845625b66f",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWConfidential/job/Wedel-Germany/Intern-Engineering_R023877"
  },
@@ -12875,7 +12896,7 @@
  "wd:boseallaboutme:R29251": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-81bd-941d-fd8a687d788f",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251"
  },
@@ -12966,14 +12987,14 @@
  "wd:bristolmyerssquibb:R1608055": {
   "added": "2026-12-09",
   "page": "4316ab49-c7e9-81b7-b29c-ddf2d4c94700",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Cambridge-Crossing---MA---US/Neuroscience-Intern_R1608055"
  },
  "wd:bristolmyerssquibb:R1609292": {
   "added": "2026-12-08",
   "page": "4306ab49-c7e9-81f6-8ca8-e13c3cc3828d",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genomics---Bioinformatics_R1609292"
  },
@@ -13008,7 +13029,7 @@
  "wd:bristolmyerssquibb:R1609337": {
   "added": "2026-12-09",
   "page": "4316ab49-c7e9-81a2-b9f6-f99843093039",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Neuroscience-Co-op--Assay-Development--Microfluidics-_R1609337"
  },
@@ -13064,7 +13085,7 @@
  "wd:cardinalhealth:20189610": {
   "added": "2026-12-15",
   "page": "4376ab49-c7e9-81b5-b076-c009265d0cd5",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/OH-Dublin-Cardinal-Place/Technology-Internship--Summer-2027-_20189610-1"
  },
@@ -13106,21 +13127,21 @@
  "wd:cat:R0000395228": {
   "added": "2026-12-14",
   "page": "4366ab49-c7e9-8159-a47d-da986d967ef9",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Electrical---Electronic-Control-Systems-Engineering---12-Month-Industrial-Placement-Scheme_R0000395228"
  },
  "wd:cat:R0000395250": {
   "added": "2026-12-05",
   "page": "42d6ab49-c7e9-8133-92aa-eddd64fd9c90",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Information-Technology---12-Month-Placement-Scheme_R0000395250"
  },
  "wd:cat:R0000395252": {
   "added": "2026-12-21",
   "page": "43d6ab49-c7e9-81fc-bc38-ccc74401ab93",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Peterborough-United-Kingdom/Controls---Software-Systems-Engineering---12-Month-Industrial-Placement-Scheme--_R0000395252"
  },
@@ -13130,6 +13151,13 @@
   "posting": "Open",
   "summary": false,
   "url": "https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Mannheim-Baden-Wurttemberg/Werkstudent--m-w-d----Digitalisierung---Industrial-Engineering-in-der-Fertigung_R0000396437"
+ },
+ "wd:cat:R0000397188": {
+  "added": "2026-12-26",
+  "page": "4426ab49-c7e9-8166-add4-e996f359320d",
+  "posting": "Open",
+  "summary": false,
+  "url": "https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/Peterborough-United-Kingdom/Electrical-Systems-Engineering---12-Month-Industrial-Placement-Scheme_R0000397188"
  },
  "wd:cat:R0000404222": {
   "added": "2026-12-04",
@@ -13498,14 +13526,14 @@
  "wd:criteo:r21323": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-8172-81a4-c01d7a6cd4b9",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Barcelona/AI-Data-Analyst-Intern_r21323"
  },
  "wd:criteo:r21328": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-81fb-81ba-d0e8bfdf9e9b",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://criteo.wd3.myworkdayjobs.com/Criteo_Career_Site/job/Barcelona/Sales-Strategy-Analyst-Intern_r21328"
  },
@@ -14240,7 +14268,7 @@
  "wd:hp:3156048": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-8105-be69-ccb008cdd44a",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Boeblingen-Baden-Wurttemberg-Germany/Werkstudent--m-w-d----Marketing-Strategy---Data-Analytics_3156048"
  },
@@ -14261,7 +14289,7 @@
  "wd:hp:UNI3930": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-817f-a2a7-e967a59aafde",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3930-1"
  },
@@ -14275,14 +14303,14 @@
  "wd:hp:UNI4119": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-8167-9157-de8cead0603b",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Electronics-Engineering---Business-Analytics-Intern---Procurement_UNI4119-1"
  },
  "wd:hp:UNI4151": {
   "added": "2026-12-18",
   "page": "43a6ab49-c7e9-81b8-afad-d03623591153",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-1"
  },
@@ -14303,7 +14331,7 @@
  "wd:hp:UNI4519": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-81fd-aca0-d2a2d27f2e95",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519"
  },
@@ -14422,7 +14450,7 @@
  "wd:iberdrola:R-35636": {
   "added": "2026-12-04",
   "page": "42c6ab49-c7e9-81c5-a063-e99e5e01d4c1",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://iberdrola.wd3.myworkdayjobs.com/iberdrola/job/Germany-Berlin/Working-Student-Data-Protection_R-35636"
  },
@@ -14527,7 +14555,7 @@
  "wd:ing:REQ-10125009": {
   "added": "2026-12-19",
   "page": "43b6ab49-c7e9-81a3-9337-f86abe51fa63",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Luxembourg-Sige-Lux-House/INTERNSHIP---IT-Infrastructure--Cybersecurity---Project-Management_REQ-10125009"
  },
@@ -14541,7 +14569,7 @@
  "wd:ing:REQ-10126369": {
   "added": "2026-12-19",
   "page": "43b6ab49-c7e9-81ca-93e5-fc12b7b4ca3b",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/ACT-Amsterdam---Acanthus/Internship--AI-adoption-consultant_REQ-10126369"
  },
@@ -14555,28 +14583,28 @@
  "wd:ing:REQ-10126496": {
   "added": "2026-12-25",
   "page": "4416ab49-c7e9-8142-8af9-d4f2ee7e806a",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/CDR-Amsterdam---Cedar/Internship---Generative-AI-Product-Testing_REQ-10126496"
  },
  "wd:ing:REQ-10126523": {
   "added": "2026-12-25",
   "page": "4416ab49-c7e9-814e-8546-ea3ca4366cb8",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/WP-Rotterdam---Wilgenplas/Internship---Mechanical-Engineering---AI-Ready-Data-Centre-Cooling_REQ-10126523"
  },
  "wd:ing:REQ-10126660": {
   "added": "2026-12-25",
   "page": "4416ab49-c7e9-816f-873c-f12afa03d287",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/CDR-Amsterdam---Cedar/Internship----HR-People-Analytics_REQ-10126660"
  },
  "wd:ing:REQ-10126686": {
   "added": "2026-12-25",
   "page": "4416ab49-c7e9-8102-867f-f558529b00de",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/CDR-Amsterdam---Cedar/Internship-Model-Validation--Agentic-AI---Data-Science-Research_REQ-10126686"
  },
@@ -14646,14 +14674,14 @@
  "wd:intel:JR0289478": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-81f8-a99c-f8e9bf6dae31",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Compiler-Development-Intern_JR0289478"
  },
  "wd:intel:JR0289481": {
   "added": "2026-12-25",
   "page": "4416ab49-c7e9-812f-8a04-c221266b8bf7",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://intel.wd1.myworkdayjobs.com/external/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481"
  },
@@ -14674,7 +14702,7 @@
  "wd:intel:JR0289698": {
   "added": "2026-12-13",
   "page": "4356ab49-c7e9-8109-b378-cf1600753b4d",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698"
  },
@@ -15157,7 +15185,7 @@
  "wd:lombardodier:R0007258": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-814d-95a9-e3f0d870f6a3",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://lombardodier.wd3.myworkdayjobs.com/lombard_odier_careers/job/Geneva/Internship---Enhancing-Financial-Knowledge-Access-with-Generative-AI_R0007258"
  },
@@ -15241,7 +15269,7 @@
  "wd:lombardodier:R0007637": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-810b-8a02-f01862a30a80",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://lombardodier.wd3.myworkdayjobs.com/Lombard_Odier_Careers/job/Geneva/Internship---Data-Engineer---Optimization-of-Data-Delivery_R0007637"
  },
@@ -15269,7 +15297,7 @@
  "wd:lombardodier:R0007641": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-8110-bea2-fa896de1ebcd",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://lombardodier.wd3.myworkdayjobs.com/lombard_odier_careers/job/Geneva/Internship---AI-Software-Engineer---AI-Powered-Relationship-Intelligence-for-Private-Banking_R0007641"
  },
@@ -15353,14 +15381,14 @@
  "wd:materion:2026-R8980": {
   "added": "2026-12-11",
   "page": "4336ab49-c7e9-818f-b5f3-ce04d81defb8",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://materion.wd5.myworkdayjobs.com/Materion/job/Jena-DEU/Messtechnik-Entwicklung----Studentische-Hilfskraft--Praktikant--Abschlussarbeit_2026-R8980"
  },
  "wd:materion:2026-R8981": {
   "added": "2026-12-11",
   "page": "4336ab49-c7e9-8167-96e9-f7a3faadf762",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://materion.wd5.myworkdayjobs.com/Materion/job/Jena-DEU/Softwareentwicklung---Studentische-Hilfskraft--Praktikant--Abschlussarbeit_2026-R8981"
  },
@@ -15745,7 +15773,7 @@
  "wd:motorolasolutions:R71531": {
   "added": "2026-12-19",
   "page": "43b6ab49-c7e9-8140-9aac-d467e225cdd8",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531"
  },
@@ -15822,7 +15850,7 @@
  "wd:myhrabc:R2610321": {
   "added": "2026-12-10",
   "page": "4326ab49-c7e9-81b1-b11e-df8c08f73265",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Paris-France/STAGE---Chef-de-projet-Excellence-Oprationnelle--H-F-_R2610321"
  },
@@ -15850,28 +15878,28 @@
  "wd:novanta:R009721": {
   "added": "2026-12-10",
   "page": "4326ab49-c7e9-819c-aaa5-ff700da34159",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Berlin-Germany/Workstudent-R-D--m-f-d-_R009721"
  },
  "wd:novanta:R009807": {
   "added": "2026-12-21",
   "page": "43d6ab49-c7e9-81c0-8d14-cc6bddba378b",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Berlin-Germany/Working-Student-R-D--m-f-d-_R009807-1"
  },
  "wd:nrf:R-4106": {
   "added": "2026-12-03",
   "page": "42b6ab49-c7e9-81b3-bea4-f42961f3bfb6",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://nrf.wd3.myworkdayjobs.com/External/job/Paris-France/Stage-dpartement-Corporate---quipe-projets-ressources-naturelles--nergie--dveloppement-et-financement-d-infrastructures---2nd-semestre-2027_R-4106"
  },
  "wd:nrf:R-4108": {
   "added": "2026-12-03",
   "page": "42b6ab49-c7e9-8130-97f1-d73081a6fed4",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://nrf.wd3.myworkdayjobs.com/External/job/Paris-France/Stage-dpartement---Technologies-et-Innovation-----2nd-semestre-2027_R-4108"
  },
@@ -15885,7 +15913,7 @@
  "wd:nvidia:JR2029779": {
   "added": "2026-12-06",
   "page": "42e6ab49-c7e9-8190-8a5a-d503d2411813",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Switzerland-Zurich/GPU-Compiler-Intern_JR2029779"
  },
@@ -15906,7 +15934,7 @@
  "wd:nvidia:JR2030742": {
   "added": "2026-12-08",
   "page": "4306ab49-c7e9-818f-a864-ced287b9fdfd",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742"
  },
@@ -15983,7 +16011,7 @@
  "wd:nxp:R-10066629": {
   "added": "2026-12-03",
   "page": "42b6ab49-c7e9-81fc-9c01-cca5130a47be",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student--f-m-d--RF-Validation-and-Lab-Automation_R-10066629"
  },
@@ -16151,7 +16179,7 @@
  "wd:paypal:R0138787": {
   "added": "2026-12-08",
   "page": "4306ab49-c7e9-81ae-95a3-d9a85855f148",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Sydney-New-South-Wales-Australia/Cybersecurity-Risk-Intern_R0138787"
  },
@@ -16186,14 +16214,21 @@
  "wd:pg:R000143737": {
   "added": "2026-12-06",
   "page": "42e6ab49-c7e9-819a-b579-dec2b5270161",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/Euskirchen/Production---Engineering---Internship---Thesis--m-f-d-_R000143737"
+ },
+ "wd:pg:R000143743": {
+  "added": "2026-12-26",
+  "page": "4426ab49-c7e9-8137-94d8-ccfb5f928f9f",
+  "posting": "Open",
+  "summary": false,
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/Kronberg/Process---Engineering-Internship-Thesis--m-f-d-_R000143743"
  },
  "wd:pg:R000159275": {
   "added": "2026-12-14",
   "page": "4366ab49-c7e9-815d-80ed-eb5a29c3581d",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/PARIS-GO-ASNIERES-SUR-SEINE/Digital-Marketing-Trader-Internship_R000159275"
  },
@@ -16207,7 +16242,7 @@
  "wd:pg:R000163755": {
   "added": "2026-12-06",
   "page": "42e6ab49-c7e9-817f-b586-d3eff238af19",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/NEWCASTLE-INNOVATION-CENTRE/Electrical---Electronic-Engineer-Placement--Associate-Researcher---BSc--2027_R000163755"
  },
@@ -17278,7 +17313,7 @@
  "wd:visa:REF088379W": {
   "added": "2026-12-02",
   "page": "42a6ab49-c7e9-8137-80a7-cfe528ce0700",
-  "posting": "Open",
+  "posting": "Likely closed",
   "summary": false,
   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Belfast-United-Kingdom/Software-Engineer-Placement-Year_REF088379W"
  },
@@ -17299,7 +17334,7 @@
  "wd:visa:REF089624W": {
   "added": "2026-12-06",
   "page": "42e6ab49-c7e9-817c-9924-f5546085b51a",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/CH---Zurich-Switzerland/Consulting---Analytics-Summer-Intern_REF089624W"
  },
@@ -17313,7 +17348,7 @@
  "wd:visa:REF089631W": {
   "added": "2026-12-24",
   "page": "4406ab49-c7e9-8127-b951-cd927cc3125e",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/AT---Vienna-Austria/Consulting---Analytics-Summer-Intern_REF089631W"
  },
@@ -17334,28 +17369,28 @@
  "wd:visa:REF089747W": {
   "added": "2026-12-05",
   "page": "42d6ab49-c7e9-813d-b764-e34fc94c75df",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/FR---Paris-France/Consulting---Analytics-Intern_REF089747W"
  },
  "wd:visa:REF089750W": {
   "added": "2026-12-05",
   "page": "42d6ab49-c7e9-81a5-9291-c420218cdb2f",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/CZ---Prague-Czech-Republic/Consulting---Analytics-Intern_REF089750W-1"
  },
  "wd:visa:REF089753W": {
   "added": "2026-12-05",
   "page": "42d6ab49-c7e9-81f2-bbfc-cad2919b46e6",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/HU---Budapest-Hungary/Consulting---Analytics-Intern_REF089753W-1"
  },
  "wd:visa:REF089754W": {
   "added": "2026-12-05",
   "page": "42d6ab49-c7e9-81c2-9863-c04e2a856a05",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/SK---Bratislava-Slovakia/Consulting---Analytics-Intern_REF089754W-1"
  },
@@ -17390,7 +17425,7 @@
  "wd:visa:REF090467W": {
   "added": "2026-12-03",
   "page": "42b6ab49-c7e9-81dc-9542-f0be9c96232c",
-  "posting": "Likely closed",
+  "posting": "Open",
   "summary": false,
   "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa_talent_portal/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-3"
  },
