@@ -1,5 +1,77 @@
 [
  {
+  "id": "ashby:1b5bbaef-5f12-4844-b9a3-e4ee826fa454",
+  "company": "alta-ares",
+  "title": "ML Engineer - Internship",
+  "url": "https://jobs.ashbyhq.com/alta-ares/1b5bbaef-5f12-4844-b9a3-e4ee826fa454",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "ashby:c8d13f78-c168-4ced-b1ee-bf7968a48d74",
+  "company": "Clera",
+  "title": "Founders Associate Intern",
+  "url": "https://jobs.ashbyhq.com/Clera/c8d13f78-c168-4ced-b1ee-bf7968a48d74",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "ashby:d5ce2943-036a-4b00-9f3d-65120f7b3b5e",
+  "company": "Clera",
+  "title": "Working Student GTM",
+  "url": "https://jobs.ashbyhq.com/Clera/d5ce2943-036a-4b00-9f3d-65120f7b3b5e",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "gh:4964382008",
+  "company": "WPP Media",
+  "title": "Recruitment stage",
+  "url": "https://job-boards.greenhouse.io/wppmedia/jobs/4964382008",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "lever:b116051e-4576-41bc-b9dc-812c4c0ef40e",
+  "company": "margo-group",
+  "title": "Stage | Business developer",
+  "url": "https://jobs.lever.co/margo-group/b116051e-4576-41bc-b9dc-812c4c0ef40e",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:3743990017177727",
+  "company": "AbbVie",
+  "title": "Stage Assurance Qualité Matières & Fournisseurs - Digitalisation & Amélioration Continue (Bac+5) - 6 mois",
+  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017177727-stage-assurance-qualite-matieres-fournisseurs-digitalisation-amelioration-continue-bac-5-6-mois",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:3743990017341256",
+  "company": "AbbVie",
+  "title": "Stagiaire Méthodes & Intelligence Artificielle – Supply Chain  – H/F",
+  "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017341256-stagiaire-methodes-intelligence-artificielle-supply-chain-h-f",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000157750381",
+  "company": "AccorCorpo",
+  "title": "Entertainment Sponsorship Assistant (6 months internship)",
+  "url": "https://jobs.smartrecruiters.com/AccorCorpo/744000157750381-entertainment-sponsorship-assistant-6-months-internship-",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
   "id": "sr:744000161731569",
   "company": "Bosch Group",
   "title": "Praktikum in der Bremsregelsystemapplikation",
@@ -90,12 +162,129 @@
   "closed_at": "2026-12-28"
  },
  {
+  "id": "sr:744000162055859",
+  "company": "Bosch Group",
+  "title": "Pflichtpraktikum in der Kunden- und Beschaffungsplanung",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162055859-pflichtpraktikum-in-der-kunden-und-beschaffungsplanung",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000162056235",
+  "company": "Bosch Group",
+  "title": "Praktikum in Transfer Pricing und Controlling",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162056235-praktikum-in-transfer-pricing-und-controlling",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000162060309",
+  "company": "Bosch Group",
+  "title": "Pflichtpraktikum Transformation zu Maschinen- und Prozessinbetriebnahme",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162060309-pflichtpraktikum-transformation-zu-maschinen-und-prozessinbetriebnahme",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000162064208",
+  "company": "Bosch Group",
+  "title": "Pflichtpraktikum im Bereich Logistik und Supply Chain",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162064208-pflichtpraktikum-im-bereich-logistik-und-supply-chain",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000163210699",
+  "company": "Bosch Group",
+  "title": "Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.)",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163210699-werkstudent-agentic-ai-microsoft-copilot-studio-w-m-div-",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000163400379",
+  "company": "Egis Group",
+  "title": "Stage 3A - Ingénieur d'Etudes Sécurité Tunnel H/F",
+  "url": "https://jobs.smartrecruiters.com/EgisGroup/744000163400379-stage-3a-ingenieur-d-etudes-securite-tunnel-h-f",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000164525060",
+  "company": "Bosch Group",
+  "title": "Technical Sales Internship",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164525060-technical-sales-internship-",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000164611490",
+  "company": "Egis Group",
+  "title": "Stage assistant support aux achats H/F",
+  "url": "https://jobs.smartrecruiters.com/EgisGroup/744000164611490-stage-assistant-support-aux-achats-h-f",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000167145573",
+  "company": "Veolia",
+  "title": "Stage - Screening Non ciblé (NTS) - Développement méthodes de préparation et d’acquisition  en chromatographie couplée à la spectrométrie de masse haute résolution (HRMS) - H/F",
+  "url": "https://jobs.smartrecruiters.com/Veolia/744000167145573-stage-screening-non-cible-nts-developpement-methodes-de-preparation-et-d-acquisition-en-chromatographie-couplee-a-la-spectrometrie-de-masse-haute-resolution-hrms-h-f",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000167862959",
+  "company": "Gerresheimer",
+  "title": "Werkstudent im Bereich Engineering & Innovation Center Molds – Fokus: Planning & Controlling (m/w/d)",
+  "url": "https://jobs.smartrecruiters.com/Gerresheimer/744000167862959-werkstudent-im-bereich-engineering-innovation-center-molds-fokus-planning-controlling-m-w-d-",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "sr:744000168284259",
+  "company": "Bertelsmann",
+  "title": "Praktikum Projektmanagement Special Ads - Werbevermarktung (w/m/d)",
+  "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168284259-praktikum-projektmanagement-special-ads-werbevermarktung-w-m-d-",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
   "id": "url:https://apply.careers.microsoft.com/careers/job/1970393557106762",
   "company": "Microsoft",
   "title": "Research Intern - Distributed AI systems for agentic workflows",
   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:accenture:R00365816",
+  "company": "Accenture",
+  "title": "Cloud Infrastructure & DevOps Internship Program - He/She/They",
+  "url": "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/Cloud-Infrastructure---DevOps-Internship-Program--He-She-They-_R00365816",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:aig:JR2604918",
+  "company": "aig",
+  "title": "Werkstudent Vertrieb Industrieversicherung (f/m/x)",
+  "url": "https://aig.wd1.myworkdayjobs.com/aig/job/Frankfurt/Werkstudent-Vertrieb-Industrieversicherung--f-m-x-_JR2604918",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-28",
   "closed_at": "2026-12-28"
  },
  {
@@ -261,38 +450,83 @@
   "closed_at": "2026-12-28"
  },
  {
-  "id": "wd:barrywehmiller:R023410",
-  "company": "barrywehmiller",
-  "title": "Intern -Dual education-1",
-  "url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWConfidential/job/aak-Serbia/Intern--Dual-education-1_R023410",
-  "first_seen": "2026-12-19",
+  "id": "wd:bakerhughes:R171162",
+  "company": "Baker Hughes",
+  "title": "Intern – Sourcing Initiative Coordinator - Regions Commodity Initiatives– 2027 (M/F/D)",
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Sourcing-Initiative-Coordinator---Regions-Commodity-Initiatives--2027--M-F-D-_R171162",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:bakerhughes:R172646",
+  "company": "Baker Hughes",
+  "title": "Intern – Procurement Contract Management – 2027 Opportunities (M/F/D)",
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Procurement-Contract-Management---2027-Opportunities--M-F-D-_R172646",
+  "first_seen": "2026-12-10",
   "last_seen": "2026-12-27",
   "closed_at": "2026-12-28"
  },
  {
-  "id": "wd:barrywehmiller:R023417",
-  "company": "barrywehmiller",
-  "title": "Intern Manufacturing-1",
-  "url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWConfidential/job/aak-Serbia/Intern-Manufacturing-1_R023417",
+  "id": "wd:bakerhughes:R173797",
+  "company": "Baker Hughes",
+  "title": "Intern – Product Analyst – 2027 (M/F/D)",
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Product-Analyst---2027--M-F-D-_R173797",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-27",
   "closed_at": "2026-12-28"
  },
  {
-  "id": "wd:barrywehmiller:R023426",
-  "company": "barrywehmiller",
-  "title": "Intern Manufacturing",
-  "url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWConfidential/job/aak-Serbia/Intern-Manufacturing_R023426",
+  "id": "wd:bakerhughes:R175158",
+  "company": "Baker Hughes",
+  "title": "Intern– Global Supplier Execution- 2027 (M/F/D)",
+  "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern--Global-Supplier-Execution--2027--M-F-D-_R175158",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:biotechne:JR102320",
+  "company": "Bio-Techne",
+  "title": "Marketing & Events Intern",
+  "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/Marketing---Events-Intern_JR102320",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:brambles:JR25470",
+  "company": "brambles",
+  "title": "Marketing Intern",
+  "url": "https://brambles.wd5.myworkdayjobs.com/Brambles_Careers/job/Milan-Lombardy-Italy/Marketing-Intern_JR25470",
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-27",
   "closed_at": "2026-12-28"
  },
  {
-  "id": "wd:barrywehmiller:R023877",
-  "company": "barrywehmiller",
-  "title": "Intern Engineering",
-  "url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWConfidential/job/Wedel-Germany/Intern-Engineering_R023877",
+  "id": "wd:brambles:JR25668",
+  "company": "brambles",
+  "title": "Demand Planning Intern",
+  "url": "https://brambles.wd5.myworkdayjobs.com/Brambles_Careers/job/Warsaw-Mazowieckie-Poland/Demand-Planning-Intern_JR25668",
   "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:cadence:R55913",
+  "company": "Cadence Design Systems",
+  "title": "Intern SSG",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CORK-01/Intern-SSG_R55913",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:cambridgeassociates:JR0000415",
+  "company": "cambridgeassociates",
+  "title": "Working Student - Global Investment Solutions",
+  "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Cambridge_Associates/job/Munich/Working-Student---Global-Investment-Solutions_JR0000415",
+  "first_seen": "2026-12-08",
   "last_seen": "2026-12-27",
   "closed_at": "2026-12-28"
  },
@@ -320,6 +554,42 @@
   "title": "Supply Chain & Analytics Intern",
   "url": "https://columbiasportswearcompany.wd5.myworkdayjobs.com/CSC_Careers/job/Petit-Lancy-Geneva-Switzerland/Supply-Chain---Analytics-Intern_R-027489-1",
   "first_seen": "2026-12-05",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:cw:R336024",
+  "company": "cw",
+  "title": "EIC Intern",
+  "url": "https://cw.wd1.myworkdayjobs.com/external/job/Madrid-Spain/Intern_R336024",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:dover:JR101669",
+  "company": "Dover",
+  "title": "Werkstudent Engineering Quattroflow",
+  "url": "https://dover.wd103.myworkdayjobs.com/Dover/job/Duisburg-North-Rhine-Westphalia-Germany/Werkstudent-Engineering-Quattroflow_JR101669",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:dover:JR102435",
+  "company": "Dover",
+  "title": "Werkstudent / Praktikant (w/m/d) mit Abschlussarbeit – Forschung und Entwicklung",
+  "url": "https://dover.wd103.myworkdayjobs.com/Dover/job/Bremen-Bremen-Germany/Werkstudent---Praktikant--w-m-d--mit-Abschlussarbeit---Forschung-und-Entwicklung_JR102435",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:dover:JR103642",
+  "company": "Dover",
+  "title": "Werkstudent Finance & Accounting",
+  "url": "https://dover.wd103.myworkdayjobs.com/Dover/job/Stuttgart-Baden-Wurttemberg-Germany/Werkstudent-Finance---Accounting_JR103642",
+  "first_seen": "2026-12-10",
   "last_seen": "2026-12-27",
   "closed_at": "2026-12-28"
  },
@@ -393,6 +663,618 @@
   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Barcelona/Sales-Internship--Barcelona--Summer-2027--2028-Graduates-_115598",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-26",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:gsknch:547603",
+  "company": "Haleon",
+  "title": "Procurement Industrial Placement Student",
+  "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/London-Bankside/Procurement-Industrial-Placement-Student_547603",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:gsknch:547621",
+  "company": "Haleon",
+  "title": "Consumer Relations Industrial Placement",
+  "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/London-Bankside/Consumer-Relations-Industrial-Placement_547621",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:gsknch:547662",
+  "company": "Haleon",
+  "title": "Social Impact Industrial Placement",
+  "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/London-Bankside/Social-Impact-Industrial-Placement_547662",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:gsknch:547663",
+  "company": "Haleon",
+  "title": "Global Culture & Engagement Industrial Placement",
+  "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/London-Bankside/Global-Culture---Engagement-Industrial-Placement_547663",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hitachi:R0150211",
+  "company": "Hitachi Energy",
+  "title": "Working Student (f/m/d)",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Guntramsdorf-Lower-Austria-Austria/Working-Student--f-m-d-_R0150211",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hitachi:R0154384",
+  "company": "Hitachi Energy",
+  "title": "Werkstudent (m/w/d) Planning & Fulfillment",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Roigheim-Baden-Wurttemberg-Germany/Werkstudent--m-w-d--Planning---Fulfillment_R0154384-1",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hitachi:R0155014",
+  "company": "Hitachi Energy",
+  "title": "Werkstudent Projektcontrolling (m/w/d)",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stuttgart-Baden-Wrttemberg-Germany/Werkstudent-Projektcontrolling--m-w-d-_R0155014",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hitachi:R0155052",
+  "company": "Hitachi Energy",
+  "title": "Werkstudent Corporate Communications & Content (m/w/d)",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stuttgart-Baden-Wrttemberg-Germany/Werkstudent-Corporate-Communications---Content--m-w-d-_R0155052",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hitachi:R0155901",
+  "company": "Hitachi Energy",
+  "title": "R&D Internship in Semiconductor Power Module (f/m/d)",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Lenzburg-Aargau-Switzerland/R-D-Internship-in-Semiconductor-Power-Module--f-m-d-_R0155901",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hitachi:R1008408",
+  "company": "Hitachi Energy",
+  "title": "Werkstudent/ Praktikant Personalmanagement (m/w/d)",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Arnstadt-Thringen-Germany/Werkstudent--Praktikant-Personalmanagement--m-w-d-_R1008408-1",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hitachi:R1012919",
+  "company": "Hitachi Energy",
+  "title": "Werkstudent Learning & Development (m/w/d)",
+  "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Stuttgart-Baden-Wrttemberg-Germany/Werkstudent-Personalentwicklung--m-w-d-_R1012919",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI3930",
+  "company": "HP",
+  "title": "Data Science Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3930-1",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI3977",
+  "company": "HP",
+  "title": "Project Management Intern – Scrum Master Support",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Science-Intern_UNI3977",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4119",
+  "company": "HP",
+  "title": "Electronics Engineering & Business Analytics Intern - Procurement",
+  "url": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Electronics-Engineering---Business-Analytics-Intern---Procurement_UNI4119",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4151",
+  "company": "HP",
+  "title": "Data Analytics & Automation Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-1",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4153",
+  "company": "HP",
+  "title": "Project Management & Business Analytics Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Project-Management---Business-Analytics-Intern_UNI4153",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4519",
+  "company": "HP",
+  "title": "Data & AI Intern - Intelligent Operations",
+  "url": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data---AI-Intern---Intelligent-Operations_UNI4519",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4522",
+  "company": "HP",
+  "title": "Business Intelligence & Data Analytics Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522-2",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4887",
+  "company": "HP",
+  "title": "Placement Year - Channel Programs Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Channel-Programs-Intern_UNI4887",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4889",
+  "company": "HP",
+  "title": "Placement Year - Channel Sales Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---UK-I-PC-Channel-Sales-Intern_UNI4889-2",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4890",
+  "company": "HP",
+  "title": "Placement Year - Consumer PC & Print Trade Marketing Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Consumer-PC---Print-Trade-Marketing-Intern_UNI4890",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4894",
+  "company": "HP",
+  "title": "Placement Year - Services & Solutions Sales Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Channel-Services-Intern_UNI4894",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hp:UNI4902",
+  "company": "HP",
+  "title": "Placement Year - Print Category Intern",
+  "url": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Print-Category-Intern_UNI4902",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hpe:1216851",
+  "company": "Hewlett Packard Enterprise",
+  "title": "Real Time Collaboration Center (RTCC) Internship Engineer",
+  "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sofia-Sofia-Bulgaria/Real-Time-Collaboration-Center--RTCC--Internship-Engineer_1216851",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hpe:1217183",
+  "company": "Hewlett Packard Enterprise",
+  "title": "HPE Commercial Support - Part time Internship",
+  "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Las-Rozas-Madrid-Spain/HPE-Commercial-Support---Part-time-Internship_1217183",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hpe:1217184",
+  "company": "Hewlett Packard Enterprise",
+  "title": "Data Services Business Support - Part Time Internship",
+  "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Las-Rozas-Madrid-Spain/Data-Services-Business-Support---Part-Time-Internship_1217184",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:hyperiongrp:R0020727",
+  "company": "hyperiongrp",
+  "title": "Internship Business Development Milano",
+  "url": "https://hyperiongrp.wd3.myworkdayjobs.com/Hyperion_External/job/Milano---Via-Costanza-Arconati-1/Internship-Business-Development-Milano_R0020727",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10097584",
+  "company": "ing",
+  "title": "Praktikant Relationship Management – Wholesale Banking (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Mnchen/Praktikant-Relationship-Management---Wholesale-Banking--w-m-d-_REQ-10097584",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10110433",
+  "company": "ing",
+  "title": "Praktikant Transaction, Advice & Control - Credit Risk (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Frankfurt/Praktikant-Transaction--Advice---Control---Credit-Risk--w-m-d-_REQ-10110433",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10120022",
+  "company": "ing",
+  "title": "Praktikant Transaction Service Sales – Wholesale Banking (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Transaction-Service-Sales---Wholesale-Banking--w-m-d-_REQ-10120022",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10123697",
+  "company": "ing",
+  "title": "Praktikant Human Resources – Young Talents (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Human-Resources---Young-Talents--w-m-d-_REQ-10123697",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10123866",
+  "company": "ing",
+  "title": "Praktikant Data Governance, Privacy & AI Regulation (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Data-Governance--Privacy---AI-Regulation--w-m-d-_REQ-10123866",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10123912",
+  "company": "ing",
+  "title": "Praktikant Client Services – Wholesale Banking (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Client-Services---Wholesale-Banking--w-m-d-_REQ-10123912",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10124530",
+  "company": "ing",
+  "title": "Praktikant Workforce Management (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Hannover/Praktikant-Workforce-Management--w-m-d-_REQ-10124530",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10124763",
+  "company": "ing",
+  "title": "Praktikant Corporate & Network Sector Coverage - Wholesale Banking (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Frankfurt/Praktikant-Corporate---Network-Sector-Coverage---Wholesale-Banking--w-m-d-_REQ-10124763",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10125683",
+  "company": "ing",
+  "title": "Praktikant Strategy Transformation Office (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Strategy-Transformation-Office--w-m-d-_REQ-10125683",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ing:REQ-10125770",
+  "company": "ing",
+  "title": "Praktikant Online-Marketing / Customer Relationship Management - Retail Banking (w/m/d)",
+  "url": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Frankfurt/Praktikant-Online-Marketing---Customer-Relationship-Management---Retail-Banking--w-m-d-_REQ-10125770",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:ingredion:Req-40934",
+  "company": "Ingredion",
+  "title": "Intern in Demand Planning – Contract & Order Management and Digitalization (m/f/d) – Fixed-term (6 months)",
+  "url": "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Hamburg/Intern-in-Demand-Planning---Contract---Order-Management-and-Digitalization--m-f-d----Fixed-term--6-months-_Req-40934",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:jm:1350",
+  "company": "Johns Manville",
+  "title": "Praktikum",
+  "url": "https://jm.wd103.myworkdayjobs.com/External/job/Wertheim-Germany/Praktikum_R22_1350",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:kiongroup:JR-0099652",
+  "company": "KION Group",
+  "title": "Werkstudent Data Protection",
+  "url": "https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Aschaffenburg-Germany/Werkstudent-Data-Protection_JR-0099652",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:kiongroup:JR-0099772",
+  "company": "KION Group",
+  "title": "Student Internship (Service)",
+  "url": "https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Praha-Czechia/Student-Internship--Service-_JR-0099772",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:lombardodier:R0007619",
+  "company": "Lombard Odier",
+  "title": "Internship - Platform Engineer - Secure Cloud-Native Platforms for Financial Services",
+  "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Geneva/Internship---Platform-Engineer---Secure-Cloud-Native-Platforms-for-Financial-Services_R0007619",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:lombardodier:R0007627",
+  "company": "Lombard Odier",
+  "title": "Internship - Software Engineer - Global Markets Services AI Project",
+  "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Geneva/Internship---Software-Engineer---Global-Markets-Services-AI-Project_R0007627-1",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:lombardodier:R0007630",
+  "company": "Lombard Odier",
+  "title": "Internship - Software engineer - Cash Management Tool Redevelopment",
+  "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/lombard_odier_careers/job/Geneva/Internship---Software-engineer---Cash-Management-Tool-Redevelopment_R0007630",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-28",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:materion:2026-R8980",
+  "company": "materion",
+  "title": "Messtechnik-Entwicklung  - Studentische Hilfskraft/ Praktikant/ Abschlussarbeit",
+  "url": "https://materion.wd5.myworkdayjobs.com/Materion/job/Jena-DEU/Messtechnik-Entwicklung----Studentische-Hilfskraft--Praktikant--Abschlussarbeit_2026-R8980",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-26",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:materion:2026-R8981",
+  "company": "materion",
+  "title": "Softwareentwicklung - Studentische Hilfskraft/ Praktikant/ Abschlussarbeit",
+  "url": "https://materion.wd5.myworkdayjobs.com/Materion/job/Jena-DEU/Softwareentwicklung---Studentische-Hilfskraft--Praktikant--Abschlussarbeit_2026-R8981",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-26",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:medtronic:R80087",
+  "company": "medtronic",
+  "title": "Communications Intern",
+  "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Heerlen-Limburg-Netherlands/Communications-Intern_R80087-2",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:mitel:R012861",
+  "company": "mitel",
+  "title": "Werkstudent (m/w/d) Vertrieb & Sales Support",
+  "url": "https://mitel.wd3.myworkdayjobs.com/mitelcareers/job/Dsseldorf/Werkstudent--m-w-d--Vertrieb---Sales-Support_R012861",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-24",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:mitel:R013232",
+  "company": "mitel",
+  "title": "Werkstudent",
+  "url": "https://mitel.wd3.myworkdayjobs.com/mitelcareers/job/Vienna/Werkstudent_R013232",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-24",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:mizuho:R6459",
+  "company": "Mizuho Securities USA",
+  "title": "Greenhill Off-Cycle Analyst (January - June 2026) - Madrid",
+  "url": "https://mizuho.wd1.myworkdayjobs.com/Mizuho_Confidential/job/Spain---Madrid/Greenhill-Off-Cycle-Analyst--January---June-2026----Madrid_R6459",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:mksinst:R20775",
+  "company": "MKS Instruments",
+  "title": "Financial Planning and Analysis (FP&A) Intern (1 year)",
+  "url": "https://mksinst.wd1.myworkdayjobs.com/mkscareersemea/job/Poland-Poznan/Financial-Planning-and-Analysis--FP-A--Intern--1-year-_R20775",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-25",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:mufgub:10080532-WD",
+  "company": "Mitsubishi UFG",
+  "title": "6 month Internship - Fixed Income Credit Sales: Jan - June 2027",
+  "url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Paris/XMLNAME-6-month-Internship---Fixed-Income-Credit-Sales--Jan---June-2027_10080532-WD",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:mufgub:10081574-WD",
+  "company": "Mitsubishi UFG",
+  "title": "6 month Internship – ESFO Project Finance France – March 2027",
+  "url": "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/Paris/XMLNAME-6-month-Internship---ESFO-Project-Finance-France---March-2027_10081574-WD",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:nxp:R-10059455",
+  "company": "NXP Semiconductors",
+  "title": "Praktikant:in (w/m/d) Corporate Real Estate & Workplace Management",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Hamburg/Corporate-Real-Estate---Workplace-Intern--m-f-d-_R-10059455",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:nxp:R-10063737",
+  "company": "NXP Semiconductors",
+  "title": "Working Student (f/m/d) Marketing and Communications",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Hamburg/Working-Student--f-m-d--Tech---Brand-Experience_R-10063737",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:nxp:R-10064090",
+  "company": "NXP Semiconductors",
+  "title": "Internship/Thesis – Signal Processing and AI for autonomous driving",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Eindhoven/Internship-Thesis---Signal-Processing-and-AI-for-autonomous-driving-_R-10064090",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:nxp:R-10068695",
+  "company": "NXP Semiconductors",
+  "title": "Intern EHS",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Intern-EHS_R-10068695",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:nxp:R-10068722",
+  "company": "NXP Semiconductors",
+  "title": "Intern - Manufacturing Engineer",
+  "url": "https://nxp.myworkdayjobs.com/careers/job/Nijmegen/Intern---Manufacturing-Engineer_R-10068722",
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:paypal:R0138787",
+  "company": "PayPal",
+  "title": "Cybersecurity Risk Intern",
+  "url": "https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Sydney-New-South-Wales-Australia/Cybersecurity-Risk-Intern_R0138787",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:pg:R000143737",
+  "company": "Procter & Gamble",
+  "title": "Production / Engineering - Internship / Thesis (m/f/d)",
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/Euskirchen/Production---Engineering---Internship---Thesis--m-f-d-_R000143737",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:pg:R000156155",
+  "company": "Procter & Gamble",
+  "title": "IT Marketing Technologist Intern",
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/PARIS-GO-ASNIERES-SUR-SEINE/IT-Marketing-Technologist-Intern_R000156155",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:pg:R000163443",
+  "company": "Procter & Gamble",
+  "title": "Data Automation Specialist Intern",
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/PARIS-GO-ASNIERES-SUR-SEINE/Data-Automation-Specialist-Intern_R000163443",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:pg:R000163956",
+  "company": "Procter & Gamble",
+  "title": "Human Resources Intern (m/f/x)",
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JIJONA-PLANT/Human-Resources-Intern--m-f-x-_R000163956",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:pg:R000163971",
+  "company": "Procter & Gamble",
+  "title": "Finance & Administration (F&A) Intern (m/f/x)",
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/JIJONA-PLANT/Finance---Administration--F-A--Intern--m-f-x-_R000163971",
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:philips:582340",
+  "company": "Philips",
+  "title": "Werkstudent Prozessentwicklung & Engineering - Qualifizierung / Validierung (all genders)",
+  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Hamburg/Werkstudent-Prozessentwicklung---Engineering---Qualifizierung---Validierung--all-genders-_582340-1",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:philips:596094",
+  "company": "Philips",
+  "title": "Werkstudent Produktionsmanagement und KI (all genders)",
+  "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Hamburg/Werkstudent-Produktionsmanagement-und-KI--all-genders-_596094-2",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:pierrefabre:JR114868",
+  "company": "pierrefabre",
+  "title": "Werkstudent (m/w/d) Business Excellence",
+  "url": "https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site/job/Germany---Freiburg/Werkstudent--m-w-d--Business-Excellence_JR114868",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:plexus:R032113",
+  "company": "Plexus",
+  "title": "Internship - Logistics & Materials",
+  "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Oradea-Romania/Internship---Logistics---Materials_R032113",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27",
   "closed_at": "2026-12-28"
  },
  {
@@ -681,6 +1563,15 @@
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Warsaw-Poland/Discover-Internship--Finance--Inventory-CoE_R579252",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-27",
+  "closed_at": "2026-12-28"
+ },
+ {
+  "id": "wd:thermofisher:R-01374101",
+  "company": "Thermo Fisher Scientific",
+  "title": "Sr. Intern - Python Developer for Machine Learning & Digital Services",
+  "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Brno-Czechia/Sr-Intern---Python-Developer-for-Machine-Learning---Digital-Services_R-01374101-1",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-28",
   "closed_at": "2026-12-28"
  },
  {
@@ -1215,96 +2106,6 @@
   "closed_at": "2026-12-27"
  },
  {
-  "id": "wd:bpinternational:RQ117085",
-  "company": "BP",
-  "title": "Summer Internship – Subsurface Technology - Geology PhD - UK",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/United-Kingdom---Sunbury/Summer-Internship---Subsurface-Technology---Geology_RQ117085",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:bpinternational:RQ117086",
-  "company": "BP",
-  "title": "Summer Internship – Subsurface Technology - Reservoir Engineering PhD - UK",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/United-Kingdom---Sunbury/Summer-Internship---Subsurface-Technology---Reservoir-Engineering_RQ117086",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:bpinternational:RQ117171",
-  "company": "BP",
-  "title": "Summer Internship – Upstream R&D – Imaging Geophysics PhD - UK",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/United-Kingdom---Sunbury/Summer-Internship---Upstream-R-D---Imaging-Geophysics-PhD---UK_RQ117171",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:bpinternational:RQ118564",
-  "company": "BP",
-  "title": "Summer Intern - Wells Engineer – Trinidad",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Intern---Wells-Engineer---Trinidad_RQ118564",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:bpinternational:RQ118567",
-  "company": "BP",
-  "title": "Summer Intern – Petroleum/Reservoir Engineer – Trinidad",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Intern---Petroleum-Reservoir-Engineer---Trinidad_RQ118567",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:bpinternational:RQ118568",
-  "company": "BP",
-  "title": "Summer Intern – Geoscience – Trinidad",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Intern---Geoscience---Trinidad_RQ118568",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:bpinternational:RQ118669",
-  "company": "BP",
-  "title": "Summer Internship - Mechanical Engineer - bpTT",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Internship---Mechanical-Engineer---bpTT_RQ118669",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:bpinternational:RQ118670",
-  "company": "BP",
-  "title": "Summer Internship - Civil Engineering - bpTT",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Internship---Civil-Engineering---bpTT_RQ118670",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:bpinternational:RQ118671",
-  "company": "BP",
-  "title": "Summer Internship - Instrumentation, Controls & Electrical Engineer - bpTT",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Internship---Instrumentation--Controls---Electrical-Engineer---bpTT_RQ118671",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:bpinternational:RQ118672",
-  "company": "BP",
-  "title": "Summer Internship - Process & Process Safety Engineering - bpTT",
-  "url": "https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Internship---Process---Process-Safety-Engineering---bpTT_RQ118672",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
   "id": "wd:bristolmyerssquibb:R1608181",
   "company": "Bristol Myers Squibb",
   "title": "Medicinal Chemistry Fall 2027 Co-op (Undergrad, Fall 2027)",
@@ -1608,24 +2409,6 @@
   "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/Cologne-Germany/Werkstudent-in-Accident---Health_R4953-2",
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:globalfoundries:JR-2604238",
-  "company": "GlobalFoundries",
-  "title": "Government Affairs Intern (Summer 2027)",
-  "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/JR-2502836-Government-Affairs-Intern--Summer-2027-_JR-2604238",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-25",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:globalfoundries:JR-2604434",
-  "company": "GlobalFoundries",
-  "title": "APL Quantum Intern (Summer 2027)",
-  "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/APL-Quantum-Intern--Summer-2027-_JR-2604434",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-25",
   "closed_at": "2026-12-27"
  },
  {
@@ -2214,15 +2997,6 @@
   "closed_at": "2026-12-27"
  },
  {
-  "id": "wd:lindtspruengli:JR104274",
-  "company": "Lindt & Sprüngli",
-  "title": "Werkstudent (m/w/d) Vertrieb B2C",
-  "url": "https://lindtspruengli.wd103.myworkdayjobs.com/lindtspruengligroupcareers/job/Aachen-Germany/Werkstudent--m-w-d--Vertrieb-B2C_JR104274",
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
   "id": "wd:livanova:JR-14884",
   "company": "livanova",
   "title": "Clinical Data Management & Safety Operations Intern",
@@ -2238,15 +3012,6 @@
   "url": "https://lombardodier.wd3.myworkdayjobs.com/lombard_odier_careers/job/Geneva/Emerging-Talents---BEM-Internship_R0007907",
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:maersk:R203202",
-  "company": "maersk",
-  "title": "Werkstudent Logistik (m/w/d)",
-  "url": "https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/Germany-Hamburg-20095/Werkstudent-Logistik--m-w-d-_R203202",
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-24",
   "closed_at": "2026-12-27"
  },
  {
@@ -2310,33 +3075,6 @@
   "url": "https://namsa.wd5.myworkdayjobs.com/NAMSA/job/Lyon-France/Stage---Microbiologie_R5581",
   "first_seen": "2026-12-06",
   "last_seen": "2026-12-21",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:ncratleos:R1155373",
-  "company": "NCR Atleos",
-  "title": "Finance Intern",
-  "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/BELGRADE-SRB/Finance-Intern_R1155373",
-  "first_seen": "2026-12-20",
-  "last_seen": "2026-12-26",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:pfizer:4925545",
-  "company": "pfizer",
-  "title": "Pharmazeut (m/w/d) im Praktikum",
-  "url": "https://pfizer.wd1.myworkdayjobs.com/InternalJobs/job/Germany---Freiburg/Pharmazeut-im-Praktikum--m-w-d-_4925545-1",
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27",
-  "closed_at": "2026-12-27"
- },
- {
-  "id": "wd:pfizer:4967530",
-  "company": "pfizer",
-  "title": "Pharmazeut:in (m/w/d) im Praktikum im Bereich Market Access (ab Mai 2027)",
-  "url": "https://pfizer.wd1.myworkdayjobs.com/InternalJobs/job/Germany---Berlin/Pharmazeut-in--m-w-d--im-Praktikum-im-Bereich-Market-Access--ab-Mai-2027-_4967530",
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27",
   "closed_at": "2026-12-27"
  },
  {
@@ -3222,15 +3960,6 @@
   "closed_at": "2026-12-26"
  },
  {
-  "id": "wd:hp:3156048",
-  "company": "Hewlett Packard",
-  "title": "Werkstudent (m/w/d) - Marketing Strategy & Data Analytics",
-  "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Boeblingen-Baden-Wurttemberg-Germany/Werkstudent--m-w-d----Marketing-Strategy---Data-Analytics_3156048",
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-25",
-  "closed_at": "2026-12-26"
- },
- {
   "id": "wd:ing:REQ-10123702",
   "company": "ing",
   "title": "Customer Loyalty Intern with English II @ING Hubs Romania",
@@ -3786,15 +4515,6 @@
   "url": "https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Remote-France/Stage---Digital-Sales-Account-Manager--1-year-full-time--remote-France_R-01374047",
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-25",
-  "closed_at": "2026-12-26"
- },
- {
-  "id": "wd:thermofisher:R-01374102",
-  "company": "Thermo Fisher Scientific",
-  "title": "Sr. Intern - Python Developer for Digital Services",
-  "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/thermofishercareers/job/Brno-Czechia/Sr-Intern---Python-Developer-for-Digital-Services_R-01374102",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-26",
   "closed_at": "2026-12-26"
  },
  {
@@ -5193,15 +5913,6 @@
   "closed_at": "2026-12-24"
  },
  {
-  "id": "wd:accenture:R00377714",
-  "company": "Accenture",
-  "title": "KMP Developer Internship Program - She/He/They",
-  "url": "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Warsaw/KMP-Developer-Internship-Program--She-He-They-_R00377714",
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-24",
-  "closed_at": "2026-12-24"
- },
- {
   "id": "wd:ag:JR10434978",
   "company": "Airbus",
   "title": "Internship - d/f/m within the mission software department",
@@ -6246,15 +6957,6 @@
   "closed_at": "2026-12-23"
  },
  {
-  "id": "wd:alfalaval:JR0049836",
-  "company": "alfalaval",
-  "title": "AI & Digital Transformation intern – Engineering & Market Support",
-  "url": "https://alfalaval.wd3.myworkdayjobs.com/Alfa_Laval_jobs/job/Aalborg/AI---Digital-Transformation-intern---Engineering---Market-Support_JR0049836",
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-23",
-  "closed_at": "2026-12-23"
- },
- {
   "id": "wd:ardian:JR1002137",
   "company": "Ardian",
   "title": "Affaires Publiques et Gouvernementales Stage - Mars 2027 | Paris (H/F)",
@@ -6333,15 +7035,6 @@
   "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Terneuzen-NLD/Talent-Pool-for-Campus-Internship-2027---Research---Development_R2069017",
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-21",
-  "closed_at": "2026-12-23"
- },
- {
-  "id": "wd:ebi:REQ107819",
-  "company": "Ensign-Bickford Industries",
-  "title": "Operational Excellence Intern - Summer 2027 - Manchester",
-  "url": "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Manchester-UK/Operational-Excellence-Intern---Summer-2027---Manchester_REQ107819-1",
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-22",
   "closed_at": "2026-12-23"
  },
  {
@@ -10796,15 +11489,6 @@
   "title": "Stage Mars Wrigley  - Assistant(e) DCN (H/F/X) - Mars Wrigley - 6 mois à Paris",
   "url": "https://mars.wd3.myworkdayjobs.com/external/job/FRA-Paris-Paris/Stage-Mars-Wrigley----Assistant-e--DCN--H-F-X----Mars-Wrigley---6-mois--Paris_R169211-1",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
-  "closed_at": "2026-12-19"
- },
- {
-  "id": "wd:mars:R175570",
-  "company": "mars",
-  "title": "Internship -  Quality & food safety stagair(e) - Compliance en Verbetering - January 2027",
-  "url": "https://mars.wd3.myworkdayjobs.com/external/job/NLD-South-Holland-Oud-Beijerland/Internship----Quality---food-safety-stagair-e----Compliance-en-Verbetering---January-2027_R175570-2",
-  "first_seen": "2026-12-16",
   "last_seen": "2026-12-17",
   "closed_at": "2026-12-19"
  },
